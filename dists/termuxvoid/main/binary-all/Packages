@@ -646,6 +646,26 @@ SHA1: 9feada2171f1d400257053d8d46508245baf2f2e
 SHA256: f8b5919cfbda44aa02c4c49de9204c56b4b0d6d4e047e596d70fefc2df28d19f
 SHA512: 9b2700429114345c130927450e554da868d0b4e4007f528548169825a7f5657a96d5a34e81a16a8e3a347c01a0983bbb8f518f8584a6c797d6d214103b726c37
 
+Package: bloodyad
+Version: 2.5.7
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: python, python-pip, python-cryptography
+Section: security
+Priority: optional
+Homepage: https://github.com/CravateRouge/bloodyAD
+Description: Active Directory privilege escalation framework
+ BloodyAD performs LDAP operations against Active Directory domain
+ controllers for authorized privilege escalation testing. It supports
+ cleartext, pass-the-hash, pass-the-ticket, and certificate
+ authentication, and can run through a SOCKS proxy. No root required.
+Filename: dists/termuxvoid/main/binary-all/bloodyad_2.5.7_all.deb
+Size: 1320
+MD5Sum: b6a75e403356126b0e4eb69afd597642
+SHA1: abb29ef218b736fd59cf6980500fa3855978f929
+SHA256: 2e31596d85845dd6ae76f2fd1521d279d70b1d1ee17d54cec26f6da92aa5f865
+SHA512: 9aa0a8c886da1462022c5572c91e7b5cc9b576df2c3bcca0c2638695458ec87f3b954cd1decfe0aaeceaad033f0e9a34a25c0d1e46434ff50ccb6f399711872c
+
 Package: blutter
 Version: 1.0
 Architecture: all
