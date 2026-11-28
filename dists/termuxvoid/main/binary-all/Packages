@@ -790,6 +790,25 @@ SHA1: 7458c0a73ad0d08f5ce2b05bbe840a87ed30e86c
 SHA256: e1bcc93a430271a9477655119b36d5320fd0b2a94b34e8c9c177878ffaffd894
 SHA512: 391b003bc7b7929d50c17ed69259a34c6cc5d6a56953dfd07633565e2eb25f12a340556c1abad251d974d76e081eadbb3255703cbc743df73bd8e23db6024b6a
 
+Package: cadaver
+Version: 0.28
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: clang, make, autoconf, automake, libtool, pkg-config, sed, curl, tar, openssl, libexpat, readline, libiconv
+Section: utils
+Priority: optional
+Homepage: https://github.com/notroj/cadaver
+Description: Command-line WebDAV client
+ cadaver is a command-line WebDAV client for Unix. It supports
+ uploading, downloading, in-place editing, directory listing, locking,
+ and authentication over HTTP and HTTPS.
+Filename: dists/termuxvoid/main/binary-all/cadaver_0.28_all.deb
+Size: 1740
+MD5Sum: 033179c3bfbb57f1ca7ef7965dde6181
+SHA1: fe0bd7da56917c1b03ae30752b2577ba54962795
+SHA256: e13d9f8ab40e9552fe73cfb1bdc121460b257fc892f0edccb0b8644c58a12820
+SHA512: 139e5d836097f731fa617430879bb6790f7f3b6aaf966469237823fa62a482d98a0e942f264a2d2ee237a78bbfc92be2e450f1e966f382760651f6fef4c7c0c9
+
 Package: catsay
 Version: 1.0
 Architecture: all
