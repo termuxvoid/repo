@@ -264,6 +264,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [bad-pdf](https://termuxvoid.github.io/tool.html?name=bad-pdf) | Create malicious PDFs that capture NTLM hashes (authorized testing only) |
 | [bitb-framework](https://termuxvoid.github.io/tool.html?name=bitb-framework) | Browser‑in‑the‑Browser attack framework |
 | [blackbox-framework](https://termuxvoid.github.io/tool.html?name=blackbox-framework) | Python‑based network analysis and exploitation toolkit |
+| [bloodyad](https://termuxvoid.github.io/tool.html?name=bloodyad) | Active Directory privilege escalation framework |
 | [craft-anything](https://termuxvoid.github.io/tool.html?name=craft-anything) | Reverse-engineering engine and AI-assisted rebuild CLI |
 | [cutter](https://termuxvoid.github.io/tool.html?name=cutter) | Free and open-source reverse engineering platform powered by rizin |
 | [dark-phish](https://termuxvoid.github.io/tool.html?name=dark-phish) | Phishing toolkit with 50+ templates (authorized testing only) |

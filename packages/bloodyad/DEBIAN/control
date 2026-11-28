@@ -1,0 +1,13 @@
+Package: bloodyad
+Version: 2.5.7
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: python, python-pip, python-cryptography
+Section: security
+Priority: optional
+Homepage: https://github.com/CravateRouge/bloodyAD
+Description: Active Directory privilege escalation framework
+ BloodyAD performs LDAP operations against Active Directory domain
+ controllers for authorized privilege escalation testing. It supports
+ cleartext, pass-the-hash, pass-the-ticket, and certificate
+ authentication, and can run through a SOCKS proxy. No root required.
