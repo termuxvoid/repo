@@ -1,0 +1,44 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+VERSION="0.28"
+NEON_COMMIT="09b9b5e69ba53111fe7759db1c53f649bc4c4f6b"
+BUILD_DIR="$TMPDIR/cadaver-build"
+
+rm -rf "$BUILD_DIR"
+mkdir -p "$BUILD_DIR"
+cd "$BUILD_DIR"
+
+curl -fsSL -o cadaver.tar.gz "https://github.com/notroj/cadaver/archive/refs/tags/${VERSION}.tar.gz"
+SHA256="43be0eeb552f8fa63929e0b7f2d8c60d1fa38eae1e96372d0eded729453a2d28"
+if ! printf '%s  %s\n' "$SHA256" "cadaver.tar.gz" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: cadaver.tar.gz" >&2
+    rm -rf "$BUILD_DIR"
+    exit 1
+fi
+tar -xzf cadaver.tar.gz --strip-components=1
+
+curl -fsSL -o neon.tar.gz "https://github.com/notroj/neon/archive/${NEON_COMMIT}.tar.gz"
+NEON_SHA256="bd60afd6fb04424de6d5ec02baa1ba1280080bf050cd232b7dd1b93d437d3185"
+if ! printf '%s  %s\n' "$NEON_SHA256" "neon.tar.gz" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: neon.tar.gz" >&2
+    rm -rf "$BUILD_DIR"
+    exit 1
+fi
+mkdir -p neon
+tar -xzf neon.tar.gz -C neon --strip-components=1
+
+# shortcut: bionic's unistd.h defines GETPASS_H, which hides cadaver's fm_getpassword
+sed -i 's/GETPASS_H/CADAVER_GETPASS_H/g' lib/getpass.h
+# shortcut: bundled K&R getopt prototype conflicts with bionic's ANSI declaration
+sed -i 's|extern int getopt ();|extern int getopt (int argc, char *const *argv, const char *shortopts);|' lib/getopt.h
+
+./autogen.sh
+./configure --prefix="$PREFIX" --with-ssl=openssl
+make -j"$(nproc --all)"
+make install
+
+cd / && rm -rf "$BUILD_DIR"
+
+echo "cadaver installed. Run 'cadaver --help'."
+exit 0

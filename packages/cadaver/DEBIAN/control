@@ -1,0 +1,12 @@
+Package: cadaver
+Version: 0.28
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: clang, make, autoconf, automake, libtool, pkg-config, sed, curl, tar, openssl, libexpat, readline, libiconv
+Section: utils
+Priority: optional
+Homepage: https://github.com/notroj/cadaver
+Description: Command-line WebDAV client
+ cadaver is a command-line WebDAV client for Unix. It supports
+ uploading, downloading, in-place editing, directory listing, locking,
+ and authentication over HTTP and HTTPS.

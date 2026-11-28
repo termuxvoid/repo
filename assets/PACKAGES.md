@@ -362,6 +362,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [archivebox](https://termuxvoid.github.io/tool.html?name=archivebox) | Open-source self-hosted web archiving system |
 | [arsenal-ng](https://termuxvoid.github.io/tool.html?name=arsenal-ng) | Fast command launcher with 200+ cybersecurity cheat-sheets |
 | [asciibanner](https://termuxvoid.github.io/tool.html?name=asciibanner) | Feature‑rich FIGlet‑compatible ASCII art generator with color support |
+| [cadaver](https://termuxvoid.github.io/tool.html?name=cadaver) | Command-line WebDAV client |
 | [cdxsummary](https://termuxvoid.github.io/tool.html?name=cdxsummary) | CDX summary and analysis tool for Wayback Machine archives |
 | [cheat-sh](https://termuxvoid.github.io/tool.html?name=cheat-sh) | Command-line client for cheat.sh – cheat sheets for programming languages and tools |
 | [cronitor-cli](https://termuxvoid.github.io/tool.html?name=cronitor-cli) | CLI for managing and monitoring cron jobs |

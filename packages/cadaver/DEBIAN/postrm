@@ -1,0 +1,8 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+rm -f "$PREFIX/bin/cadaver"
+rm -f "$PREFIX/share/man/man1/cadaver.1"
+rm -f "$PREFIX"/share/locale/*/LC_MESSAGES/cadaver.mo
+
+exit 0
