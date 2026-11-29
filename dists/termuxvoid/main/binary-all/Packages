@@ -3244,7 +3244,7 @@ SHA256: bca063011bfb7d1ccc983f4e3151bcc79be20247374f8adb1d423a37b1065729
 SHA512: 2b07908769cc00eb7a5217328f480f779b8461c028564bd960cd4c9b47030dc450c734113d9de8a4345d6ea0dc46351e11eb8d9a3b7528eb9fbcdf853747e488
 
 Package: opencode-v2
-Version: 2.4.1
+Version: 2.4.2
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: glibc, clang, patchelf, curl, tar, ca-certificates, bash, coreutils
@@ -3255,12 +3255,12 @@ Description: OpenCode 2 AI coding agent for Termux (glibc version)
  OpenCode 2 is the next generation AI coding agent from OpenCode.
  This package installs the official linux-arm64 or linux-x64 binary and
  provides the opencode-v2 command, alongside the opencode command from OpenCode 1.
-Filename: dists/termuxvoid/main/binary-all/opencode-v2_2.4.1_all.deb
+Filename: dists/termuxvoid/main/binary-all/opencode-v2_2.4.2_all.deb
 Size: 2316
-MD5Sum: bbcfe63bee54bcce7b0cdba040a3b3fa
-SHA1: 0498cb6dbd5da262a7af745b7963d9694722c798
-SHA256: 1008a5fa79e9a64232763660543b7f8f9f248191f08dde7f012366995bead9d2
-SHA512: 06d23a226153b5aaa662a799ad7325986390308517d23918b2c35eb1e1994685433b646cdc0ea7627aa79d3364025162bab57727bd2dc9f2b9c5d4e8b6ab6661
+MD5Sum: 195761b35d37a4ffabe9fdd3e59410f8
+SHA1: 171fd5804789c0eb9dfb5abb387976551efa8fac
+SHA256: fa0258e9790de0746c8c18e0b18d1e9af3287387e62dc3c97abb51a56846dcda
+SHA512: 013036c878e99bd2ee03af5a0c1533cbbd020ab2858cf0269cef14a9fff6ca5940b42a0c10eae70e20d612b39781207562b6c418848dc7e292159c9c37959204
 
 Package: opencode
 Version: 1.19.6
