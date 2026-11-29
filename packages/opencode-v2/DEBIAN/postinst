@@ -2,17 +2,17 @@
 set -euo pipefail
 
 PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
-VERSION="2.4.1"
+VERSION="2.4.2"
 ARCH=$(uname -m)
 case "$ARCH" in
     aarch64)
         NPM_ARCH="arm64"
-        SHA512="a2534a7e802e1da0ed1eb5ab96ac61d913d2a2749f0193c6265aeeeed30d78d4e51f22d2ad36c37bff8727abdd611a7b838c8a2d243c486dbae14fc80bb3e0b7"
+        SHA512="3822b417079d254432636a1a7e99d26aee8599df4a90bbe4aba7f68762e1e8316245287a148bad6db0627106e02559738162711bd077dec8e61384c1bb0ff161"
         LD_SO="ld-linux-aarch64.so.1"
         ;;
     x86_64)
         NPM_ARCH="x64"
-        SHA512="1584009e779594b9aacbceb6ebbe2fbd15648fcc87b990051c9195dd4086431a3c68a1b9f081cf2abb296f1aee55a8e7204a5bd2df0f78eeb71ffa16e2f246e4"
+        SHA512="8b1176874ea9f7d2c402b78fd03453a97d888012e428d6e744d36b064d1ae34938f12571de5d18c5c24e1dda2e8e25d69bdecae0b8d65d0edf092d271f0da55c"
         LD_SO="ld-linux-x86-64.so.2"
         ;;
     *)
