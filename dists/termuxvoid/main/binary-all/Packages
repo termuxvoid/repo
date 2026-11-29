@@ -2540,7 +2540,7 @@ SHA256: 7d3184e998d653c25feea6ee4dbe06af8fa64964a00ebf920a8d7b5387472399
 SHA512: 1c2b1e96952d734c8d6122dd8ec0d4faf545eb06f05b7d7c06cbc2f4c9594b9c9295de2f4203424e748969fed5bec65e64551876516b55d0ddb6548606d18f02
 
 Package: laudacode
-Version: 0.13.2
+Version: 0.13.3
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, tar
@@ -2555,12 +2555,12 @@ Description: Fast, lightweight AI coding agent for your terminal
  Supports approval modes, image input, streaming responses,
  12 color themes, ambient effects, session persistence, and
  slash commands.
-Filename: dists/termuxvoid/main/binary-all/laudacode_0.13.2_all.deb
+Filename: dists/termuxvoid/main/binary-all/laudacode_0.13.3_all.deb
 Size: 1744
-MD5Sum: ea42c1829ce683d3942eb00f308cc05a
-SHA1: be8cf814ff586ea929e6cea48b3b9b65e3b24cee
-SHA256: e1c7d04c1d8a76b5b781e687b9a5d0dc7849cbc8f9a9be3d27cc9baa2b7c29fe
-SHA512: f2c13e153ae0786a6af20b1cb1d9b88eaf16e6052041d6989a55ae7c7940dd3d982a6bcf08d7a178e374d8f3172d87b3b126a3853b7e239fd4facc6587c26429
+MD5Sum: eaed15674e8e92fac904deea8329535f
+SHA1: abc95b638100758dd98ae89cd0e7b991de50a5aa
+SHA256: af90c784be9b59c1dd53cdf21ce8fccc192e249d4b4a6e0ac1120556dcb9a5c9
+SHA512: 6390aadd8321adb1ebe42adb5a5e121e7191072ebc6499cd85af38b1e53e27f6fedd01e756ce821265ae381abc96abb440b742e2c9d0c1dc64f3d1e04baf0942
 
 Package: lazyvim
 Version: 1.0
