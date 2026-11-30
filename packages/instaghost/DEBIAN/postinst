@@ -5,8 +5,8 @@ GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
 NC='\033[0m'
 
-VERSION="2.2.0"
-SHA256="994680999cdc587262e773ba8a2364cc0c82fae63f594b67aab71ae9f42ffe8b"
+VERSION="2.3.0"
+SHA256="f53e468991092471d34525bb6eeac6f1e9d79dc8c158eef969d9264ff70c43e4"
 URL="https://github.com/Anon4You/InstaGhost/archive/refs/tags/v${VERSION}.tar.gz"
 BUILD_DIR="${TMPDIR:-$PREFIX/tmp}/instaghost-build"
 TARBALL="$BUILD_DIR/instaghost.tar.gz"
