@@ -2272,7 +2272,7 @@ SHA256: bebb79a1032bc5be7e091388ec210ff7021109b1091cdde12f69497c2216a1ce
 SHA512: da7e9319114f84e61ebd1ed21c66e115ceaf6e7b286ecb084d114a641ba7527e9af561d2380a7770fd9b466b90894e6a3a94e4df0a5739d6cbb9a6ccd59dfb4a
 
 Package: instaghost
-Version: 2.2.0
+Version: 2.3.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: python, python-pip, python-pillow, curl
@@ -2282,12 +2282,12 @@ Homepage: https://github.com/Anon4You/InstaGhost
 Description: Advanced Instagram OSINT and intelligence tool
  InstaGhost gathers Instagram profile data through instagrapi and ships
  a CLI, an optional local web gateway, and a Telegram bot.
-Filename: dists/termuxvoid/main/binary-all/instaghost_2.2.0_all.deb
-Size: 1792
-MD5Sum: 729f48eb6084d440b7f74fd26badb215
-SHA1: 74f6d57adb85fd7d7c27371d29e23e5c8aa79f86
-SHA256: d6d01a5b4a0217a3c72050bea93d608dc864d3d21beb900c8df9fa1f25f60526
-SHA512: 97c8968a9c2474cb658fdc5301a0738f9624d6c0110d9c8dda7a248503c538235ae82abb2fa39040f0f86e94cd07b9b7cc0e5ef7a2672b82d42bf20d082452f7
+Filename: dists/termuxvoid/main/binary-all/instaghost_2.3.0_all.deb
+Size: 1796
+MD5Sum: 5364461c45c9971959e2f1b9eb19f1ac
+SHA1: ea476846a237ec04d0bf2e06c000251db05f92c7
+SHA256: fecc8e52da1ea020b8adfec3f0fc83f8197de3b88fc6c3923109f33e2f386b7a
+SHA512: c79b06ccc0fc10a8808d91a1bd84bed6cb0597f10a87d1a09dbfcd0a2a7d8028f6ff030384291e0b1b46adbc5d61f6a7ea75ceaab64650a3bbe43ad6a308843f
 
 Package: instajack
 Version: 1.0
