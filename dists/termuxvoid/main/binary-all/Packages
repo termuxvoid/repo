@@ -3793,7 +3793,7 @@ SHA256: 7f100baf70449c613081da4cbcaa377142f0776d1bc1aa1e0b13ade19546a2f6
 SHA512: ae074bd923d5d080c1a73268f19154cfd9240f4cd164378cc23ab4802ca56df151fae7dbb395d532ff3c6f6df1b4c1d55bf88a29f41c5e05406589f1249b74ed
 
 Package: qrylz
-Version: 1.0.5
+Version: 1.0.6
 Architecture: all
 Maintainer: Anon4You
 Depends: openjdk-21, wget
@@ -3805,12 +3805,12 @@ Description: APK signature-verification patcher
  re-signed with a different key. Merges split APKs, reads the original
  signing certificate and injects a tiny payload - output stays unsigned,
  sign it yourself afterwards.
-Filename: dists/termuxvoid/main/binary-all/qrylz_1.0.5_all.deb
+Filename: dists/termuxvoid/main/binary-all/qrylz_1.0.6_all.deb
 Size: 1520
-MD5Sum: bc255e757d3eb0b8e77ea41ac2109044
-SHA1: 72274f1d674e6e0db47097470a199d8f4c360e69
-SHA256: c0e1a604671bc1022afa22af70d05327a7c8e24d5f874bd4b15ba0a47f31d3d4
-SHA512: c27a10949febfa31081d538ddbe5720974de279656de47f71f1fa2756a19de8a965ca05814901d04650306e83435387a26b55518910f4bcdfb263ba240bf4564
+MD5Sum: aced639f9f4601680cb9bfccf9b80675
+SHA1: 5bb6c3a6c0c3149b4cb95ad0613ee6d02bfb7beb
+SHA256: b31bc86538a8a3b56e4d6091015cff713dbfb30e0b4fd00fc6159514628ab956
+SHA512: 577e1291a64849bb18db5e196f9109a3aab48175ec466995bd2bbcba61b9a17f5627d840934ed0b44b2625873566fb96011dbcfb28327412efee47bb8cb5beb9
 
 Package: qsreplace
 Version: 0.0.3
