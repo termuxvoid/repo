@@ -2,7 +2,7 @@
 
 INSTALL_DIR="$PREFIX/share/qrylz"
 LAUNCHER="$PREFIX/bin/qrylz"
-JAR_URL="https://github.com/Anon4You/Qrylz/releases/download/v1.0.5/qrylz.jar"
+JAR_URL="https://github.com/Anon4You/Qrylz/releases/download/v1.0.6/qrylz.jar"
 
 echo "[*] Setting up Qrylz..."
 mkdir -p "$INSTALL_DIR" && cd "$INSTALL_DIR" || exit 1
@@ -16,7 +16,7 @@ wget -q --show-progress "$JAR_URL" -O qrylz.jar || {
     exit 1
 }
 
-SHA256="29b09a9df28e38bebad21a51082ce67b6a67c2056c7f35bba77d09a53c4ceae7"
+SHA256="eed56657d79b44bb884daa12aac0f47c8dfff19016a4d4eb5cc1e072ca7f16ff"
 if ! printf '%s  %s\n' "$SHA256" "qrylz.jar" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: qrylz.jar" >&2
     rm -f "qrylz.jar"
