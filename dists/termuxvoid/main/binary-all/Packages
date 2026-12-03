@@ -4602,20 +4602,20 @@ SHA256: b10c9dec1d4318c40bd26000cb6d93b85eca6fb20954ee19a1797bb502eee621
 SHA512: 6fee3210223170804291a9ff94ec398861338fcd0b3c2dd04ed0d6806057247e435dc1b63a712f1b5f8ac59ce881c19a63a7d81a53ff7827c1743f35a14e2a94
 
 Package: termsploit
-Version: 1.0.1
+Version: 2.0.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: git,curl,python,build-essential,cmake,ninja,libopenblas,libandroid-execinfo,patchelf,binutils-is-llvm,rust,jq,python-pillow,nodejs,qpdf,libiconv,libxml2,libxslt,dnsutils,whois,php 
-Installed-Size: 1 
+Depends: python, python-pip, python-cryptography, golang, make, curl, tar, qpdf, dnsutils, whois
+Installed-Size: 1
 Section: security
-Homepage: https://github.com/Anon4You/termsploit-framework 
+Homepage: https://github.com/Anon4You/termsploit-framework
 Description: Pentesting framework for Termux
-Filename: dists/termuxvoid/main/binary-all/termsploit_1.0.1_all.deb
-Size: 1744
-MD5Sum: 69c154b5d83048917776d3dac6e2a1e5
-SHA1: 3cddbf94ce4b9a9f8e04c1178c767251f442410a
-SHA256: 935b8e488bd7c7e07e466fe6254927cf9311ef2096bad3e2271caa54e40eb52c
-SHA512: 62511e13b16bc07965d58dd76b8c6e311551a7ad1ff7c2f994e903c212f8bc1f5f128cfb44d7d5db7bc0243dfa354a587dd2a67774269fa082fcda2f61923e35
+Filename: dists/termuxvoid/main/binary-all/termsploit_2.0.0_all.deb
+Size: 1756
+MD5Sum: 8fa2c518e85cf0b49590797d6ebff3cb
+SHA1: 88947b4160ce2653c6dddaef676c8603cabd0c46
+SHA256: 3ba161be768f2b6a3530e33d5d8dbb134d425264ce21f1478ceed98d5634c2a3
+SHA512: a5e76963f76c38dc91a9204bd907687b95fdca15933c21b2c5278174a4736a03fb348b3779cb6f0e9d93122d55a7e467b7460832aadc2f5eb93895ad87756e79
 
 Package: termux-ai
 Version: 4.0
