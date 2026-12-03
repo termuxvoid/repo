@@ -1,3 +1,8 @@
 #!/data/data/com.termux/files/usr/bin/bash
-echo "[*] Termexploit-Framework removed.."
+set -e
+
+rm -rf "$PREFIX/opt/termsploit"
+rm -f "$PREFIX/bin/tsfconsole"
+
+echo "[*] Termsploit-Framework removed."
 exit 0

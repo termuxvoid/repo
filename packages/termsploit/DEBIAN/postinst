@@ -1,14 +1,48 @@
 #!/data/data/com.termux/files/usr/bin/bash
-export ANDROID_API_LEVEL=$(getprop ro.build.version.sdk)
-termsploitDir="$PREFIX/opt/termsploit"
-git clone --quiet https://github.com/Anon4You/termsploit-framework $termsploitDir
+set -e
 
-[[ -d $termsploitDir ]] && {
-  echo "Installing requirements ..."
-  chmod 751 -R $termsploitDir
-  pip install --extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary setuptools wheel packaging pyproject_metadata cython meson-python versioneer requests tqdm aiohttp bcrypt pikepdf requests[socks] bs4 urllib3
-  npm -g install bash-obfuscate
-} || {
- echo -en "\e[31mE:\e[0m termsploit directory missing ... \e[33mAborting.\e[0m\n"
-}
+VERSION="2.0.0"
+SHA256="08a88839dfc52158e69a7064416fffcbca60b1a7f0239dd1608468f4c60019b5"
+ROOT="$PREFIX/opt/termsploit"
+BUILD_DIR="$TMPDIR/termsploit-build"
+
+rm -rf "$BUILD_DIR"
+mkdir -p "$BUILD_DIR/src"
+cd "$BUILD_DIR"
+
+curl -fsSL -o src.tar.gz "https://github.com/Anon4You/termsploit-framework/archive/refs/tags/v${VERSION}.tar.gz"
+if ! printf '%s  %s\n' "$SHA256" "src.tar.gz" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: src.tar.gz" >&2
+    rm -rf "$BUILD_DIR"
+    exit 1
+fi
+tar -xzf src.tar.gz -C src --strip-components=1
+cd src
+
+echo "Installing Python extras..."
+python -m pip install phonenumbers dnspython pypdf prompt_toolkit || \
+    echo "warning: some Python extras failed; core still works"
+
+if command -v go >/dev/null 2>&1; then
+    echo "Building Go tools..."
+    make build || echo "warning: Go build failed; Python fallbacks will be used"
+fi
+
+rm -rf "$ROOT"
+mkdir -p "$ROOT"
+cp -a . "$ROOT/"
+
+mkdir -p "$PREFIX/bin"
+cat > "$PREFIX/bin/tsfconsole" <<'EOF'
+#!/data/data/com.termux/files/usr/bin/bash
+PREFIX="${PREFIX:-/data/data/com.termux/files/usr}"
+export TSF_ROOT="$PREFIX/opt/termsploit"
+export PYTHONPATH="$TSF_ROOT${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -m tsf "$@"
+EOF
+chmod 755 "$PREFIX/bin/tsfconsole"
+
+cd / && rm -rf "$BUILD_DIR"
+
+echo "termsploit ${VERSION} installed. Run 'tsfconsole'."
 exit 0

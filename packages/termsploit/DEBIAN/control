@@ -1,9 +1,9 @@
 Package: termsploit
-Version: 1.0.1
+Version: 2.0.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: git,curl,python,build-essential,cmake,ninja,libopenblas,libandroid-execinfo,patchelf,binutils-is-llvm,rust,jq,python-pillow,nodejs,qpdf,libiconv,libxml2,libxslt,dnsutils,whois,php 
-Installed-Size: 1 
+Depends: python, python-pip, python-cryptography, golang, make, curl, tar, qpdf, dnsutils, whois
+Installed-Size: 1
 Section: security
-Homepage: https://github.com/Anon4You/termsploit-framework 
+Homepage: https://github.com/Anon4You/termsploit-framework
 Description: Pentesting framework for Termux
