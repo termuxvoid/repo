@@ -1,8 +1,8 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="2.0.0"
-SHA256="08a88839dfc52158e69a7064416fffcbca60b1a7f0239dd1608468f4c60019b5"
+VERSION="2.1.0"
+SHA256="298979da88188637e6e7db8f21c7ad0daf2c8050156b6a6c38a6ebdbab84752b"
 ROOT="$PREFIX/opt/termsploit"
 BUILD_DIR="$TMPDIR/termsploit-build"
 
@@ -20,7 +20,7 @@ tar -xzf src.tar.gz -C src --strip-components=1
 cd src
 
 echo "Installing Python extras..."
-python -m pip install phonenumbers dnspython pypdf prompt_toolkit || \
+python -m pip install phonenumbers dnspython pypdf paramiko prompt_toolkit || \
     echo "warning: some Python extras failed; core still works"
 
 if command -v go >/dev/null 2>&1; then

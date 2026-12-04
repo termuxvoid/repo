@@ -1,17 +1,17 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="2.1.332"
+VERSION="2.1.336"
 ARCH=$(uname -m)
 case "$ARCH" in
     aarch64)
         TARFILE="claude-linux-arm64.tar.gz"
-        SHA256="e9378099be748c8dd473884ec47cf8eea5dfcc3ae70cfaeba2695d06846d28f2"
+        SHA256="0ed046476e107e47d1464330c4ab51d0e7337da99b53aa03592cad99c329887e"
         LD_SO="ld-linux-aarch64.so.1"
         ;;
     x86_64)
         TARFILE="claude-linux-x64.tar.gz"
-        SHA256="cab5bc60de00f7238b7974d281db4c177385490744ee44b329f6509e1606ca3c"
+        SHA256="e317697c3f95db4c980335a467a6947604951e977ac623691e4cb8845c37b86c"
         LD_SO="ld-linux-x86-64.so.2"
         ;;
     *)

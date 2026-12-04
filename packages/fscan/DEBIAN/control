@@ -1,5 +1,5 @@
 Package: fscan
-Version: 2.2.2
+Version: 2.2.3
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip
