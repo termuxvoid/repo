@@ -704,7 +704,7 @@ SHA256: 3b3cc200a54033071a934a366b9e62b4969cdb304e3d2e658ac42e0e8dc4ef78
 SHA512: 29e5c9863dbd0ed7234c03a1a624fce344e94314bf70dec89cb8e2b52791d3e56a503cb393e71931f25b76568688767bb35f54a92f6ea7da46961b1749dc9ff8
 
 Package: brutespray
-Version: 2.7.8
+Version: 2.7.10
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip
@@ -717,12 +717,12 @@ Description: Brute-force attacks from Nmap output
  - Multiple service support
  - Parallel attacks
  - Custom credential lists
-Filename: dists/termuxvoid/main/binary-all/brutespray_2.7.8_all.deb
-Size: 1316
-MD5Sum: da67f63dd1c08e6291715754f5246232
-SHA1: 9e986a9400d57c03dde0add5894cdda4522a6bc8
-SHA256: e12eeea027c54b83f605e9028964e561db50fbd4926d16d56d5c5e307f95432a
-SHA512: 95b7ff3c0597a77dbd0f67cb9fae4cc11c27ba83bc9b61955e28115cf5acba965119f43fcdd68186a40ab900972875e6fce596d5bf097ace6cc9124aacaffc6c
+Filename: dists/termuxvoid/main/binary-all/brutespray_2.7.10_all.deb
+Size: 1312
+MD5Sum: 73ccc72802a420eeb502aed06338a753
+SHA1: 593121eff5f43d012d519220b29c194c11ae74f2
+SHA256: 9c2da44cebc877effb9940cbef73c6cc89fe39dfb72b7776868c615b74bcbf3f
+SHA512: b1b3084b1207902ed2db9c649fc7085d78dc9e5e8d6cf96e0b8b38095248a9f22c192e4b01aea2e3442b5af4dc1fce0c95a9485edf67a2786ea40bebdc9ae8a6
 
 Package: bun
 Version: 1.4.5
@@ -922,7 +922,7 @@ SHA256: a2c6a90e169595b763a854cbc8bd8a9edcdece93718ac9a3e82aabd14787cd7a
 SHA512: 182982d3e4ccb136d298565bd1058686815500b75a7790128b598cc8e52837021be0cfd1721d6f48fcd334acc440a2390a8f39d6d7b7f624da4ef9174ac25e5b
 
 Package: claude-code
-Version: 2.1.332
+Version: 2.1.336
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: glibc, clang, curl, tar
@@ -933,12 +933,12 @@ Description: Claude Code - AI coding assistant by Anthropic
  Claude Code is an AI-powered coding assistant from Anthropic.
  This package downloads and installs the official binary release
  with a glibc wrapper for Termux compatibility.
-Filename: dists/termuxvoid/main/binary-all/claude-code_2.1.332_all.deb
-Size: 2304
-MD5Sum: da839ecf76a2c35a0c054f6bdfb5964e
-SHA1: 1829a8825fde110ec627cd33b8318aa202e02c86
-SHA256: e38bd7d0fe993af5decf5449c805cecf780e295e477fdca3a71d77bf87d49cee
-SHA512: 17bb56dead6b243a54e65c6fa7ffda9d0ef5c69b5ce1de60ea0181ea85393cbe06586f1898f1ad34150139f72f7915eb2dcbad4e2d70aaf51711d674d09cc30e
+Filename: dists/termuxvoid/main/binary-all/claude-code_2.1.336_all.deb
+Size: 2300
+MD5Sum: ac7dedd6c4f13882255cfc6e2ac8203f
+SHA1: 39d03918ebc78e960738d26ff99c4800923086a6
+SHA256: e444a938a9554be40fec4d9b9bd8b952063dd09ed0f2b042e585925b3ccc39a3
+SHA512: 1b6befceef705db34d5ea44d8542cb8fd0c7eb3775f99959ea2e6b51688d653f43dba0c0937ae102914fb6a5295b28db98a5fea09a881fd1524d51c10bde6292
 
 Package: cloudflare-gui
 Version: 1.0
@@ -1002,7 +1002,7 @@ SHA256: eda34d1f39d26e65398201cefb4cb7749b99cf7337520fe9a5ecfdf93b72099c
 SHA512: 6f85fefbf33be76aa95834f2654441d66b533b23cc046d77864e8c4015e34e1feb499e38d1f02d9bbeba99e6608a27777d45ddc525e00a23cb956d6762dee7b4
 
 Package: copilot-cli
-Version: 1.0.115
+Version: 1.0.120
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: git, gh, glibc, clang, python, curl, tar
@@ -1013,12 +1013,12 @@ Description: GitHub Copilot CLI (glibc version)
  GitHub Copilot CLI brings AI-powered assistance to your terminal.
  This package uses the glibc build and includes a wrapper to run
  inside Termux's glibc environment.
-Filename: dists/termuxvoid/main/binary-all/copilot-cli_1.0.115_all.deb
+Filename: dists/termuxvoid/main/binary-all/copilot-cli_1.0.120_all.deb
 Size: 2176
-MD5Sum: adc537d75bf6cba43f9234b71cf1c928
-SHA1: c4c829a070a9719c2bf32c665a81483511f76dda
-SHA256: 5b49716f3f2a356fa6d94513d8a9ba568c2d54c23f699d5cbb6be6d2b6057de7
-SHA512: 7e0f8a9686b67fde671bc6a5dc5d74319b9712aa630a30ef5c06badc1aff009057ee657c20705920679f3b3cf11111c66566db4860e32c3303d2a149ad606328
+MD5Sum: 61a56bf1ab13b6342b8f3051ef4f306b
+SHA1: f256d126029d54f70eb82a9b4efa4542c6c8b763
+SHA256: da40e95ec1b06df1224f2b977deb54df78fcaad4ce1b16c9d5b878eb6b14f11c
+SHA512: 0c1cec708b5fd25c249038689801c8b284e3058762fdaa19f056842c6e815553afad3f798f407f69d980fcae1606d922c8d82bc76eebf85a82dc9226049ac37c
 
 Package: craft-anything
 Version: 0.6.1
@@ -1643,7 +1643,7 @@ SHA256: a1b1c8701420c7f52181e2244a618b3761ced2b12cf94b82e04d16814fac465d
 SHA512: db3cd2560ab9ff7818508062bcb002a0caca45887edab2e903ffd1ecee5a440dc1854903410530c3c01b277e8d82d56a8ca58a7357503bd983dd4d5eb1575ad6
 
 Package: fscan
-Version: 2.2.2
+Version: 2.2.3
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip
@@ -1654,12 +1654,12 @@ Description: Intranet penetration test tool for scanning vulnerabilities
  fscan is a comprehensive intranet security scanning tool that
  performs port scanning, web fingerprinting, weak password detection,
  and vulnerability exploitation in internal network environments.
-Filename: dists/termuxvoid/main/binary-all/fscan_2.2.2_all.deb
+Filename: dists/termuxvoid/main/binary-all/fscan_2.2.3_all.deb
 Size: 1336
-MD5Sum: cb765f04d572feb582d215dd5ba5fca6
-SHA1: b5c2e62bcad3ef6be215fd2ec80a053cdb5dfc3f
-SHA256: 9a0c894dc4923ecc70b3edf4f88b102d3d81245ae13a0a78cacf98090dec9797
-SHA512: 7e630bf82eb41666109b250fcd0deb0fa83340e08a43994377eca66a9e827907d1ae5ab32fcbcda7d168a8247421496c2660bb973d2073fa9cedb321662cb685
+MD5Sum: bde262c268fefd3b5c3cbbbdf246121b
+SHA1: 6e4b21fd79ad9fde5cf312fe0e6ee6688d1a1e0d
+SHA256: 42088b3198a3e6bb8a87b5826be0a5d8cb7903a945e7e7f23f5411e85a721845
+SHA512: 05fc2289e8324b8006f8c9bd152f7d5bc8874c3c9b9b9a595c842b962dfd02a3faa3d0dc3a8fd8af5aeb4198a4aac8141aae80cd7bd209be6bf1f1ec580689cb
 
 Package: fuckyou
 Version: 1.0.1
@@ -2238,7 +2238,7 @@ SHA256: 619c469a16faa606743d72d95fb67e9ecab1bf3370507d9ac1c122ea1870c080
 SHA512: 06a8eb1546741d14235abdc06137ceaa9ea650f134df3afe776404f250b2da56b9fd62ea6f42f0e8788ae300afc22d356990ac748e8034e90d91e01e9570f972
 
 Package: ia-get
-Version: 0.2.0
+Version: 0.3.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: git, rust
@@ -2248,12 +2248,12 @@ Homepage: https://github.com/wimpysworld/ia-get
 Description: Internet Archive Downloader Tool
  ia-get is a command-line utility for downloading files from the
  Internet Archive. Built with Rust for speed and reliability.
-Filename: dists/termuxvoid/main/binary-all/ia-get_0.2.0_all.deb
+Filename: dists/termuxvoid/main/binary-all/ia-get_0.3.0_all.deb
 Size: 1260
-MD5Sum: b36732656aeb173ab9c232489fa8d860
-SHA1: 34896a8d708fb0e12bbe37676bec0a919ac62d4d
-SHA256: 003f9b9a76063b8737159cad4d42a4e4daa7c40a6e01f45fb89a8c86c9bb5849
-SHA512: 13ee8f0502be8efaf91d6c7e675d4df3a830d067959e1f8fd6094fe013de83b5584a3226b0d02f018c7247db6b06117fc2f9f6ec24a79fafc9c60846ee4b6cd8
+MD5Sum: d0d539201f81568f8616d479a3f924c3
+SHA1: 24833a27b67ff5900dfc03bb5415e01c3a8e3be1
+SHA256: 18f4166e9e1f1bb03722755c729ac19fa703d424d2d90a465333ff87da591ee9
+SHA512: 9e6d16452b548d2193f88fcd5d146a1773560b6f1a6033eb14377fff784a0996534bfbc3121ca00b072b02053ca55a63bb0447b60c6454de65b1d42f800a6a81
 
 Package: infect
 Version: 1.03
@@ -2370,7 +2370,7 @@ SHA256: 6f47f9957c73f54335182b9a6c000efd5ddd75b3071ba44a916d20ddf3193856
 SHA512: 27d2b5f54f9fab593bb01e0a92d68724d6fc47366c6b5b6feaf2265ff3fe98a7926e05884264db509830f9856c7e22c94de9f49520821967e937391aa13bd8e3
 
 Package: jcode
-Version: 1.0.3
+Version: 1.4.0
 Architecture: all
 Pre-Depends: glibc-repo
 Maintainer: Alienkrishn [Anon4You]
@@ -2383,12 +2383,12 @@ Description: Terminal coding agent harness
  persistent memory, and MCP support. This package downloads the
  official Linux binary and patches it to run inside Termux's glibc
  environment.
-Filename: dists/termuxvoid/main/binary-all/jcode_1.0.3_all.deb
-Size: 1828
-MD5Sum: d0425a6438f73ea77a7b27eb271f65d3
-SHA1: 3aadfdcc246066e15acb353dd4d26f0c1dae2644
-SHA256: 763e0f85a7e91e443df724e17c0ea0fb7e1a14fa0f1a9dfa3114358d469a7560
-SHA512: 58f0432bb4ea3db6fcbdc244a78e0d451bd4e84385eff59ae87023f3cee56155c0498a49a670bfffb07b3bf30c383349c5328e85004b48e7882148aafe43202b
+Filename: dists/termuxvoid/main/binary-all/jcode_1.4.0_all.deb
+Size: 1824
+MD5Sum: f7d36f7ea38c0c277c6aab5e85ce7dbb
+SHA1: b7bf0196aba83e4267a52d6b830395bcb5386a10
+SHA256: cc55130b31b3364b140a787a5080bf3bfd821bd7f68a847521d03a77a8ac33d1
+SHA512: 448a4228de009b6d932a6441967d5d8662b4eed4790b7962fe5f1a6466fddb6a774ac208dac0c8add4dfbf93ec97884522b0098f0e4dcfaedcfccc858d4dbe13
 
 Package: john
 Version: 1.9.0
@@ -2445,7 +2445,7 @@ SHA256: 331f381c850e21e5622d4f9ac5bccca589f5c83cb767c1ef4e71c560a53ba4a4
 SHA512: b4c17e0bd6faeec60bf9aa616ddb11a0d3131c76c1018aed2075de465ce65da57d4cc4387b261e590e25d7a23b6166bbea022f8ed751343583377793f2f58b75
 
 Package: katana
-Version: 1.8.0
+Version: 1.9.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip
@@ -2456,12 +2456,12 @@ Description: Fast, passive and active web crawler
  katana is a next-generation crawling and spidering framework designed
  for speed and efficiency. It supports standard and headless crawling,
  form filling, and JavaScript rendering.
-Filename: dists/termuxvoid/main/binary-all/katana_1.8.0_all.deb
+Filename: dists/termuxvoid/main/binary-all/katana_1.9.0_all.deb
 Size: 1352
-MD5Sum: a6bdd637a6ebdb3509a377e79e5aafc1
-SHA1: 8663644a496cc2b966074827590765684efabf82
-SHA256: c85479b247f812b59798e3e8913fa5be6521e4ca8df3c053dd39685861070492
-SHA512: 39ce44238ce21fe9c4ff8ac6d51a7b92d38f43f8e87f869107168c6788d69ee802f36df478628cf17cf869724aa9745cd124ae517542568b5e1e3b67fcd67fa0
+MD5Sum: 81d2ee2f116187f3502a0b3df234e3ed
+SHA1: b465e11253ad2fb071741c7cd703924902dfeedb
+SHA256: 71ece3d311be0e91471d2684df8cb1a1df1ad5b2325f1d13ea14ea6552d91c61
+SHA512: 24bc83135af66d8d923569ed255105ca206d6a81ceb1a3cb580809bc82edc62e31b00df7fa30a0e52931756883e7ebaeb45a495a1f79dc7d6ce2f486c18736d9
 
 Package: kerbrute
 Version: 1.0.3
@@ -2800,7 +2800,7 @@ SHA256: d058a19c668e31de52e9d95b3591158c5d37b02030f8843e5bc87d8ccba8cc5f
 SHA512: 4e8ba617bf3bcfd3564bf0ca626fdffb54672a74f55db9848939c9c34c3ccc053ec41adc57cf586f37f71662f2a8c153ceaaf35145000c077482cf7bb2649a45
 
 Package: metagoofil
-Version: 1.5.0
+Version: 1.5.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: python, python-pip, git
@@ -2813,12 +2813,12 @@ Description: Search Google and download specific file types
  local machine. Useful for OSINT gathering and penetration tests to
  determine what files an organization is leaking to search indexers.
  It defers metadata analysis to tools like exiftool.
-Filename: dists/termuxvoid/main/binary-all/metagoofil_1.5.0_all.deb
-Size: 1324
-MD5Sum: f10781d6cce6a788ef97e5abcafa8bc7
-SHA1: 256902ccf828dcd1a5b4fe917d108cf4c72a48d9
-SHA256: e21cacd186574069ecb9368a97bccbe36b481cf890e5a9a63caf76a951f6be79
-SHA512: 5bf05c96e02619c4aeaa5a532eaccadd442c39946de019b26ba1c7c40c672d9377edbca6ca66333771e4ce4655dfe24ecb10a1fe13fb77c3c0f09e4077caeac6
+Filename: dists/termuxvoid/main/binary-all/metagoofil_1.5.1_all.deb
+Size: 1320
+MD5Sum: 2abb3f10a11cf6e64782c22b342520d0
+SHA1: 6654dd51c87ce2b533c2566edfb8d79376444c1c
+SHA256: ba8bd28d491f637b2c3f3b5e61e2481f92de1d1f1420792169d03322dc35939b
+SHA512: ed49c90778fe5118cc99530f945b9db27ad083bbe56640a0402042f2d346aee5ecc5bcf37cde6dc50064e06d5d2828dac0354b247c93caf9f771c48a229b440c
 
 Package: metasploit-framework
 Version: 6.4.142-dev-4
@@ -2839,7 +2839,7 @@ SHA256: 10b6d5d899fed0bc7c699b6b37d9773bdc5c0d5bb6cb780dec858dc83ce37c98
 SHA512: a630092b2794b68f5972a4dd2701cea3d6ba4720a4566b384562db5de9886da5d9fd452a06f723fd053dc8c77e445cf2d46a109cde8a4c6f96c8fd33b3253860
 
 Package: mimocode
-Version: 0.1.17
+Version: 0.1.18
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, clang, glibc, tar
@@ -2850,12 +2850,12 @@ Description: AI‑powered coding assistant (glibc wrapper for Termux)
  MiMo‑Code is an intelligent code completion and generation tool.
  This package downloads the official Linux ARM64 or x86_64 binary
  and runs it inside the Termux glibc environment.
-Filename: dists/termuxvoid/main/binary-all/mimocode_0.1.17_all.deb
+Filename: dists/termuxvoid/main/binary-all/mimocode_0.1.18_all.deb
 Size: 2252
-MD5Sum: 10ce8eba26b31f25ade780882380c069
-SHA1: 8df15fe38d9fb569fb1ca2eb38109e1063802d43
-SHA256: 879ad71eb300215d4aa7410a602117cffd79704111152718a2d038276fb9a6c0
-SHA512: 7a9fba149a6ce46538ddf2039bb7de6d8d8c4c9707e363cfa9f04b7a946641fbfafabdec466be6d72463ebaa690ece57390140bb2f41d64689917e5d7c38e3fc
+MD5Sum: 9a3177d3c252ae3bb5b250bc9eab8293
+SHA1: eeec0de4e7163fbc3b4bb21fa71b0b5820112f55
+SHA256: 667654eb4170541dd218bcb614191a69554939fbd08f99606313cd19c5f33adc
+SHA512: 5924a056d001312ce9f879564830f8869665e94cf9864b9f92222329126d264cca4ac610137d0148fa2735f84b6054e3cc493feb5224cecc1f624dcf37e26fe3
 
 Package: mitmproxy
 Version: 12.3.1
@@ -2994,7 +2994,7 @@ SHA256: c3ea77f4e884cc390773e2a8d219efe2f12c16fd991e69b4aa18cb2b2d396918
 SHA512: 8f13ffe14034eb02c772fc3a11e8eb304b749a04364e5b1ded00c9e876b23f972e0f47bd9bd71569842ec4fe05959fb64555d3193eca74dbb7b0711401058cf0
 
 Package: naabu
-Version: 2.7.0
+Version: 2.8.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip, libcap
@@ -3005,12 +3005,12 @@ Description: Fast port scanner written in Go
  naabu is a fast port scanner designed for reconnaissance and
  network enumeration. It supports SYN, CONNECT, and UDP scans
  with high performance and low resource usage.
-Filename: dists/termuxvoid/main/binary-all/naabu_2.7.0_all.deb
-Size: 1356
-MD5Sum: 9f1f2fca8224aaca57bf3a49570bd3cd
-SHA1: 7ce9f1e7f816ea0e208c8b01cf63409c85110ad5
-SHA256: 71e85f4b5e1047fe05f525727c4400b65896ccba50d43c1fb0e78d88e010bef3
-SHA512: 20dc2d64dac31de78780cb93b48a738eb212582c140d5062515ced84c44d065c1bde200ed58f3a385e4d80390ce54a503b83f50c455bc5867f1386e1f4d87537
+Filename: dists/termuxvoid/main/binary-all/naabu_2.8.0_all.deb
+Size: 1352
+MD5Sum: 1ec7c5b6f11caa736b6bc1f6e8078112
+SHA1: d946a4e6ad6f68e63bbba4c0234ac5db54c1ad8d
+SHA256: 6aba44b7e953f1cccad9997ebbb568b779a7c0f64c4a09d2ba0cdd921c4f97a7
+SHA512: 5210c9dadf4f7285f6fb94ba27b5e80dfdfe706cb45d48b0938ef1872b1158b1fa5a5f22868a9b8c4b4202494538f2c7f16f43c802033a7874da021088482e2b
 
 Package: nethunter-cli
 Version: 2026.3
@@ -3225,7 +3225,7 @@ SHA256: 88634036f3c8b3a33e5ea1416db7b4209a145076a5946ec739e7817b69e70f31
 SHA512: 6b703df19194b8d1f77aab3b50f66e44a2e3a2add557b482e59a7110465a783c4fbfc23858c7c44c4624d6063efc9e1661f3de0c136a4c584bc39066f4af8f65
 
 Package: openclaude
-Version: 0.37.0
+Version: 0.38.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: npm, ripgrep, proot
@@ -3236,12 +3236,12 @@ Description: Open‑source coding‑agent CLI for cloud and local LLMs
  OpenClaude provides a command‑line interface for interacting with
  large language models from multiple providers (cloud or local),
  with features tailored for coding assistance and automation.
-Filename: dists/termuxvoid/main/binary-all/openclaude_0.37.0_all.deb
-Size: 1080
-MD5Sum: 0af394e9889b3d2d9d35ac1d97dc55a3
-SHA1: 340969178d314f104fe3e85efbc4eb8a23101f0a
-SHA256: bca063011bfb7d1ccc983f4e3151bcc79be20247374f8adb1d423a37b1065729
-SHA512: 2b07908769cc00eb7a5217328f480f779b8461c028564bd960cd4c9b47030dc450c734113d9de8a4345d6ea0dc46351e11eb8d9a3b7528eb9fbcdf853747e488
+Filename: dists/termuxvoid/main/binary-all/openclaude_0.38.0_all.deb
+Size: 1076
+MD5Sum: 1e426e38af8e599f0882801c45c8ec21
+SHA1: ddcdf1d40398d60e074382350f9ec89558a6808d
+SHA256: 9069378d70fb7fc11b1c4fbcdeeb2e5f4cbbe808ba3c9fd41324d13314fb79db
+SHA512: cc488ce190fc9c67830f5780bd3390827dd63a62f258a951942dc2e71e3bb6802c34b9774e8abd1b40c0fa9f0890a7025a3c6a64bb22948473dffa97413d7fac
 
 Package: opencode-v2
 Version: 2.4.2
@@ -3833,7 +3833,7 @@ SHA256: 6eff315d49f29038eb8e8aa76bb46c1793a10d37faa1ed976a2bea096b32d441
 SHA512: 79038865cb22da7be69710f5881c92f7059a78716e83db497b3388c27e8a26da69c76dacec255a4080bd8885a9700fd31414f0f50554c289ba32ec422a04db8d
 
 Package: quichash
-Version: 0.1.2
+Version: 0.2.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: rust, curl, tar
@@ -3845,12 +3845,12 @@ Description: High-performance cryptographic hash utility with SIMD optimization
  SHA-2/3, BLAKE2/3, and xxHash, using parallel processing by default.
  It also verifies checksum databases, finds duplicates, and writes
  QuicHash, hashdeep, and JSON reports.
-Filename: dists/termuxvoid/main/binary-all/quichash_0.1.2_all.deb
-Size: 1500
-MD5Sum: 6881ba508f966e8c15f703dc9f5a1453
-SHA1: 7debfc44b9b35bab754fb521cd013559d58b0f76
-SHA256: 70e1599ebe061a3666e5459396f975cdfcd34382d9205c0e999b78c674cecb7f
-SHA512: a1ddfd501589ae0e650d5c51a67de7578603c6598ff9efe7fd68242c4ee9cfe015ff2a00965dd706a7dcf80d3ee1f853c3d0d740bac7ad0acf753a86b0060f3d
+Filename: dists/termuxvoid/main/binary-all/quichash_0.2.1_all.deb
+Size: 1412
+MD5Sum: 3f52b87b788fe596d3239ad8103dd102
+SHA1: 0305ae271e14a46824729ac68170d5a20525a44c
+SHA256: 1c3f1dce0c3d30c8daf4447011bdde29297091fefd3549aaf82ba39638e1396c
+SHA512: 9372ffabf9829a6b195807e1370a318f366cb92758859ef068863c144a58f91faafd7defab74c669e6baf37f5fcac3d4daee414be358923a56e7d3ced93b3566
 
 Package: random-banner
 Architecture: all
@@ -4602,7 +4602,7 @@ SHA256: b10c9dec1d4318c40bd26000cb6d93b85eca6fb20954ee19a1797bb502eee621
 SHA512: 6fee3210223170804291a9ff94ec398861338fcd0b3c2dd04ed0d6806057247e435dc1b63a712f1b5f8ac59ce881c19a63a7d81a53ff7827c1743f35a14e2a94
 
 Package: termsploit
-Version: 2.0.0
+Version: 2.1.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: python, python-pip, python-cryptography, golang, make, curl, tar, qpdf, dnsutils, whois
@@ -4610,12 +4610,12 @@ Installed-Size: 1
 Section: security
 Homepage: https://github.com/Anon4You/termsploit-framework
 Description: Pentesting framework for Termux
-Filename: dists/termuxvoid/main/binary-all/termsploit_2.0.0_all.deb
+Filename: dists/termuxvoid/main/binary-all/termsploit_2.1.0_all.deb
 Size: 1756
-MD5Sum: 8fa2c518e85cf0b49590797d6ebff3cb
-SHA1: 88947b4160ce2653c6dddaef676c8603cabd0c46
-SHA256: 3ba161be768f2b6a3530e33d5d8dbb134d425264ce21f1478ceed98d5634c2a3
-SHA512: a5e76963f76c38dc91a9204bd907687b95fdca15933c21b2c5278174a4736a03fb348b3779cb6f0e9d93122d55a7e467b7460832aadc2f5eb93895ad87756e79
+MD5Sum: 62e6f93cbc1f52164b5d0c0646fabde8
+SHA1: 35d767eaedefaaab5673e8727c89be1206b33619
+SHA256: 10db3ea6ba98488afd62ffebf51703f269eaf0ac999e4d904d0a9d2929def577
+SHA512: 8a9695e0dd27e4fba29b90aff9aaed97ce2dcae8eda14f765e3f38d48fd72171a1fc474eca40834884e732875e569f7ad07af1c695f2644dd69bc1b5d6ffe0a4
 
 Package: termux-ai
 Version: 4.0
@@ -4965,7 +4965,7 @@ SHA256: 660d1049ea02c6766bea950e96ffa6bfdd1a61106276155834ebe2126ff024b0
 SHA512: f0a3f022d3cd2f58a1b904c2cdf06a21dede862c029e40dd487e9b61cb2b800e671b9127198505be56e6ebcd9c93c5b221414d693a04790065fdaddb78671737
 
 Package: vedic
-Version: 3.0.0
+Version: 3.1.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: git, rust, clang, make, cmake
@@ -4973,12 +4973,12 @@ Section: devel
 Priority: optional
 Homepage: https://github.com/vedic-lang/vedic
 Description: World's first Sanskrit programming language
-Filename: dists/termuxvoid/main/binary-all/vedic_3.0.0_all.deb
-Size: 1292
-MD5Sum: 4247dab76a14cb7289452620e04821b8
-SHA1: 2a7d9645f1637f73b8c63cfe016eea0cc2ab534e
-SHA256: dd53056a5b5bd962d722e72f9af4ae79c9ccd6d9b958b82e1839e9a701d94bdd
-SHA512: f24b0bd5e6cf93219265b8436193e9d5a38f6f51ff2dc9f42e860eaa98264b73d6c02e58b490e00be5a0ea43e047f536c15cbb08d81654de54c78945536c5c88
+Filename: dists/termuxvoid/main/binary-all/vedic_3.1.1_all.deb
+Size: 1324
+MD5Sum: d387c3778d9ae8c35f53fb166b07ea89
+SHA1: f210b13e8bedbe052832efaea44af3cc591e5280
+SHA256: 1ab5c4ca317b9067fb4583eb50daaf8e4a97c2548ffacef6f1916749d1783615
+SHA512: f08f651367aaacf432780250759dd13b04aa6a8f1c67d0c863285af8ea235b60569fd37db411bff52ffe3c4c691fc17b9ed04d0c35a3cd9ddaaab077d746297c
 
 Package: venom
 Version: 1.0.3
