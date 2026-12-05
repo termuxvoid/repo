@@ -1,0 +1,8 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+python -m pip uninstall -y Jadart >/dev/null 2>&1 || true
+rm -f "$PREFIX/bin/jadart"
+
+echo "[*] jadart removed."
+exit 0

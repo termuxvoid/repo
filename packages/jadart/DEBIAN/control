@@ -1,0 +1,12 @@
+Package: jadart
+Version: 1.4.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: python, python-pip, clang, make, curl, tar
+Installed-Size: 1
+Section: android
+Homepage: https://github.com/IR0NBYTE/Jadart
+Description: Flutter APK decompiler for Termux
+ Jadart parses Flutter/Dart AOT snapshots and recovers the class tree,
+ pseudo-Dart method bodies, string pool, and virtual-call names from a
+ stripped libapp.so.

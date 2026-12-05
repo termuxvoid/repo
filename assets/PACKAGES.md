@@ -59,6 +59,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [dex2c](https://termuxvoid.github.io/tool.html?name=dex2c) | Dalvik-to-C++ JNI compiler for Termux |
 | [dpt-shell](https://termuxvoid.github.io/tool.html?name=dpt-shell) | Android Dex protection shell implementation |
 | [hbctool](https://termuxvoid.github.io/tool.html?name=hbctool) | Hermes Bytecode Disassembler and Assembler |
+| [jadart](https://termuxvoid.github.io/tool.html?name=jadart) | Flutter APK decompiler for Termux |
 | [keysigner](https://termuxvoid.github.io/tool.html?name=keysigner) | APK signing tool for Termux |
 | [mtcr-apply](https://termuxvoid.github.io/tool.html?name=mtcr-apply) | MTCR Patch Application Tool for Android APKs |
 | [pairip](https://termuxvoid.github.io/tool.html?name=pairip) | PairIP Protection Removal Tool for Android |
