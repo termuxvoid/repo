@@ -118,6 +118,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 
 | Tool | Description |
 |------|-------------|
+| [python-capstone](https://termuxvoid.github.io/tool.html?name=python-capstone) | Python bindings for the Capstone disassembly framework |
 | [ruby-curb](https://termuxvoid.github.io/tool.html?name=ruby-curb) | Curb provides Ruby bindings for the libcurl HTTP client library |
 | [ruby-ethon](https://termuxvoid.github.io/tool.html?name=ruby-ethon) | Ruby libcurl wrapper using FFI for HTTP client functionality |
 | [ruby-nokogiri](https://termuxvoid.github.io/tool.html?name=ruby-nokogiri) | Ruby gem for HTML/XML parsing (system libraries) |

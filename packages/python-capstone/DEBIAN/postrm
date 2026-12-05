@@ -1,0 +1,7 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+python -m pip uninstall -y capstone >/dev/null 2>&1 || true
+
+echo "[*] python-capstone removed."
+exit 0

@@ -1,0 +1,30 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+VERSION="5.0.9"
+SHA256="0429af292ddc604d3c9344696807e281d5e728db029f00e6a4ea9e3bff1aac9e"
+URL="https://files.pythonhosted.org/packages/39/01/6516910f546fbb996068207b9dd0229b14bc8dae223114d5e0e27d3cad11/capstone-${VERSION}.tar.gz"
+BUILD_DIR="$TMPDIR/python-capstone-build"
+
+rm -rf "$BUILD_DIR"
+mkdir -p "$BUILD_DIR"
+cd "$BUILD_DIR"
+
+curl -fsSL -o "capstone-${VERSION}.tar.gz" "$URL"
+if ! printf '%s  %s\n' "$SHA256" "capstone-${VERSION}.tar.gz" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: capstone-${VERSION}.tar.gz" >&2
+    rm -rf "$BUILD_DIR"
+    exit 1
+fi
+
+echo "Installing python-capstone..."
+if ! python -m pip install "./capstone-${VERSION}.tar.gz"; then
+    echo "error: python-capstone install failed" >&2
+    rm -rf "$BUILD_DIR"
+    exit 1
+fi
+
+cd / && rm -rf "$BUILD_DIR"
+
+echo "python-capstone ${VERSION} installed."
+exit 0
