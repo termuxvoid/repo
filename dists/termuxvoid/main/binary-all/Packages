@@ -2369,6 +2369,25 @@ SHA1: e0e6f327502fc62bdbbbeafadbbfbed3b96d2d99
 SHA256: 6f47f9957c73f54335182b9a6c000efd5ddd75b3071ba44a916d20ddf3193856
 SHA512: 27d2b5f54f9fab593bb01e0a92d68724d6fc47366c6b5b6feaf2265ff3fe98a7926e05884264db509830f9856c7e22c94de9f49520821967e937391aa13bd8e3
 
+Package: jadart
+Version: 1.4.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: python, python-pip, clang, make, curl, tar
+Installed-Size: 1
+Section: android
+Homepage: https://github.com/IR0NBYTE/Jadart
+Description: Flutter APK decompiler for Termux
+ Jadart parses Flutter/Dart AOT snapshots and recovers the class tree,
+ pseudo-Dart method bodies, string pool, and virtual-call names from a
+ stripped libapp.so.
+Filename: dists/termuxvoid/main/binary-all/jadart_1.4.0_all.deb
+Size: 1520
+MD5Sum: 573b5f1480e573b50239f82a38a3f3e8
+SHA1: 2af984993f034016ce603d056d1032ad9a8ceb07
+SHA256: 9040830b1b44b95ef4939491d2818a9a0f5be88bffe612d7b469aaaa626ad16c
+SHA512: 39335f1c6926f1740791322f116e21c7c9236edf78ce061dc747512d6894de4ee4e42bca04858b1671e859a9d96866321ce71462c929036e65e9592471dd44fb
+
 Package: jcode
 Version: 1.4.0
 Architecture: all
