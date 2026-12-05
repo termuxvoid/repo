@@ -2373,7 +2373,7 @@ Package: jadart
 Version: 1.4.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: python, python-pip, clang, make, curl, tar
+Depends: python, python-pip, python-capstone, curl, tar
 Installed-Size: 1
 Section: android
 Homepage: https://github.com/IR0NBYTE/Jadart
@@ -2382,11 +2382,11 @@ Description: Flutter APK decompiler for Termux
  pseudo-Dart method bodies, string pool, and virtual-call names from a
  stripped libapp.so.
 Filename: dists/termuxvoid/main/binary-all/jadart_1.4.0_all.deb
-Size: 1520
-MD5Sum: 573b5f1480e573b50239f82a38a3f3e8
-SHA1: 2af984993f034016ce603d056d1032ad9a8ceb07
-SHA256: 9040830b1b44b95ef4939491d2818a9a0f5be88bffe612d7b469aaaa626ad16c
-SHA512: 39335f1c6926f1740791322f116e21c7c9236edf78ce061dc747512d6894de4ee4e42bca04858b1671e859a9d96866321ce71462c929036e65e9592471dd44fb
+Size: 1396
+MD5Sum: b133aaa939a697018e572b4d88c969e6
+SHA1: 85374c657b15dee48d8b533f1b5ac60a31a8a949
+SHA256: 08fec84dfbdf26c36d7bbea8c750383e6e017ece2873437e6dbad73693acc675
+SHA512: 137554c5cfe5baca0c7a7151ac95d1b92066f362a701270907f523895b847ffd8c7104c4bd416f6b6e17dc39ef4661ad1d40df2e64d5f35c0ca8e016b69e49b3
 
 Package: jcode
 Version: 1.4.0
@@ -3753,6 +3753,24 @@ MD5Sum: 992bf045656d857ef0803057817412d9
 SHA1: 3c32af3b6f3790257e39e4366f81175f1d1bc23e
 SHA256: f5792be9e04ff4675d700a5ee8785e8cf6a48d85d90e671b25cb34059259a701
 SHA512: e6eef1d9892524735032346b8bb1c2c68c389338c3dc7472b262521c7ab0c698cb2f6e4c9962a758da5f95b87ddcb2ea9a303e49b9964d9ca73bda26ebdc410e
+
+Package: python-capstone
+Version: 5.0.9
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: python, python-pip, clang, make, pkg-config, curl
+Installed-Size: 1
+Section: libs
+Homepage: https://www.capstone-engine.org/
+Description: Python bindings for the Capstone disassembly framework
+ Python bindings for Capstone, a lightweight multi-platform, multi-architecture
+ disassembly framework used by jadart and other reverse-engineering tools.
+Filename: dists/termuxvoid/main/binary-all/python-capstone_5.0.9_all.deb
+Size: 1376
+MD5Sum: c345e2b690a3de9e28f9f5b768f8cc73
+SHA1: a5d0f33c14cf41b4d9162f07ad79b0fe13e3d14e
+SHA256: 9a8899ab0093eb52294dbf3ea39d3fb52f3116d94eb46542421f430169d5e060
+SHA512: 514650d35ada6cc7110bcae98131c6af8bb4e9bc7b51b514872fc37440e482e5d3858ec99ab6980f4c22107e40ef7864fd985fa43068f6f6012113dbb0ce813f
 
 Package: python-pandas
 Version: 3.1.1
