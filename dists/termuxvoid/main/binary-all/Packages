@@ -186,7 +186,7 @@ SHA256: ef0619f4721a782123941dbcdd0a4859ba78734c5d3f7b70f5a0ff2f06b37d4c
 SHA512: 8021bf8733423c114f135bb3c5da3e2a632fa48842338e49c2487101344ba48eea479567cfb232744fcc9a431b2754071fbc8f33ab5b0222a162f18538899f7c
 
 Package: android-cmake
-Version: 4.1.2
+Version: 4.1.2-1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: axel, xz-utils, ca-certificates
@@ -197,12 +197,12 @@ Description: Custom CMake 4.1.2 and Ninja for Termux (aarch64 and x86_64)
  Custom-built CMake and Ninja for Android SDK/NDK builds.
  Downloads the matching Termux build and extracts it to
  $PREFIX/opt/android-cmake/4.1.2.
-Filename: dists/termuxvoid/main/binary-all/android-cmake_4.1.2_all.deb
+Filename: dists/termuxvoid/main/binary-all/android-cmake_4.1.2-1_all.deb
 Size: 1636
-MD5Sum: 55b66770854802ce131c7784026ad35f
-SHA1: 191f4398d2c023464d6d3e379b8b2ed0219c0976
-SHA256: b6fb786f05dbd6662cd8be8368fe592580ee73ab2cdf3d0bf8aeb33ee8c39192
-SHA512: 4b824ea8c5a9c79c775dc8c904772c28bf573cf02b6688af942167524996d5ab8cf27cb43d682b78aaa9bc0fc8db1f92c294e73356cc3747aff37841c2150722
+MD5Sum: 6b496979ab919a7c2e759e28203d421c
+SHA1: 95d30a8a5c7b8dc9a598ebe07cac33c90f7000fd
+SHA256: 06ad70411735433626cf16821966afa792bd97e723a1c3fefa36144c660144ee
+SHA512: 9803a93bc0b618577c65bdaf83fa3e1d2bd3913716df07e3e33d8254b63327aec8e4ee7c1a169d269cb82e2fea36addec57a517f2f48a8d1f1edf9303597bda3
 
 Package: android-ndk
 Version: 30.0.16248370
@@ -224,7 +224,7 @@ SHA256: a2fb29a01f76631ee94ab26afc6a39f14a7ae00050bd123f4e6fc1b19a3db0d4
 SHA512: 2d89bc00eae3f8d9c14a6ba7e6328e05143615a2caec4e5945fbc1ccb2f8816ee498772094895929bddc1a5bd8ec0e34ea59ce7d5a2030de8ec237e8394da8b7
 
 Package: android-sdk
-Version: 37.0.0-1
+Version: 37.0.0-2
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: openjdk-21, axel, xz-utils, ca-certificates, termux-tools
@@ -236,12 +236,12 @@ Description: Android SDK 37.0.0 for Termux (aarch64 and x86_64)
  and cmdline-tools 19.0. Downloads the matching Termux build and
  extracts it to $PREFIX/opt/android-sdk. Install platforms on demand
  with sdkmanager, e.g. sdkmanager "platforms;android-36".
-Filename: dists/termuxvoid/main/binary-all/android-sdk_37.0.0-1_all.deb
-Size: 1928
-MD5Sum: b0fc651dcd446372b2b04cff8b7c22f8
-SHA1: f59e3963dabc89630a65a90589b2e5243bc291fd
-SHA256: 29f78c2562a25a054bcfa9b049f490b3fd1443732c10850295a608ad0f7a7532
-SHA512: bc1cea13ee58052d83198389b4270380ba771ed83756285489ee95400fc568c702a1e30ae9dbeb1322f6a596aa4701e3da36e60d4dc843bd40d630c1e77da3af
+Filename: dists/termuxvoid/main/binary-all/android-sdk_37.0.0-2_all.deb
+Size: 1920
+MD5Sum: 84802cd6d2b53b95a54a8b0f03a31f3e
+SHA1: 299f78fefd10dc4bd77a1cead90133fdb882a792
+SHA256: da2803055f221b3308e31c01310963e5836efd4bc7eb9b3a21b21f279390ea69
+SHA512: 70e48d746c6c4d4d5076e7a57dd412738ca95e78a71d8d69397b6b7c1a9e51f578ae468ca7ae6857a32e7368da4783f8d20901d63116febc816ee497e8ed8d04
 
 Package: androvirus
 Version: 3.0
