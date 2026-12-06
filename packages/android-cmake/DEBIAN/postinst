@@ -10,11 +10,11 @@ ARCH=$(uname -m)
 case "$ARCH" in
     aarch64)
         ASSET_ARCH="aarch64"
-        SHA256="58087cdca16fcbaa557c3c8821fe72c69279b62e3006c685f03f53dacdaf5f6d"
+        SHA256="3b40b375ac467a5d8edc6098f8c9aba066a54b9ae8932997fc6fef0292bb5131"
         ;;
     x86_64)
         ASSET_ARCH="x86_64"
-        SHA256="2fa58f619d87308b76d96277fcbca672a8c5d2c791176d824bda3a0be7368a39"
+        SHA256="48257b4bfc69ab69c8fb8d9754ef0805f9011faf326b310b38e541472d5a368e"
         ;;
     *)
         echo "[!] Unsupported architecture: $ARCH" >&2

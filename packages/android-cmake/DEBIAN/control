@@ -1,5 +1,5 @@
 Package: android-cmake
-Version: 4.1.2
+Version: 4.1.2-1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: axel, xz-utils, ca-certificates
