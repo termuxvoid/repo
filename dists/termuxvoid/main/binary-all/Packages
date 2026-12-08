@@ -2639,6 +2639,25 @@ SHA1: 0e7db68ee5b0eb6a2de5414d208e27430dfe967d
 SHA256: de6b4509ae1921b3ab9e506b33a76cfcda60ced1e539e2d267b83b74b278d7ae
 SHA512: 58b4d073bf6ae73a0fa3bb19d9d3a4d62fa78b87167d568a72b04f6bc134a24eafcf6211dea3e51908bf880419bcb2ae90d86aee0cdb0c0a0072b48ad1224ba0
 
+Package: llvm-custom
+Version: 21.r30
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: axel, xz-utils, ca-certificates
+Section: android
+Priority: optional
+Homepage: https://github.com/HomuHomu833/llvm-custom
+Description: Custom LLVM/Clang 21 toolchain for Termux (aarch64 and x86_64)
+ Custom-built LLVM, Clang, BOLT, clang-tools-extra, LLD and Polly
+ based on Android NDK r30. Downloads the matching Termux build and
+ extracts it to $PREFIX/opt/llvm-custom/21.r30.
+Filename: dists/termuxvoid/main/binary-all/llvm-custom_21.r30_all.deb
+Size: 1708
+MD5Sum: 80d6889f28a1c06cb26325b0d66cfa53
+SHA1: 3f887823a83ff7229ad45deac7729ba6eb7c2577
+SHA256: ddbdb9aa9150480f1d1bbdcfa02b04ab07f2f50585228c4bf67f19ed22697996
+SHA512: 4c7b039628704169b113d60e9d8f425b82eef8b68d5df465bf5a3fd4456baff50bb0ee8a975d61510cd3ce29f09295eeff3205485313eddc7a2270ac73387c3a
+
 Package: local2onion
 Version: 1.0
 Architecture: all
