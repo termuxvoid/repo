@@ -1246,23 +1246,23 @@ SHA256: d83aac2c976c3fff9e72a0e9771fb2cf7c1d38a516db2f833898fad67d36ae53
 SHA512: f70ec17af34cbf4871aa1b486a9cab79773c7624586c8b0064159205742b30a6927f1536051f2ecf3ea5d4c9c721de2c546f60e08a2139238146f189bdd16002
 
 Package: dex2c
-Version: 0.1.0
+Version: 0.2.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: android-sdk, android-ndk, android-cmake, openjdk-21, wget
+Depends: android-ndk, ollvm-termux, cmake, openjdk-21, wget
 Section: android
 Priority: optional
 Homepage: https://github.com/Anon4You/dex2c
 Description: Dalvik-to-C++ JNI compiler for Termux
  Compiles selected Java/Kotlin methods from an APK's Dalvik bytecode
  into C++ JNI functions and repacks the APK with a generated libdex2c.so.
- Single runnable jar with automatic SDK, NDK, and CMake discovery.
-Filename: dists/termuxvoid/main/binary-all/dex2c_0.1.0_all.deb
+ Single runnable jar with automatic NDK and CMake discovery.
+Filename: dists/termuxvoid/main/binary-all/dex2c_0.2.0_all.deb
 Size: 1520
-MD5Sum: b2e4d73eca68acdf87b4dff0a4d1687e
-SHA1: e8cf06b0a172b71a9ea00d68e9e890554d06ba07
-SHA256: 542a9524c11bfded5678a003ef7336525f7f7583e282aeaf8eed8b74d5556707
-SHA512: 1f0eaa485f7a7d52104ed902fa5228cdc321cc7f6251dae27c9db518da711714ccbee4b9667ae5ab2cda31bc65299b3361758f139acbd1214b95d5900d8f8492
+MD5Sum: 304ab4a9e67637e71920c2e7ccd2da15
+SHA1: e6f83a41ac68d074d4e4bbc8e9a5aea34ab54a98
+SHA256: 4f283384cdf09952a46cc5b778afa8f7e1230a110fb9aada917e71603cb2b9f9
+SHA512: b9a42b096f1206f46cf12bc9a742af52452bf7f08f95272555ca1cb4332c4e1271863785a677f251f3536a26f092d1fce358a362115d00d90f20729d2591b094
 
 Package: dirsearch
 Version: 0.5.0
