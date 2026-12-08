@@ -3,7 +3,7 @@ set -e
 
 INSTALL_DIR="$PREFIX/share/dex2c"
 LAUNCHER="$PREFIX/bin/dex2c"
-JAR_URL="https://github.com/Anon4You/dex2c/releases/download/v0.1.0/dex2c.jar"
+JAR_URL="https://github.com/Anon4You/dex2c/releases/download/v0.2.0/dex2c.jar"
 
 echo "[*] Setting up dex2c..."
 mkdir -p "$INSTALL_DIR"
@@ -18,7 +18,7 @@ wget -q --show-progress "$JAR_URL" -O dex2c.jar || {
     exit 1
 }
 
-SHA256="0b0bfff1e7f2bb7cbfa13ea17d7db15407902b52c684f284cc5a00d6d5d420bf"
+SHA256="2da604fbba1ab72f44913f0507dce3259314966b04f1d486226aee32ed5cd3fc"
 if ! printf '%s  %s\n' "$SHA256" "dex2c.jar" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: dex2c.jar" >&2
     rm -f "dex2c.jar"
