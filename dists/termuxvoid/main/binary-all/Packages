@@ -3184,6 +3184,27 @@ SHA1: f2fd7c7a39124a01bc56bd07dc158fd8bd73e331
 SHA256: d1e6c13184033c5d23a22055c1fb7ca098ad6d0775afcd8d5f0689d9028132d5
 SHA512: f0eff6b01b40cd4096b5d1e19be66cc0ffa6008ca358a1c87323b258332607e5ea4be3dc10ff466bbf89ad26cb14c3845c9cc5eb60aa2e06c2669fb4838ff122
 
+Package: ollvm-termux
+Version: 21.r30
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: axel, xz-utils, ca-certificates
+Section: android
+Priority: optional
+Homepage: https://github.com/Anon4You/ollvm-termux
+Description: OLLVM-style obfuscator built into LLVM/Clang 21 for Termux (aarch64 and x86_64)
+ Custom Clang 21 toolchain with OLLVM obfuscation passes (MBA,
+ bogus control flow, flattening, string/constant encryption, VM)
+ linked into the compiler, based on Android NDK r30. Downloads the
+ matching Termux build and extracts it to
+ $PREFIX/opt/ollvm-termux/21.r30.
+Filename: dists/termuxvoid/main/binary-all/ollvm-termux_21.r30_all.deb
+Size: 1752
+MD5Sum: b27af5f329fe615c1ad75a2351ba4433
+SHA1: d293bd14a911f4fdfc6da71c5a6edc90aa1e5e41
+SHA256: babeb1a3ce575a9afac3509c1a198eee050c342138941ad48a25b5b2f4634bcd
+SHA512: 17f9d3a80a0908e281c575b53fa17faf76dccfc91a7a2f22f36105c07d7fe26a147722c11b69b50d7f9b409b90cbfb64766a0a8e45f1f58c84f6211b069eea3c
+
 Package: omniroute
 Version: 3.8.54
 Architecture: all
