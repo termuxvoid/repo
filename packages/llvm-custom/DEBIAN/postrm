@@ -1,0 +1,7 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
+LLVM_ROOT="$PREFIX/opt/llvm-custom"
+rm -rf "$LLVM_ROOT/21.r30"
+rmdir "$LLVM_ROOT" 2>/dev/null || true

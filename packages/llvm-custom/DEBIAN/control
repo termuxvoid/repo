@@ -1,0 +1,12 @@
+Package: llvm-custom
+Version: 21.r30
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: axel, xz-utils, ca-certificates
+Section: android
+Priority: optional
+Homepage: https://github.com/HomuHomu833/llvm-custom
+Description: Custom LLVM/Clang 21 toolchain for Termux (aarch64 and x86_64)
+ Custom-built LLVM, Clang, BOLT, clang-tools-extra, LLD and Polly
+ based on Android NDK r30. Downloads the matching Termux build and
+ extracts it to $PREFIX/opt/llvm-custom/21.r30.

@@ -1,0 +1,46 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
+LLVM_ROOT="$PREFIX/opt/llvm-custom"
+LLVM_DIR="$LLVM_ROOT/21.r30"
+RELEASE="r30"
+ARCH=$(uname -m)
+
+case "$ARCH" in
+    aarch64)
+        ASSET_ARCH="aarch64"
+        SHA256="3b076704649a2cd590f12f9b613aad30dd88401007af9a4f1f03658d0b34c42e"
+        ;;
+    x86_64)
+        ASSET_ARCH="x86_64"
+        SHA256="5aec0f7f0d67762abe6a403920d5f990632f70ed7999f45680ad5973ad7e7274"
+        ;;
+    *)
+        echo "[!] Unsupported architecture: $ARCH" >&2
+        exit 1
+        ;;
+esac
+
+ASSET="bolt%2Bclang%2Bclang-tools-extra%2Blld%2Bpolly-${RELEASE}-${ASSET_ARCH}-linux-android"
+DOWNLOAD_URL="https://github.com/HomuHomu833/llvm-custom/releases/download/llvm-${RELEASE}/${ASSET}.tar.xz"
+TMP_ARCHIVE="${TMPDIR:-$PREFIX/tmp}/llvm-custom.tar.xz"
+
+echo "[*] Downloading LLVM/Clang ${RELEASE}..."
+mkdir -p "$LLVM_ROOT"
+rm -rf "$LLVM_DIR"
+mkdir -p "$LLVM_DIR"
+axel -n 4 -o "$TMP_ARCHIVE" "$DOWNLOAD_URL" || { echo "[!] Download failed" >&2; exit 1; }
+
+if ! printf '%s  %s\n' "$SHA256" "$TMP_ARCHIVE" | sha256sum -c - >/dev/null; then
+    echo "[!] Checksum mismatch: $TMP_ARCHIVE" >&2
+    rm -f "$TMP_ARCHIVE"
+    exit 1
+fi
+
+echo "[*] Extracting LLVM/Clang..."
+tar -xJf "$TMP_ARCHIVE" -C "$LLVM_DIR" --strip-components=1
+rm -f "$TMP_ARCHIVE"
+
+[ -x "$LLVM_DIR/bin/clang" ] || { echo "[!] clang not found" >&2; exit 1; }
+echo "[√] LLVM/Clang ${RELEASE} installed at $LLVM_DIR"
