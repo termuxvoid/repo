@@ -63,6 +63,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [keysigner](https://termuxvoid.github.io/tool.html?name=keysigner) | APK signing tool for Termux |
 | [llvm-custom](https://termuxvoid.github.io/tool.html?name=llvm-custom) | Custom LLVM/Clang 21 toolchain for Termux (aarch64/x86_64) |
 | [mtcr-apply](https://termuxvoid.github.io/tool.html?name=mtcr-apply) | MTCR Patch Application Tool for Android APKs |
+| [ollvm-termux](https://termuxvoid.github.io/tool.html?name=ollvm-termux) | OLLVM-style obfuscator built into LLVM/Clang 21 for Termux (aarch64/x86_64) |
 | [pairip](https://termuxvoid.github.io/tool.html?name=pairip) | PairIP Protection Removal Tool for Android |
 | [pkiller](https://termuxvoid.github.io/tool.html?name=pkiller) | Automated PairIP License Removal Tool for Android APKs |
 | [pptool](https://termuxvoid.github.io/tool.html?name=pptool) | Python tool to find loading addresses of Dart objects in libapp.so via pool pointer offset |

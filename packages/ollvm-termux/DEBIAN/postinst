@@ -1,0 +1,46 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
+OLLVM_ROOT="$PREFIX/opt/ollvm-termux"
+OLLVM_DIR="$OLLVM_ROOT/21.r30"
+RELEASE="r30"
+ARCH=$(uname -m)
+
+case "$ARCH" in
+    aarch64)
+        ASSET_ARCH="aarch64"
+        SHA256="88e9f495830050fbe97747f9f94e5fcecf4d686d90bd9133a00f1e5c884536ba"
+        ;;
+    x86_64)
+        ASSET_ARCH="x86_64"
+        SHA256="d08e391c32a216e196af5be134edc3dd1f11c60a97308bed5266e663679f8a0d"
+        ;;
+    *)
+        echo "[!] Unsupported architecture: $ARCH" >&2
+        exit 1
+        ;;
+esac
+
+ASSET="ollvm-termux-${RELEASE}-${ASSET_ARCH}-linux-android"
+DOWNLOAD_URL="https://github.com/Anon4You/ollvm-termux/releases/download/llvm-${RELEASE}/${ASSET}.tar.xz"
+TMP_ARCHIVE="${TMPDIR:-$PREFIX/tmp}/ollvm-termux.tar.xz"
+
+echo "[*] Downloading OLLVM Clang ${RELEASE}..."
+mkdir -p "$OLLVM_ROOT"
+rm -rf "$OLLVM_DIR"
+mkdir -p "$OLLVM_DIR"
+axel -n 4 -o "$TMP_ARCHIVE" "$DOWNLOAD_URL" || { echo "[!] Download failed" >&2; exit 1; }
+
+if ! printf '%s  %s\n' "$SHA256" "$TMP_ARCHIVE" | sha256sum -c - >/dev/null; then
+    echo "[!] Checksum mismatch: $TMP_ARCHIVE" >&2
+    rm -f "$TMP_ARCHIVE"
+    exit 1
+fi
+
+echo "[*] Extracting OLLVM Clang..."
+tar -xJf "$TMP_ARCHIVE" -C "$OLLVM_DIR" --strip-components=1
+rm -f "$TMP_ARCHIVE"
+
+[ -x "$OLLVM_DIR/bin/clang" ] || { echo "[!] clang not found" >&2; exit 1; }
+echo "[√] OLLVM Clang ${RELEASE} installed at $OLLVM_DIR"

@@ -1,0 +1,7 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
+OLLVM_ROOT="$PREFIX/opt/ollvm-termux"
+rm -rf "$OLLVM_ROOT/21.r30"
+rmdir "$OLLVM_ROOT" 2>/dev/null || true

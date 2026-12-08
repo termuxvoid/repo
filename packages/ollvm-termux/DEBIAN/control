@@ -1,0 +1,14 @@
+Package: ollvm-termux
+Version: 21.r30
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: axel, xz-utils, ca-certificates
+Section: android
+Priority: optional
+Homepage: https://github.com/Anon4You/ollvm-termux
+Description: OLLVM-style obfuscator built into LLVM/Clang 21 for Termux (aarch64 and x86_64)
+ Custom Clang 21 toolchain with OLLVM obfuscation passes (MBA,
+ bogus control flow, flattening, string/constant encryption, VM)
+ linked into the compiler, based on Android NDK r30. Downloads the
+ matching Termux build and extracts it to
+ $PREFIX/opt/ollvm-termux/21.r30.
