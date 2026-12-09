@@ -1,8 +1,8 @@
 Package: hashcat
-Version: 8.0.0
+Version: 8.1.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: clang, make, binutils, curl, libc++, libiconv, opencl-vendor-driver, python
+Depends: clang, make, binutils, curl, tar, gzip, libc++, libiconv, opencl-vendor-driver, python
 Section: password
 Priority: optional
 Homepage: https://hashcat.net/hashcat/
