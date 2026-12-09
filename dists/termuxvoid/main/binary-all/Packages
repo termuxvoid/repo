@@ -4814,23 +4814,23 @@ SHA256: 87f12a4a4d502a8c39067e81a2e43d2b242c1b6f707f3a782b5c1c0ae387ef62
 SHA512: d9b1aecec0219e341093de87cb481d19d8a5442094438dd8716b0ad44bcc9331789a8488371a47e67b32fa47a58c9fee5fa9cfddc34ff79ed39466f21c05b25e
 
 Package: thc-hydra
-Version: 9.8dev
+Version: 9.9
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: git, make, clang, openssl, libssh, libssh2, libgcrypt, libidn, pcre, pcre2, zlib, sed
+Depends: curl, make, clang, autoconf, automake, pkg-config, gtk3, desktop-file-utils, openssl, libssh, libssh2, libgcrypt, libidn, pcre, pcre2, zlib, sed, tar, gzip
 Section: net
 Priority: optional
 Homepage: https://github.com/vanhauser-thc/thc-hydra
-Description: Parallelized Login Cracker Supporting Numerous Protocols
- THC-Hydra is a fast and flexible login password cracker that
- supports many protocols including HTTP, FTP, SSH, SMB, RDP, and more.
- Designed for security researchers and penetration testers.
-Filename: dists/termuxvoid/main/binary-all/thc-hydra_9.8dev_all.deb
-Size: 2040
-MD5Sum: 1ad4cd35df696b19e678be068eb5cd13
-SHA1: 65f644c072683a7f539bdccb7fd758b112b6bdc8
-SHA256: 4f8884e82615b3db16fffd96124dd1ce3f70964fd1e1c630c774f84b3bc18800
-SHA512: 4e8dc9712dbf712e6914811f747593a3064b6dae8e7a9f859acb685e1b1c994a8bf1eb8d7a917a416431ba74edc944d08cb8f3987e0cca5eed0f3256677e5167
+Description: Parallelized Login Cracker with GTK GUI (xhydra)
+ THC-Hydra is a fast and flexible login password cracker that supports
+ many protocols including HTTP, FTP, SSH, SMB, RDP, and more. This
+ package also installs xhydra, its GTK3 graphical frontend.
+Filename: dists/termuxvoid/main/binary-all/thc-hydra_9.9_all.deb
+Size: 2244
+MD5Sum: 497b1973805c7a294b55d5e20916fa5e
+SHA1: ddc4d2c1e519714f93362ef12a355062e657c723
+SHA256: e2f5b96c729326e70af1eebde51d9426f44d79b668981672775761ab9f2b9994
+SHA512: ce3d8a9e7962209bc79ef137841fbfbaa71c458f0e2eb6727b905bb891b517d246354299f1090ee47c08045f95be7956906ac9b07b3604f29516c9a984612014
 
 Package: the-theif
 Version: 2.1
