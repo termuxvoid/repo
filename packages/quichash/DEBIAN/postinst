@@ -1,7 +1,7 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="0.2.1"
+VERSION="0.2.3"
 BUILD_DIR="$TMPDIR/quichash-build"
 
 rm -rf "$BUILD_DIR"
@@ -9,7 +9,7 @@ mkdir -p "$BUILD_DIR"
 cd "$BUILD_DIR"
 
 curl -fsSL -o src.tar.gz "https://github.com/vyrti/quichash/archive/refs/tags/v${VERSION}.tar.gz"
-SHA256="3169c52706f2b93274913b5e04ebafbc3c28ab913f8f97d2eef07b18e373694f"
+SHA256="448cc973803252bcee3d768f0b4e490a49584c46735b73d5d4a3eb07bed44ea4"
 if ! printf '%s  %s\n' "$SHA256" "src.tar.gz" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: src.tar.gz" >&2
     rm -rf "$BUILD_DIR"

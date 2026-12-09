@@ -5,7 +5,7 @@ GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
 NC='\033[0m'
 
-VERSION="33.16"
+VERSION="33.17"
 
 echo -e "${GREEN}Installing CronitorCLI $VERSION...${NC}"
 
@@ -13,15 +13,15 @@ ARCH=$(uname -m)
 case $ARCH in
     aarch64)
         ARCH_TYPE="arm64"
-        SHA256="0c889b1b6e9bea9c6f4dc977436bcd8740daebe9b5ff8bf160ac96374d5b23bf"
+        SHA256="31a81a02f500581abb878302dc9fb57f7314ea8f1f9abae6553e6f2a0839cb87"
         ;;
     arm*)
         ARCH_TYPE="arm"
-        SHA256="e7dd14a56cef1ed5908ce460453fe6516565e0739122707e5b91bab5a8e9b4e7"
+        SHA256="e8f8f627ca79dc688436602654d94a2f825233028f509690f8315d8e92597994"
         ;;
     x86_64)
         ARCH_TYPE="amd64"
-        SHA256="e3fdfd5d0153ed6920bd2737c8bbfac920f596de1a5fd8109d7b7c9ab5eed8f7"
+        SHA256="595af3c8a37bbf43432948eab296b1cdd083c6b3a7e5965ed37ab27dd5ee4803"
         ;;
     *)
         echo -e "${RED}Error: Unsupported architecture: $ARCH${NC}"

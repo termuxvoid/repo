@@ -1,5 +1,5 @@
 Package: antigravity-cli
-Version: 1.5.17
+Version: 1.5.27
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, clang, python, glibc

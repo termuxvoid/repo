@@ -1,14 +1,14 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-BASE="https://github.com/peass-ng/PEASS-ng/releases/download/20261123-b0547dea"
+BASE="https://github.com/peass-ng/PEASS-ng/releases/download/20261207-948540be"
 
 rm -rf "$TMPDIR/peass-download"
 mkdir -p "$TMPDIR/peass-download" $PREFIX/share/peass/linPEAS $PREFIX/share/peass/winPEAS
 
 curl -fsSL -o "$TMPDIR/peass-download/linpeas.sh" \
     "$BASE/linpeas.sh"
-SHA256="07590f0f9ee2ece26a41236ca3f768c46b0266bfd8bdeff43ce4e4b0aa5c5cec"
+SHA256="ae49c7569ca1733ff21ce3112b82e2d8f57e758d352252608314f8988a7989e8"
 if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/peass-download/linpeas.sh" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: $TMPDIR/peass-download/linpeas.sh" >&2
     rm -f "$TMPDIR/peass-download/linpeas.sh"
@@ -16,7 +16,7 @@ if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/peass-download/linpeas.sh" | sha256sum
 fi
 curl -fsSL -o "$TMPDIR/peass-download/linpeas_fat.sh" \
     "$BASE/linpeas_fat.sh"
-SHA256="e070fdf77fe9eb178002e092a876d7724e9642293d0dcba4da77e03c9b387d7c"
+SHA256="cc7f02ba3c95e9e69ad58c30835c62f74f099690dc8467fdd2e37d5f985f0ffb"
 if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/peass-download/linpeas_fat.sh" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: $TMPDIR/peass-download/linpeas_fat.sh" >&2
     rm -f "$TMPDIR/peass-download/linpeas_fat.sh"

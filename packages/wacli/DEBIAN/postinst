@@ -1,7 +1,7 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="0.26.1"
+VERSION="0.28.0"
 BUILD_DIR="$TMPDIR/wacli-build"
 
 rm -rf "$BUILD_DIR"
@@ -9,7 +9,7 @@ mkdir -p "$BUILD_DIR"
 cd "$BUILD_DIR"
 
 curl -fsSL -o src.tar.gz "https://github.com/steipete/wacli/archive/refs/tags/v${VERSION}.tar.gz"
-SHA256="62692e4c30275b4979431e907312dad0af4b16b45ac5616a74694cf2f8b46d74"
+SHA256="5eae610a6f9b5200af4ee0186953ca6a4e26baf09e10371699a1074bbbbfb835"
 if ! printf '%s  %s\n' "$SHA256" "src.tar.gz" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: src.tar.gz" >&2
     rm -f "src.tar.gz"

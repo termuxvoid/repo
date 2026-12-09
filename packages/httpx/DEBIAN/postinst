@@ -1,7 +1,7 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="1.12.0"
+VERSION="1.13.1"
 BUILD_DIR="$TMPDIR/httpx-build"
 
 rm -rf "$BUILD_DIR"
@@ -9,7 +9,7 @@ mkdir -p "$BUILD_DIR"
 cd "$BUILD_DIR"
 
 curl -fsSL -o src.tar.gz "https://github.com/projectdiscovery/httpx/archive/refs/tags/v${VERSION}.tar.gz"
-SHA256="b29319c085537047bff8acf72c6cd4ecf17585ede97f4afdde2304431c74e64e"
+SHA256="5328233f37ca60c7078a9113f43794ada660b7af76b3db59d5d29c917923a5c0"
 if ! printf '%s  %s\n' "$SHA256" "src.tar.gz" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: src.tar.gz" >&2
     rm -f "src.tar.gz"

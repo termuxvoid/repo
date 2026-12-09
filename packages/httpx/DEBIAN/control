@@ -1,5 +1,5 @@
 Package: httpx
-Version: 1.12.0
+Version: 1.13.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip

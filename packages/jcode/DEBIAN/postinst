@@ -1,17 +1,17 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="1.4.0"
+VERSION="1.5.0"
 ARCH=$(uname -m)
 
 case "$ARCH" in
     aarch64)
-        SHA256="6bbbca23f3dfcb9a114a1afd3ab44f70b47dfe69aa4445ae6569baaac303fd97"
+        SHA256="1a67023f038bde3f537a39bb96bf150e4640487a9efc3d3b8d7f9b059df169a2"
         ASSET="jcode-linux-aarch64.tar.gz"
         LD_SO="ld-linux-aarch64.so.1"
         ;;
     x86_64)
-        SHA256="59d8ab3ecdf70b8153f6fb6672fb0fcf1c5839d21fb0ff385a020e8d7f73a247"
+        SHA256="bc24783f9dcb7a49453ce8b975b97855bf3e3892a7c4a8c2013a1ff156cd0087"
         ASSET="jcode-linux-x86_64.tar.gz"
         LD_SO="ld-linux-x86-64.so.2"
         ;;
