@@ -2004,10 +2004,10 @@ SHA256: 0e59b7ddd3e6f8143f534bd1e9c8788183e7601d18d6acefee2888072bf2e0bc
 SHA512: d6a7d00bf75300995841c93e68720c5ec018a1768d79854653b908171dfcb1227e03862d12e0d0731c781c1935eeea97f091f7690189c2fe7d286b21bdb36de6
 
 Package: hashcat
-Version: 8.0.0
+Version: 8.1.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: clang, make, binutils, curl, libc++, libiconv, opencl-vendor-driver, python
+Depends: clang, make, binutils, curl, tar, gzip, libc++, libiconv, opencl-vendor-driver, python
 Section: password
 Priority: optional
 Homepage: https://hashcat.net/hashcat/
@@ -2015,12 +2015,12 @@ Description: World's fastest and most advanced password recovery utility
  World's fastest and most advanced password recovery utility.
  Supports multiple attack modes and hundreds of optimized hashing
  algorithms for penetration testing and security auditing.
-Filename: dists/termuxvoid/main/binary-all/hashcat_8.0.0_all.deb
-Size: 2164
-MD5Sum: ce06baad65a37d28ce74bf37359dcad1
-SHA1: e36426ad1f13f80620f04fae8259a444853dfd01
-SHA256: ce7c14996738fe8d5c8fcba148682e19746e4d4b0bf88761e58410d1929213b1
-SHA512: 3c2c04e01e84cfe04a06016046e9f5d01a2f0d7d360dc4c3798e1a7e38339d660db8649c9b25d61a40d3ca214de384517c369789001dcdd1faeac2139aee8642
+Filename: dists/termuxvoid/main/binary-all/hashcat_8.1.0_all.deb
+Size: 2132
+MD5Sum: 0d4b04314a6f61e7bce49c0bc73713a5
+SHA1: f98c91b4fb7aba4ee10dc94525a446fcfc27792e
+SHA256: 4ffa39516ccacb0d2df0a4e3390940c7188ebf5ed90620dccca7eb5b9575fb22
+SHA512: 6a079879a4fe2e513b3b53752685393a54990104bf006aff57ae563e1e5970685bb8e88aaabab57b67f5442bf81b698f7b93ef48ef423dc5e2d1504b0a387ed6
 
 Package: hashid
 Version: 3.1.4
