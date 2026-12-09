@@ -1,83 +1,84 @@
 #!/data/data/com.termux/files/usr/bin/bash
+set -e
 
-echo "Installing THC-Hydra with Termux patches ..."
+VERSION="9.9"
+SHA256="aa0cac9797a745f38dc2ba580f00af7c695d46b9cf1ced6a1ae8e62ccd999f0d"
+TMPDIR="${TMPDIR:-$PREFIX/tmp}"
+BUILD_DIR="$TMPDIR/thc-hydra-build"
 
-# Clone the repository
-echo "Cloning THC-Hydra repository..."
-rm -rf "$TMPDIR/thc-hydra" 2>/dev/null || true
-git clone https://github.com/vanhauser-thc/thc-hydra.git $TMPDIR/thc-hydra || {
-    echo "Error: Failed to clone THC-Hydra repository."
+echo "Installing THC-Hydra ${VERSION} with Termux patches ..."
+
+rm -rf "$BUILD_DIR"
+mkdir -p "$BUILD_DIR"
+cd "$BUILD_DIR"
+
+echo "Downloading THC-Hydra ${VERSION}..."
+curl -fsSL -o src.tar.gz "https://github.com/vanhauser-thc/thc-hydra/archive/refs/tags/v${VERSION}.tar.gz"
+
+if ! printf '%s  %s\n' "$SHA256" src.tar.gz | sha256sum -c - >/dev/null; then
+    echo "Error: checksum mismatch for THC-Hydra ${VERSION}." >&2
+    exit 1
+fi
+
+tar -xzf src.tar.gz --strip-components=1
+
+# Patch 1: install man pages under share/man instead of the prefix root
+sed -i 's|^MANDIR = /man/man1/|MANDIR = /share/man/man1/|' Makefile.am
+grep -q '^MANDIR = /share/man/man1/' Makefile.am || {
+    echo "Error: man directory patch failed." >&2
     exit 1
 }
 
-cd $TMPDIR/thc-hydra
+# Patch 2: Android 11+ aborts on hydra's fd handling, turn fdsan off
+grep -q '#include "bfg.h"' hydra.c || {
+    echo "Error: fdsan patch target missing." >&2
+    exit 1
+}
 
-# Patch 1: Fix man page directory in Makefile.am
-echo "Patching Makefile.am for Termux..."
-sed -i 's|^MANDIR = /man/man1/|MANDIR = /share/man/man1/|' Makefile.am
-
-# Patch 2: Disable fdsan on Termux (Android) in hydra.c
-echo "Patching hydra.c to fix fdsan error..."
-
-# Create temporary files in $TMPDIR (safe to write)
-cat > $TMPDIR/hydra_fdsan_block << 'EOF'
+cat > fdsan_block << 'EOF'
 #ifdef __TERMUX__
 #include <android/fdsan.h>
 #include <dlfcn.h>
-static inline void termux_disable_fdsan() {
-	// For Android 11+.
+static inline void termux_disable_fdsan(void) {
 	void *lib_handle = dlopen("libc.so", RTLD_LAZY);
 	if (lib_handle) {
 		void (*set_fdsan_error_level)(enum android_fdsan_error_level newlevel) = dlsym(lib_handle, "android_fdsan_set_error_level");
 		if (set_fdsan_error_level) {
 			set_fdsan_error_level(ANDROID_FDSAN_ERROR_LEVEL_DISABLED);
-    }
+		}
 		dlclose(lib_handle);
 	}
 }
 #endif
 EOF
 
-cat > $TMPDIR/hydra_fdsan_call << 'EOF'
-#ifdef __TERMUX__
-  termux_disable_fdsan();
+sed -i '/#include "bfg.h"/ r fdsan_block' hydra.c
+sed -i '/  printf("%s %s (c) 2023 by %s & %s/ i\
+#ifdef __TERMUX__\
+  termux_disable_fdsan();\
 #endif
-EOF
+' hydra.c
+rm -f fdsan_block
 
-# Insert the fdsan block after the line containing "#include <term.h>"
-sed -i "/#include <term.h>/ r $TMPDIR/hydra_fdsan_block" hydra.c
+grep -q 'termux_disable_fdsan();' hydra.c || {
+    echo "Error: fdsan call patch failed." >&2
+    exit 1
+}
 
-# Insert the call to termux_disable_fdsan() before the first printf in main
-sed -i "/  printf(\"%s %s (c) 2023 by %s & %s/ i\\
-#ifdef __TERMUX__\\
-  termux_disable_fdsan();\\
-#endif
-" hydra.c
-
-# Clean up temporary files
-rm -f $TMPDIR/hydra_fdsan_block $TMPDIR/hydra_fdsan_call
-
-# Build and install
 echo "Building THC-Hydra..."
-make clean 2>/dev/null || true
+# --fhs forces PREFIX=/usr, so plain --prefix is required here
+sh configure --prefix="$PREFIX"
+make
 
-sh configure --prefix=$PREFIX || {
-    echo "Error: Configuration failed."
+test -x xhydra || {
+    echo "Error: xhydra was not built, check gtk3 and pkg-config." >&2
     exit 1
 }
 
-make || {
-    echo "Error: Compilation failed."
-    exit 1
-}
+make install
 
-make install || {
-    echo "Error: Installation failed."
-    exit 1
-}
-
-# Cleanup source
-rm -rf $TMPDIR/thc-hydra
+cd /
+rm -rf "$BUILD_DIR"
 
 echo "THC-Hydra installed successfully!"
 echo "Usage examples:"
