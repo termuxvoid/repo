@@ -144,7 +144,6 @@ AI tools may require accounts or API keys, may send data to third-party provider
 | **9router** | Gateway between your tools and AI providers |
 | **antigravity-cli** | AI coding assistant (glibc wrapper for Termux) |
 | **claude-code** | Claude Code - AI coding assistant by Anthropic |
-| **codex-cli** | Codex CLI - AI coding agent (npm version) |
 | **copilot-cli** | GitHub Copilot CLI |
 | **deepseek-harness** | DeepSeek Harness - AI coding agent with local web UI |
 | **freebuff** | AI coding agent for the terminal |
@@ -156,7 +155,6 @@ AI tools may require accounts or API keys, may send data to third-party provider
 | **mmx-cli** | CLI for MiniMax AI |
 | **openclaude** | Open-source coding-agent CLI for cloud and local LLMs |
 | **opencode** | AI-powered coding assistant |
-| **opencode-v2** | OpenCode 2 - AI coding agent (glibc version) |
 | **termux-ai** | Interactive AI assistant for Termux |
 | **utim-cli** | AI-powered unified terminal intelligence manager |
 

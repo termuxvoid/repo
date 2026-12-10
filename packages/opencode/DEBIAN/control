@@ -1,8 +1,8 @@
 Package: opencode
-Version: 2.5.0
+Version: 2.5.1-1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: glibc, clang, python, curl, tar
+Depends: glibc, clang, gcc-glibc, python, curl, tar
 Section: ai
 Priority: optional
 Homepage: https://opencode.ai/

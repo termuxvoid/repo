@@ -21,7 +21,6 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [9router](https://termuxvoid.github.io/tool.html?name=9router) | Gateway between your tools and AI providers |
 | [antigravity-cli](https://termuxvoid.github.io/tool.html?name=antigravity-cli) | AI‑powered coding assistant (glibc wrapper for Termux) |
 | [claude-code](https://termuxvoid.github.io/tool.html?name=claude-code) | AI‑powered coding assistant by Anthropic for agentic coding tasks |
-| [codex-cli](https://termuxvoid.github.io/tool.html?name=codex-cli) | Codex CLI – lightweight AI‑powered coding agent that runs in your terminal |
 | [copilot-cli](https://termuxvoid.github.io/tool.html?name=copilot-cli) | GitHub Copilot CLI – AI‑powered assistance in your terminal |
 | [deepseek-harness](https://termuxvoid.github.io/tool.html?name=deepseek-harness) | DeepSeek Harness - AI coding agent with local web UI |
 | [freebuff](https://termuxvoid.github.io/tool.html?name=freebuff) | AI coding agent for the terminal |
@@ -35,7 +34,6 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [omniroute](https://termuxvoid.github.io/tool.html?name=omniroute) | AI gateway with one OpenAI-compatible endpoint for many providers |
 | [openclaude](https://termuxvoid.github.io/tool.html?name=openclaude) | Open‑source coding‑agent CLI for cloud and local LLMs |
 | [opencode](https://termuxvoid.github.io/tool.html?name=opencode) | AI‑powered coding assistant (glibc version) |
-| [opencode-v2](https://termuxvoid.github.io/tool.html?name=opencode-v2) | OpenCode 2 - AI coding agent (glibc version) |
 | [termux-ai](https://termuxvoid.github.io/tool.html?name=termux-ai) | Interactive AI assistant for Termux |
 | [utim-cli](https://termuxvoid.github.io/tool.html?name=utim-cli) | UTIM CLI – AI‑powered unified terminal intelligence manager |
 
@@ -92,7 +90,6 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 
 | Tool | Description |
 |------|-------------|
-| [bun](https://termuxvoid.github.io/tool.html?name=bun) | Incredibly fast JavaScript runtime, bundler, test runner and package manager |
 | [flutter](https://termuxvoid.github.io/tool.html?name=flutter) | Google's UI toolkit for building native apps |
 | [glibc-nodejs](https://termuxvoid.github.io/tool.html?name=glibc-nodejs) | Node.js 26.12.1 runtime with glibc for Termux |
 | [pip-basic-depends](https://termuxvoid.github.io/tool.html?name=pip-basic-depends) | Essential build dependencies for Python packages |

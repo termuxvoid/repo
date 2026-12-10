@@ -2,16 +2,16 @@
 set -e
  
 PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
-VERSION="2.5.0"
+VERSION="2.5.1"
 ARCH=$(uname -m)
 case "$ARCH" in
     aarch64)
-        SHA256="23ca0076a63c187405eb16a659cb4de319200b16d022915baa84fda5f759836c"
+        SHA256="6afc1b953127381518082622e338aec53d4f11f4840d99c3123e3b8845f23372"
         TARFILE="opencode-linux-arm64.tar.gz"
         LD_SO="ld-linux-aarch64.so.1"
         ;;
     x86_64)
-        SHA256="2f98ccdfaeb230b02cefc2088cf550bd35bc4e25118d1e4def4da953acd3e128"
+        SHA256="44fb9fb3de611c98ea42a1f5b5fc016952044f69afafd392b86f867b64291def"
         TARFILE="opencode-linux-x64.tar.gz"
         LD_SO="ld-linux-x86-64.so.2"
         ;;
@@ -48,6 +48,83 @@ fi
 mv "$SHARE_DIR/opencode" "$REAL_BIN"
 chmod +x "$REAL_BIN"
 
+# Build the glibc preload shim used to fix Bun's managed-server re-exec.
+cat > "$TMPDIR/opencode_execshim.c" <<'OPENCODE_SHIM_EOF'
+#define _GNU_SOURCE
+#include <dlfcn.h>
+#include <spawn.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+
+static const char *loader(void) { return getenv("OPENCODE_GLIBC_LOADER"); }
+static const char *binary(void) { return getenv("OPENCODE_REAL_BIN"); }
+static int is_serve(const char *path, char *const argv[]) {
+    const char *ld = loader();
+    return ld && path && !strcmp(path, ld) && argv && argv[0] &&
+           !strcmp(argv[0], ld) && argv[1] && !strcmp(argv[1], "serve");
+}
+static char **rewrite(char *const argv[]) {
+    size_t n = 0; while (argv[n]) n++;
+    char **out = calloc(n + 2, sizeof(char *));
+    if (!out) return NULL;
+    out[0] = (char *)loader();
+    out[1] = (char *)binary();
+    for (size_t i = 1; i < n; i++) out[i + 1] = argv[i];
+    return out;
+}
+static char **clean_env(char *const envp[]) {
+    size_t n = 0; while (envp[n]) n++;
+    char **out = calloc(n + 1, sizeof(char *));
+    if (!out) return NULL;
+    size_t j = 0;
+    for (size_t i = 0; i < n; i++)
+        if (strncmp(envp[i], "LD_PRELOAD=", 11)) out[j++] = envp[i];
+    return out;
+}
+__attribute__((constructor)) static void init(void) { unsetenv("LD_PRELOAD"); }
+int execve(const char *path, char *const argv[], char *const envp[]) {
+    static int (*fn)(const char *, char *const[], char *const[]);
+    if (!fn) fn = dlsym(RTLD_NEXT, "execve");
+    if (is_serve(path, argv)) { char **a= rewrite(argv), **e=clean_env(envp); if(a&&e)return fn(path,a,e);free(a);free(e); }
+    return fn(path, argv, envp);
+}
+int execvpe(const char *path, char *const argv[], char *const envp[]) {
+    static int (*fn)(const char *, char *const[], char *const[]);
+    if (!fn) fn = dlsym(RTLD_NEXT, "execvpe");
+    if (is_serve(path, argv)) { char **a=rewrite(argv), **e=clean_env(envp);if(a&&e)return fn(path,a,e);free(a);free(e); }
+    return fn(path, argv, envp);
+}
+int posix_spawn(pid_t *pid,const char *path,const posix_spawn_file_actions_t *fa,const posix_spawnattr_t *at,char *const av[],char *const ep[]) {
+    static int (*fn)(pid_t *,const char *,const posix_spawn_file_actions_t *,const posix_spawnattr_t *,char *const[],char *const[]);
+    if(!fn)fn=dlsym(RTLD_NEXT,"posix_spawn");
+    if(is_serve(path,av)){char **a=rewrite(av),**e=clean_env(ep);if(a&&e)return fn(pid,path,fa,at,a,e);free(a);free(e);}
+    return fn(pid,path,fa,at,av,ep);
+}
+int posix_spawnp(pid_t *pid,const char *path,const posix_spawn_file_actions_t *fa,const posix_spawnattr_t *at,char *const av[],char *const ep[]) {
+    static int (*fn)(pid_t *,const char *,const posix_spawn_file_actions_t *,const posix_spawnattr_t *,char *const[],char *const[]);
+    if(!fn)fn=dlsym(RTLD_NEXT,"posix_spawnp");
+    if(is_serve(path,av)){char **a=rewrite(av),**e=clean_env(ep);if(a&&e)return fn(pid,path,fa,at,a,e);free(a);free(e);}
+    return fn(pid,path,fa,at,av,ep);
+}
+OPENCODE_SHIM_EOF
+case "$(uname -m)" in
+    aarch64) GNU_TRIPLE=aarch64-linux-gnu ;;
+    x86_64) GNU_TRIPLE=x86_64-linux-gnu ;;
+    *) echo "Unsupported architecture for glibc shim: $(uname -m)" >&2; exit 1 ;;
+esac
+GLIBC_CC=
+for candidate in "$PREFIX/glibc/bin/$GNU_TRIPLE-gcc-"*; do
+    if [ -x "$candidate" ]; then GLIBC_CC=$candidate; break; fi
+done
+if [ -z "$GLIBC_CC" ]; then
+    echo "glibc GCC compiler not found under $PREFIX/glibc/bin" >&2
+    exit 1
+fi
+unset LD_PRELOAD LD_LIBRARY_PATH
+PATH="$PREFIX/glibc/bin:$PATH" "$LOADER" --library-path "$LIB_PATH" "$GLIBC_CC" -shared -fPIC -O2 -o "$SHARE_DIR/libopencode-execshim.so" "$TMPDIR/opencode_execshim.c" -ldl
+rm -f "$TMPDIR/opencode_execshim.c"
+
 # Write wrapper source
 cat > "$TMPDIR/opencode_helper.c" << EOF
 #include <stdlib.h>
@@ -60,9 +137,13 @@ cat > "$TMPDIR/opencode_helper.c" << EOF
 int main(int argc, char** argv) {
     unsetenv("LD_PRELOAD");
     unsetenv("LD_LIBRARY_PATH");
+    setenv("OPENCODE_GLIBC_LOADER", "$LOADER", 1);
+    setenv("OPENCODE_REAL_BIN", "$REAL_BIN", 1);
+    setenv("LD_PRELOAD", "$SHARE_DIR/libopencode-execshim.so", 1);
 
     setenv("GODEBUG", "netdns=cgo", 1);
     setenv("SSL_CERT_FILE", "/data/data/com.termux/files/usr/etc/tls/cert.pem", 1);
+    setenv("OPENCODE_DISABLE_AUTOUPDATE", "1", 1);
 
     char* loader = "$LOADER";
     char real_bin[] = "/data/data/com.termux/files/usr/share/opencode/opencode.real";
