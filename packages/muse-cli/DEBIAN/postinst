@@ -49,7 +49,7 @@ if [ -x "$SYSFIX" ] && printf '%s  %s\n' "$SYSFIX_SHA256" "$SYSFIX" | sha256sum 
     echo "Native sysfix is already installed."
 else
     echo "Downloading native sysfix..."
-    curl -fL --retry 3 -o "$SYSFIX_PART" "$SYSFIX_URL"
+    curl -fL --retry 3 --progress-bar -o "$SYSFIX_PART" "$SYSFIX_URL"
     if ! printf '%s  %s\n' "$SYSFIX_SHA256" "$SYSFIX_PART" | sha256sum -c - >/dev/null; then
         echo "sysfix checksum mismatch: $SYSFIX_PART" >&2
         exit 1

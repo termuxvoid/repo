@@ -32,7 +32,7 @@ rm -rf "$SHARE_DIR" 2>/dev/null || true
 mkdir -p "$SHARE_DIR" "$BIN_DIR" "$STAGING_DIR"
 
 echo "Downloading Claude Code ${VERSION}..."
-curl -fsSL -o "$STAGING_DIR/claude.tar.gz" "$DOWNLOAD_URL"
+curl -fL --progress-bar --show-error -o "$STAGING_DIR/claude.tar.gz" "$DOWNLOAD_URL"
 if ! printf '%s  %s\n' "$SHA256" "$STAGING_DIR/claude.tar.gz" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: $STAGING_DIR/claude.tar.gz" >&2
     rm -f "$STAGING_DIR/claude.tar.gz"

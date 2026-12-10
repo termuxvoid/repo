@@ -32,7 +32,7 @@ mkdir -p "$SHARE_DIR" "$TMP_DIR"
 URL="https://github.com/1jehuang/jcode/releases/download/v${VERSION}/${ASSET}"
 
 echo "Downloading jcode ${VERSION} for ${ARCH}..."
-curl -fsSL -o "$TMP_DIR/jcode.tar.gz" "$URL"
+curl -fL --progress-bar --show-error -o "$TMP_DIR/jcode.tar.gz" "$URL"
 
 echo "Extracting..."
 if ! printf '%s  %s\n' "$SHA256" "$TMP_DIR/jcode.tar.gz" | sha256sum -c - >/dev/null; then

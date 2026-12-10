@@ -29,7 +29,7 @@ LIB_PATH="$PREFIX/glibc/lib"
 mkdir -p "$SHARE_DIR" "$BIN_DIR" "$STAGING"
 
 # Download and extract
-curl -fsSL -o "$STAGING/agy.tar.gz" "$DOWNLOAD_URL"
+curl -fL --progress-bar --show-error -o "$STAGING/agy.tar.gz" "$DOWNLOAD_URL"
 if ! printf '%s  %s\n' "$SHA256" "$STAGING/agy.tar.gz" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: $STAGING/agy.tar.gz" >&2
     rm -f "$STAGING/agy.tar.gz"

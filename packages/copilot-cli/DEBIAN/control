@@ -1,8 +1,8 @@
 Package: copilot-cli
-Version: 1.0.124
+Version: 1.0.124-1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: git, gh, glibc, clang, python, curl, tar
+Depends: git, gh, glibc, clang, python, curl, tar, patchelf
 Section: ai
 Priority: optional
 Homepage: https://github.com/github/copilot-cli

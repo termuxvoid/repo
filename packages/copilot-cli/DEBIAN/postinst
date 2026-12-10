@@ -33,7 +33,7 @@ mkdir -p "$SHARE_DIR" "$BIN_DIR"
 
 # Download and extract
 echo "Downloading copilot-cli ${VERSION}..."
-curl -fsSL -o "$TMPDIR/copilot-cli.tar.gz" "$DOWNLOAD_URL"
+curl -fL --progress-bar --show-error -o "$TMPDIR/copilot-cli.tar.gz" "$DOWNLOAD_URL"
 if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/copilot-cli.tar.gz" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: $TMPDIR/copilot-cli.tar.gz" >&2
     rm -f "$TMPDIR/copilot-cli.tar.gz"
@@ -48,54 +48,19 @@ fi
 mv "$SHARE_DIR/copilot" "$REAL_BIN"
 chmod +x "$REAL_BIN"
 
-# Write wrapper source
-cat > "$TMPDIR/copilot_helper.c" << EOF
-#include <stdlib.h>
-#include <unistd.h>
-#include <string.h>
-#include <libgen.h>
-#include <limits.h>
-#include <stdio.h>
+# Patch the interpreter/rpath so the CLI can re-exec itself directly. Running
+# through ld.so makes process.execPath the loader, which breaks self-spawn.
+patchelf --set-interpreter "$LOADER" --set-rpath "$LIB_PATH" "$REAL_BIN"
 
-int main(int argc, char** argv) {
-    unsetenv("LD_PRELOAD");
-    unsetenv("LD_LIBRARY_PATH");
-
-    setenv("GODEBUG", "netdns=cgo", 1);
-    setenv("SSL_CERT_FILE", "/data/data/com.termux/files/usr/etc/tls/cert.pem", 1);
-
-    char* loader = "$LOADER";
-    char real_bin[] = "/data/data/com.termux/files/usr/share/copilot-cli/copilot-cli.real";
-    char lib_path[] = "$LIB_PATH";
-
-    char** new_argv = malloc((argc + 4) * sizeof(char*));
-    if (!new_argv) {
-        return 1;
-    }
-
-    new_argv[0] = loader;
-    new_argv[1] = "--library-path";
-    new_argv[2] = lib_path;
-    new_argv[3] = real_bin;
-
-    for (int i = 1; i < argc; i++) {
-        new_argv[i + 3] = argv[i];
-    }
-    new_argv[argc + 3] = NULL;
-
-    execv(loader, new_argv);
-    perror("execv");
-    free(new_argv);
-    return 1;
-}
+cat > "$BIN_DIR/copilot" << EOF
+#!/data/data/com.termux/files/usr/bin/bash
+unset LD_PRELOAD LD_LIBRARY_PATH
+export COPILOT_AUTO_UPDATE=false
+export GODEBUG=netdns=cgo
+export SSL_CERT_FILE="$PREFIX/etc/tls/cert.pem"
+exec "$REAL_BIN" "\$@"
 EOF
-
-# Compile wrapper
-clang -O2 -o "$BIN_DIR/copilot" "$TMPDIR/copilot_helper.c"
 chmod +x "$BIN_DIR/copilot"
-
-# Clean up temporary source
-rm -f "$TMPDIR/copilot_helper.c"
 
 echo "copilot $VERSION installed successfully."
 echo "Run 'copilot' or 'gh copilot' to start."

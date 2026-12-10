@@ -34,7 +34,7 @@ ARCHIVE="laudacode-v${VERSION}-${TARGET}.tar.gz"
 rm -rf "$TMP_DIR" 2>/dev/null || true
 mkdir -p "$TMP_DIR"
 
-curl -fsSL -o "$TMP_DIR/$ARCHIVE" "https://github.com/Anon4You/Laudacode/releases/download/v${VERSION}/${ARCHIVE}"
+curl -fL --progress-bar --show-error -o "$TMP_DIR/$ARCHIVE" "https://github.com/Anon4You/Laudacode/releases/download/v${VERSION}/${ARCHIVE}"
 if ! printf '%s  %s\n' "$SHA256" "$TMP_DIR/$ARCHIVE" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: $TMP_DIR/$ARCHIVE" >&2
     rm -f "$TMP_DIR/$ARCHIVE"
