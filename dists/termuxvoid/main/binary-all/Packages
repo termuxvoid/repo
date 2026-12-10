@@ -2084,22 +2084,22 @@ SHA256: c54c2da103b2edb19ef37edc169c874443bebfe6290c3b3416a1b3e9d2e1098a
 SHA512: f83d09e929a26b9511fc88e8e019ecdfb01a7b177e78ecfcadf5517a9ad9a0b4bd2798852d7942f4ecf80fe3869488133ccf70972713e01ee17f1a3ab9a08e84
 
 Package: hermes-agent
-Version: 0.23.1
+Version: 1.0.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: python, curl, clang, rust, make, pkg-config, libffi, openssl, python-psutil, python-pillow, python-cryptography, file, termux-tools, uv, libheif
+Depends: python, curl, clang, rust, make, pkg-config, libffi, openssl, python-psutil, python-pillow, python-cryptography, file, termux-tools, libheif
 Section: ai
 Priority: optional
 Homepage: https://github.com/NousResearch/hermes-agent
 Description: AI-powered coding assistant and workflow automation tool
  Hermes Agent is an autonomous AI agent designed to assist with coding,
  research, and complex task automation through natural language commands.
-Filename: dists/termuxvoid/main/binary-all/hermes-agent_0.23.1_all.deb
-Size: 1840
-MD5Sum: de822f00e66b9431a655d024a09172bb
-SHA1: cd784fa127487d14d8524066aa5286b803b81bb6
-SHA256: 04adc60e1d0f8ec5d4a2d23bf7d93ad2e8bc57a94fbc286a7713ef05da103c35
-SHA512: f134109ca7502620af60600fdcd82dcda709c7125ba5a720f3e8f52156155554f3235798666f570526fe6538330c1f3ec79b109df7b8407787358636c23d7c5f
+Filename: dists/termuxvoid/main/binary-all/hermes-agent_1.0.0_all.deb
+Size: 2312
+MD5Sum: bf93f2fc59f1e6d0c52d61a06fb49af3
+SHA1: 9f28c6180c278be325377f1d72b8116ded99cff5
+SHA256: b8670d775bb4d7c028ed894ef42cb7e9871587d548d0f6ffbc6774768fe93fcb
+SHA512: 224f496c79398714ed2c9ce9013e7801250b2478f7a6ed1e17f1e12cac89d88f731f6937e653bcc0abf9ca85138866149861e3e97a6322a22f90e9a547f02c15
 
 Package: holehe
 Version: 1.61

@@ -3,25 +3,25 @@ Version: 1
 Architectures: all
 Description: termuxvoid repository
 Suite: termuxvoid
-Date: Thu, 10 Dec 2026 09:35:29 UTC
+Date: Thu, 10 Dec 2026 12:08:22 UTC
 Components: main
 MD5Sum:
- c0512e4d9aa4d329d3fdb7cd040361c4 238407 main/binary-all/Packages
- daac9043324c20504e9b2b2c85fa3598 77968 main/binary-all/Packages.xz
+ 149b290632fc4155de9e133b8fcf6f58 238401 main/binary-all/Packages
+ ee4d8a23e583264c689d1982eeccfe4b 77968 main/binary-all/Packages.xz
  8b4bc58cb0d5d97e069beaca7e087abe 135100 main/Contents-all.xz
  ab87d55d56873ef1bda702f404aeb7e8 3605813 main/Contents-all
 SHA1:
- 359a06c76cf648192e767818017f3d6f6b2acbfa 238407 main/binary-all/Packages
- e781f8fbfbbc4be5c0a5a1fed49b42a2b0f5e83f 77968 main/binary-all/Packages.xz
+ 94ed4fa4e7731a31dbc1df6f3992ee1585e5a118 238401 main/binary-all/Packages
+ c26c3c40c3a6208e55de3164ea399d358964ef30 77968 main/binary-all/Packages.xz
  875eb656abc432290417b62f939149378e5e016c 135100 main/Contents-all.xz
  5ef001c8b41547a6ddf4feece579639a163c2f74 3605813 main/Contents-all
 SHA256:
- 01711b99a279bf49e4a7ad07a0f731c7edac5bf4eb9f24185ffff013f40b2ee3 238407 main/binary-all/Packages
- fd43fd00b8395db89c5bbff7a5642a85e79359341b79862ec191ca95977c2b40 77968 main/binary-all/Packages.xz
+ e27f74230340573ad160b6832cd0458501070837a1365bf4bf3c71d9e95ee66b 238401 main/binary-all/Packages
+ 8de6cdf37e5a6553019afc9c1bae4f4c0510b04a7c704d7de9171c3d1225c209 77968 main/binary-all/Packages.xz
  19fb0365c1e8358ad8ebb4740dbf38b24e379678297cc8003c7f8da80eb8bd4c 135100 main/Contents-all.xz
  fae2525d977b0b77e36090735ee694f5c5b401849640c7bcfd71cfd2c3b7feb6 3605813 main/Contents-all
 SHA512:
- e62a169e12d3492e2f3f2c465918e8c8a2d661454e69f3cd4d6bf6cbd8bf38f84b132eab62d8b24b0eab094f903f92bc4c2a94d6dce55c5727ac0621b72a574a 238407 main/binary-all/Packages
- 02165a409c586dfa3dc2151fd6272604093c75010fad2ed0de75770dcd0430177003f4a569e3ece6a40286b0a9f457e4518a6cf113685c8dfd88f30f9076ee22 77968 main/binary-all/Packages.xz
+ 827822dd88e67c86bfd1c6cb02c32af4dd986b58aa80caa95e26c9c1c304bbcb2e1e84484a7b25c8f02771c6938f190d77117224d1f2b38a71c96d3de5a5a75a 238401 main/binary-all/Packages
+ ac5eb16d112a2832d0ea24e451d0c7c19b3d4bc0a0886919ab84f5967789c06e53b8a48412d37d464a09f4420881221e6cd0636ce556b76243334e6b6df42ba2 77968 main/binary-all/Packages.xz
  43451be41de9249af6b0b4206549fc9f48bfc2f8427d61c107aa2836cfebbbe68587ec5a178a1caec2b67a95c8cf29e883591eef366964679b47e0a7afdd67b6 135100 main/Contents-all.xz
  773fcb75d0f9edf3cbef79045cb98bfbb9b79ee12059ee81fce72af24b3add4522701e14c25eeb694d4f63892544b49b6b6265f222b8c18e238372e082c40953 3605813 main/Contents-all
