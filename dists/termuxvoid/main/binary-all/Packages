@@ -724,25 +724,6 @@ SHA1: 593121eff5f43d012d519220b29c194c11ae74f2
 SHA256: 9c2da44cebc877effb9940cbef73c6cc89fe39dfb72b7776868c615b74bcbf3f
 SHA512: b1b3084b1207902ed2db9c649fc7085d78dc9e5e8d6cf96e0b8b38095248a9f22c192e4b01aea2e3442b5af4dc1fce0c95a9485edf67a2786ea40bebdc9ae8a6
 
-Package: bun
-Version: 1.4.5
-Architecture: all
-Maintainer: Alienkrishn [Anon4You]
-Depends: npm
-Section: devel
-Priority: optional
-Homepage: https://bun.sh
-Description: Incredibly fast JavaScript runtime, bundler, test runner and package manager
- Bun is an all‑in‑one JavaScript/TypeScript toolkit. This package
- installs the official native Android build through npm, so no
- glibc wrapper or manual binary patching is required.
-Filename: dists/termuxvoid/main/binary-all/bun_1.4.5_all.deb
-Size: 1196
-MD5Sum: a714fddaf49a0b88b99b0f29f6f9acb8
-SHA1: fe8992a877a3420412299de9a74f8f87f500cb1e
-SHA256: bc6ae3fa093d7dc56e0d20b233516c1d4c098521ca4d669012c2bbb105089051
-SHA512: d44a963c464a90dd9ba4641bc2507eeaf1f4029f7be616f0359c81be9d9bc308a5bebe34445fecfe7cf84b1bd97d312ee0aa9d5b99f2b6cc75fff74a13972f4f
-
 Package: burpsuite-pro
 Version: 2026.1.5
 Architecture: all
@@ -957,24 +938,6 @@ MD5Sum: d0df58fd6c0f893342e3bc5cf256be3a
 SHA1: fbf7b04ce9bb968d286c1f6a2858fd494cf14337
 SHA256: 9219475d278dd292051bc7449a957e6797095fea169052eb30fd76e833a92d5a
 SHA512: 26fe568b572f6645cdc1ff78ca0f9fa65f818b46239a008ac217a6fbf029434c9f1da2e0f801db6e16a5aefed5a788e1e53fc73aff1f017b7fb1f5d6b5cbe040
-
-Package: codex-cli
-Version: 0.163.0
-Architecture: all
-Maintainer: Alienkrishn [Anon4You]
-Depends: npm
-Section: ai
-Priority: optional
-Homepage: https://github.com/DioNanos/codex-termux
-Description: Codex CLI for Termux (npm version)
- Codex is a lightweight coding agent that runs in your terminal.
- This package installs the Termux‑compatible npm version.
-Filename: dists/termuxvoid/main/binary-all/codex-cli_0.163.0_all.deb
-Size: 996
-MD5Sum: 5d5b2f8b0ca2c4c89a6c5c4041b34cf3
-SHA1: 8b1d0c602e2f5b730fe63b03cc2169a580ac203f
-SHA256: dbc65c79f32efd472891e3d1b0f253de08a968a14e598d8bab03417caab08fcd
-SHA512: 1976b2c4847d0178fe85d6df6bf3e7379710c0622f4de503a0aea185664653adbd0fb206ddbeb7971493573b40d6c1a8a774660ae677f4d22e02043a8e0fb7a2
 
 Package: commix
 Version: 4.1
@@ -3302,30 +3265,11 @@ SHA1: ddcdf1d40398d60e074382350f9ec89558a6808d
 SHA256: 9069378d70fb7fc11b1c4fbcdeeb2e5f4cbbe808ba3c9fd41324d13314fb79db
 SHA512: cc488ce190fc9c67830f5780bd3390827dd63a62f258a951942dc2e71e3bb6802c34b9774e8abd1b40c0fa9f0890a7025a3c6a64bb22948473dffa97413d7fac
 
-Package: opencode-v2
-Version: 2.4.2
-Architecture: all
-Maintainer: Alienkrishn [Anon4You]
-Depends: glibc, clang, patchelf, curl, tar, ca-certificates, bash, coreutils
-Section: ai
-Priority: optional
-Homepage: https://opencode.ai/v2/
-Description: OpenCode 2 AI coding agent for Termux (glibc version)
- OpenCode 2 is the next generation AI coding agent from OpenCode.
- This package installs the official linux-arm64 or linux-x64 binary and
- provides the opencode-v2 command, alongside the opencode command from OpenCode 1.
-Filename: dists/termuxvoid/main/binary-all/opencode-v2_2.4.2_all.deb
-Size: 2316
-MD5Sum: 195761b35d37a4ffabe9fdd3e59410f8
-SHA1: 171fd5804789c0eb9dfb5abb387976551efa8fac
-SHA256: fa0258e9790de0746c8c18e0b18d1e9af3287387e62dc3c97abb51a56846dcda
-SHA512: 013036c878e99bd2ee03af5a0c1533cbbd020ab2858cf0269cef14a9fff6ca5940b42a0c10eae70e20d612b39781207562b6c418848dc7e292159c9c37959204
-
 Package: opencode
-Version: 2.5.0
+Version: 2.5.1-1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: glibc, clang, python, curl, tar
+Depends: glibc, clang, gcc-glibc, python, curl, tar
 Section: ai
 Priority: optional
 Homepage: https://opencode.ai/
@@ -3333,12 +3277,12 @@ Description: AI‑powered coding assistant (glibc version)
  OpenCode provides real‑time code completions and AI assistance.
  This package uses the glibc build and includes a wrapper to run
  inside Termux’s glibc environment.
-Filename: dists/termuxvoid/main/binary-all/opencode_2.5.0_all.deb
-Size: 2172
-MD5Sum: b959b951cfeb38cf4409d331000ff49f
-SHA1: 28346fda85f5d91bb2fef4de7fc6195ff2d15e6e
-SHA256: cca4395feb4faecc07014a5dd8d8ae90ca19d683d3e49305f0ab594e5ba98ce1
-SHA512: d5bbd4794c98be4f0557f5526549c80474273038fbcc42836b648364aca986770c11d61b57cbd3a863cc52a3f621701794c683e6bf6649127bdc28b89dfde40b
+Filename: dists/termuxvoid/main/binary-all/opencode_2.5.1-1_all.deb
+Size: 3104
+MD5Sum: 7b9b95634b9808cb79bce3693516af2d
+SHA1: 7f5b311cdb9101e0996c247cf4a1937f821835b6
+SHA256: 4f296d355f0219ed3a8c2234f3a52496fc3b06b0bd33634eeba2316771e301ae
+SHA512: 63ae4a504114a93646af9d132732bf734d1493a9952a0ab379f96065b01459b34abec259ae75386dd43f8a303cc09ec1e6ed125646af491c9336f38fc2e796ff
 
 Package: ophcrack
 Version: 3.8.0
