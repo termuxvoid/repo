@@ -1,8 +1,8 @@
 Package: hermes-agent
-Version: 0.23.1
+Version: 1.0.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: python, curl, clang, rust, make, pkg-config, libffi, openssl, python-psutil, python-pillow, python-cryptography, file, termux-tools, uv, libheif
+Depends: python, curl, clang, rust, make, pkg-config, libffi, openssl, python-psutil, python-pillow, python-cryptography, file, termux-tools, libheif
 Section: ai
 Priority: optional
 Homepage: https://github.com/NousResearch/hermes-agent
