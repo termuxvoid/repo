@@ -27,7 +27,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [hermes-agent](https://termuxvoid.github.io/tool.html?name=hermes-agent) | AI-powered coding assistant and workflow automation tool |
 | [jcode](https://termuxvoid.github.io/tool.html?name=jcode) | Terminal coding agent harness with a fast local TUI, persistent memory, and MCP support |
 | [kimi-code](https://termuxvoid.github.io/tool.html?name=kimi-code) | AI‑powered coding assistant for the terminal, powered by Moonshot AI |
-| [laudacode](https://termuxvoid.github.io/tool.html?name=laudacode) | Lightweight AI coding agent for your terminal |
+| [laudacode](https://termuxvoid.github.io/tool.html?name=laudacode) | Tiny, fast AI coding agent built for Termux on Android |
 | [mimocode](https://termuxvoid.github.io/tool.html?name=mimocode) | AI coding agent (glibc wrapper for Termux) |
 | [mmx-cli](https://termuxvoid.github.io/tool.html?name=mmx-cli) | CLI tool for MiniMax AI – chat, completion, and image generation from the terminal |
 | [muse-cli](https://termuxvoid.github.io/tool.html?name=muse-cli) | Meta's terminal coding agent powered by Muse Spark |

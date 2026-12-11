@@ -1,24 +1,24 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="0.13.3"
+VERSION="0.13.6"
 ARCH=$(uname -m)
 
 case "$ARCH" in
     aarch64)
-        SHA256="b90e249d38da8e85ff1bd74e494cd2f2b4af8208af9c9123316f9a399c346784"
+        SHA256="c7347167c8496a386cebf36b34d4fa91484f3606ca243274074e27286a39056c"
         TARGET="aarch64-linux-android"
         ;;
     armv7l|armv8l)
-        SHA256="1b22e643ce15c5a822fbc295eb22ba87b2f01a957cd005e14f07732bec8bbfb6"
+        SHA256="69398530c5c303cd753602cd5b8a0a8ad28eec684c8e85f8aab39c267f0d90fc"
         TARGET="armv7-linux-androideabi"
         ;;
     i686)
-        SHA256="dca4b201c3f200afc2e8fb4554e1b239390ad65b80aa7f2b2ea4147794d5f735"
+        SHA256="84aaded67324c38b2dcc867b98c33abaf9ce116c599afcb94f46b237890fa6c7"
         TARGET="i686-linux-android"
         ;;
     x86_64)
-        SHA256="6dde7b684984a1b938f6eaf5140e08a13f8aca357726236472ce3d1685d8ac12"
+        SHA256="be00aa8f4e8e0841a2a302f7e30eb675a1706ddcf550f49c9e328900b97a0c6a"
         TARGET="x86_64-linux-android"
         ;;
     *)
