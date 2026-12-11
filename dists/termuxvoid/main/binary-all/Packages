@@ -2522,27 +2522,27 @@ SHA256: 7d3184e998d653c25feea6ee4dbe06af8fa64964a00ebf920a8d7b5387472399
 SHA512: 1c2b1e96952d734c8d6122dd8ec0d4faf545eb06f05b7d7c06cbc2f4c9594b9c9295de2f4203424e748969fed5bec65e64551876516b55d0ddb6548606d18f02
 
 Package: laudacode
-Version: 0.13.3-1
+Version: 0.13.6
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, tar
 Section: ai
 Priority: optional
 Homepage: https://github.com/Anon4You/Laudacode
-Description: Fast, lightweight AI coding agent for your terminal
- LaudaCode is a pure Rust AI agent that lives in your terminal.
- It reads your project, edits files, runs commands and fetches
- web docs using any OpenAI-compatible API (OpenAI, OpenRouter,
- Groq, DeepSeek, Together, Ollama, LM Studio, and more).
- Supports approval modes, image input, streaming responses,
- 12 color themes, ambient effects, session persistence, and
- slash commands.
-Filename: dists/termuxvoid/main/binary-all/laudacode_0.13.3-1_all.deb
-Size: 1760
-MD5Sum: cbbaba6c2f7bd68c11a125325daa96d1
-SHA1: 67ed830486cffb56acb4e11d57ec62692aa7ea19
-SHA256: b45edb8f74cc0b9d3e734f866a8ae4715d64f310d53c85963bc0a5cfb28be40e
-SHA512: a09550d64cd181d1edee279b6ca42533cbd33e325a09b94e59c8cf9fca34c31301a8bed637a9dd110df236e6ff0901bf3733979d0a9041af62d18082f53c8927
+Description: Tiny, fast AI coding agent built for Termux on Android
+ LaudaCode is a single ~7 MB Rust binary built Android-first, with no
+ Node.js runtime and no OpenSSL. It reads your project, edits files,
+ runs commands and fetches web docs using any OpenAI-compatible API
+ (OpenAI, OpenRouter, Groq, DeepSeek, Together, Ollama, LM Studio,
+ and more). Supports approval modes, colored diffs, image input,
+ streaming responses, 17 built-in themes, session persistence,
+ checkpoints, branching, MCP tools, LSP diagnostics, and slash commands.
+Filename: dists/termuxvoid/main/binary-all/laudacode_0.13.6_all.deb
+Size: 1824
+MD5Sum: 555df6a7f9e0628273bef703347f37c5
+SHA1: 9363e06213ef6aa69c40fcd9891e1bd8e2d2faa5
+SHA256: 0261a453120622d3ebc28f62e16ba1842e519fdded8e1a558d8046d2d80788a8
+SHA512: d0e96f6a1d650cc9d0914fe7ffa5548546810309526204433e3a1aea8541681df55a886047d6ec60f4a61762d03b45b107f0d518677bdf8cb593714371887cd2
 
 Package: lazyvim
 Version: 1.0
