@@ -1,0 +1,7 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+pip install --progress-bar off --extra-index-url https://termux-user-repository.github.io/pypi/ waymore==8.9
+
+echo "waymore installed. Run 'waymore'"
+exit 0

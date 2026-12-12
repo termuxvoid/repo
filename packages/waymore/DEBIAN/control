@@ -1,0 +1,13 @@
+Package: waymore
+Version: 8.9
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: python, python-pip
+Section: recon
+Priority: optional
+Homepage: https://github.com/xnl-h4ck3r/waymore
+Description: Find way more URLs from Wayback Machine, Common Crawl and more
+ waymore finds links from the Wayback Machine, Common Crawl, AlienVault
+ OTX, URLScan, VirusTotal, GhostArchive and Intelligence X. It can also
+ download archived responses for Wayback Machine and URLScan URLs, and
+ handles source rate limiting for more complete results.

@@ -244,6 +244,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [user-scanner](https://termuxvoid.github.io/tool.html?name=user-scanner) | 2‑in‑1 Email & Username OSINT suite – 100+ email, 105+ username vectors |
 | [vulnx](https://termuxvoid.github.io/tool.html?name=vulnx) | Intelligent vulnerability scanner for CMS |
 | [waybackurls](https://termuxvoid.github.io/tool.html?name=waybackurls) | Fetch known URLs from Wayback Machine archives |
+| [waymore](https://termuxvoid.github.io/tool.html?name=waymore) | Find way more URLs from Wayback Machine, Common Crawl and more |
 | [webinfo](https://termuxvoid.github.io/tool.html?name=webinfo) | Website information gathering |
 | [whatbreach](https://termuxvoid.github.io/tool.html?name=whatbreach) | Breach lookup for emails/passwords (privacy-sensitive) |
 
