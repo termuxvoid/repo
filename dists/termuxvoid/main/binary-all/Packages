@@ -5133,6 +5133,26 @@ SHA1: e3470807f3d848fcec6a293b8a00a1f6b4962844
 SHA256: 4be6ce0371f8a3e64c0efe4033abc47cd18cf4833dd59effc13c14415a0c4d06
 SHA512: dcab1365a99bdb42b75e82088f1735b0570b241a8c7bf8aaa0f9d7149833f4f4c8bfd9720a7df58263ebe9ac74aea9e124138d74153952ab88349d08f3498a32
 
+Package: waymore
+Version: 8.9
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: python, python-pip
+Section: recon
+Priority: optional
+Homepage: https://github.com/xnl-h4ck3r/waymore
+Description: Find way more URLs from Wayback Machine, Common Crawl and more
+ waymore finds links from the Wayback Machine, Common Crawl, AlienVault
+ OTX, URLScan, VirusTotal, GhostArchive and Intelligence X. It can also
+ download archived responses for Wayback Machine and URLScan URLs, and
+ handles source rate limiting for more complete results.
+Filename: dists/termuxvoid/main/binary-all/waymore_8.9_all.deb
+Size: 1132
+MD5Sum: 2218ae18727beeb86a824358962b0ba3
+SHA1: 3c27effa6b5474e2972d44aa01907ac105126f94
+SHA256: fdd6563d75bd70304fefd1a2d043f5c22fe6534916c225ea3f073d9fa31a8884
+SHA512: 3c3eff2e892a6c41afb21e7ea846b0bb940cc0a263085e81a15c02b84d8074504d7d1f8c2dbf640abc00eb61189f8a1ac6ca4f56eca2414f5037c77a86d7a77f
+
 Package: webhost
 Version: 1.0.0
 Architecture: all
