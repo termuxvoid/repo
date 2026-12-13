@@ -1,0 +1,13 @@
+Package: laudale
+Version: 1.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: curl, tar, gzip
+Section: security
+Priority: optional
+Homepage: https://github.com/Anon4You/LaudaLe
+Description: SMS, call and WhatsApp OTP flood console for Termux
+ LaudaLe is a single Go binary with a phone-sized TUI that fires OTP and
+ verification requests at a chosen number across 212 endpoint configs
+ (149 SMS, 52 call, 11 WhatsApp, 24 relay). Use it only on numbers you
+ own or have written permission to test.

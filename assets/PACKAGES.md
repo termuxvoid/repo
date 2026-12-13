@@ -283,6 +283,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [haxrat](https://termuxvoid.github.io/tool.html?name=haxrat) | Cloud-based Android RAT (owned/test devices only) |
 | [infect](https://termuxvoid.github.io/tool.html?name=infect) | Android APK backdoor injector with Meterpreter support |
 | [kerbrute](https://termuxvoid.github.io/tool.html?name=kerbrute) | Kerberos brute force and enumeration tool |
+| [laudale](https://termuxvoid.github.io/tool.html?name=laudale) | SMS, call and WhatsApp OTP flood console for Termux |
 | [linux-exploit-suggester](https://termuxvoid.github.io/tool.html?name=linux-exploit-suggester) | Suggest kernel exploits based on the running kernel version |
 | [mantra](https://termuxvoid.github.io/tool.html?name=mantra) | API key hunter for JS files and web pages |
 | [maskme](https://termuxvoid.github.io/tool.html?name=maskme) | Give a mask to phishing URLs like a pro |

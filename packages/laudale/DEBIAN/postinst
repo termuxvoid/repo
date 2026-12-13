@@ -1,0 +1,48 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+VERSION="1.0"
+
+case "$(uname -m)" in
+    aarch64)
+        SHA256="c6b26702684f67c3b1b94523a71e1994c926e495796168c7828f121c291d5f18"
+        ARCH="aarch64"
+        ;;
+    armv7l|armv8l)
+        SHA256="9bcdf3b6310bac9e86930b39b4ec92cccbcbc14cceb7ecfc6aef310ffd38414c"
+        ARCH="arm"
+        ;;
+    i686)
+        SHA256="eb9b976e58370486b978e210f9e05845a7fd7947cfab97aedd5ce05fa598950d"
+        ARCH="i686"
+        ;;
+    x86_64)
+        SHA256="64cb1717cdb0f7c5301eaf3153b114c4f430854b9918fa3d034c9e11cab08f2a"
+        ARCH="x86_64"
+        ;;
+    *)
+        echo "Unsupported architecture: $(uname -m)" >&2
+        exit 1
+        ;;
+esac
+
+TMP_DIR="$TMPDIR/laudale-build"
+ARCHIVE="laudale-${VERSION}-termux-${ARCH}.tar.gz"
+
+rm -rf "$TMP_DIR" 2>/dev/null || true
+mkdir -p "$TMP_DIR"
+
+curl -fL --progress-bar --show-error -o "$TMP_DIR/$ARCHIVE" "https://github.com/Anon4You/LaudaLe/releases/download/v${VERSION}/${ARCHIVE}"
+if ! printf '%s  %s\n' "$SHA256" "$TMP_DIR/$ARCHIVE" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: $TMP_DIR/$ARCHIVE" >&2
+    rm -f "$TMP_DIR/$ARCHIVE"
+    exit 1
+fi
+tar -xzf "$TMP_DIR/$ARCHIVE" -C "$TMP_DIR"
+
+install -Dm755 "$TMP_DIR/laudale" "$PREFIX/bin/laudale"
+
+cd / && rm -rf "$TMP_DIR"
+
+echo "laudale installed. Run 'laudale'"
+exit 0
