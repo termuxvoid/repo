@@ -5,19 +5,19 @@ VERSION="1.0"
 
 case "$(uname -m)" in
     aarch64)
-        SHA256="c6b26702684f67c3b1b94523a71e1994c926e495796168c7828f121c291d5f18"
+        SHA256="3b0d5af379656b2bd4569ddf6085c9165d4f639fd44e47425661504387af3f76"
         ARCH="aarch64"
         ;;
     armv7l|armv8l)
-        SHA256="9bcdf3b6310bac9e86930b39b4ec92cccbcbc14cceb7ecfc6aef310ffd38414c"
+        SHA256="1dd5b1c058774190e3fc9a724afc9df297e1cc78acb91324870b11dca45c837c"
         ARCH="arm"
         ;;
     i686)
-        SHA256="eb9b976e58370486b978e210f9e05845a7fd7947cfab97aedd5ce05fa598950d"
+        SHA256="bf396c044353aace0e0642dd2cf324aecefb88aca7a541fb17d64bfda0919594"
         ARCH="i686"
         ;;
     x86_64)
-        SHA256="64cb1717cdb0f7c5301eaf3153b114c4f430854b9918fa3d034c9e11cab08f2a"
+        SHA256="1f72066f7722bb48ee574143f2f816b53c89788a8c6cd750898ddcda332fec37"
         ARCH="x86_64"
         ;;
     *)
