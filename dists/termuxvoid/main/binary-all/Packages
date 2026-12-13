@@ -2544,6 +2544,26 @@ SHA1: 9363e06213ef6aa69c40fcd9891e1bd8e2d2faa5
 SHA256: 0261a453120622d3ebc28f62e16ba1842e519fdded8e1a558d8046d2d80788a8
 SHA512: d0e96f6a1d650cc9d0914fe7ffa5548546810309526204433e3a1aea8541681df55a886047d6ec60f4a61762d03b45b107f0d518677bdf8cb593714371887cd2
 
+Package: laudale
+Version: 1.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: curl, tar, gzip
+Section: security
+Priority: optional
+Homepage: https://github.com/Anon4You/LaudaLe
+Description: SMS, call and WhatsApp OTP flood console for Termux
+ LaudaLe is a single Go binary with a phone-sized TUI that fires OTP and
+ verification requests at a chosen number across 212 endpoint configs
+ (149 SMS, 52 call, 11 WhatsApp, 24 relay). Use it only on numbers you
+ own or have written permission to test.
+Filename: dists/termuxvoid/main/binary-all/laudale_1.0_all.deb
+Size: 1652
+MD5Sum: 98f024dc507f48e75178d18beca8fc40
+SHA1: 78ebcb8eeeef24dab3ce67b098ec39beff9aeeb0
+SHA256: d57e3421049d69ccb75e06ebbc43334f98c92041c9ba9074849823becf2af57c
+SHA512: a3fd9ba3e8dc33887a4988cd89ccdab1b71ac6189de4cc901871c9cab2788becdcb57f8fdd9e151b6b185e6ab62f71dc111df213d3e5c5f0ad2faf104d5bddeb
+
 Package: lazyvim
 Version: 1.0
 Architecture: all
