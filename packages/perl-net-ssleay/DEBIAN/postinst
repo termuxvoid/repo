@@ -1,0 +1,27 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+VERSION="1.96"
+INSTALL_DIR="$PREFIX/share/perl-net-ssleay"
+
+rm -rf "$INSTALL_DIR"
+mkdir -p "$INSTALL_DIR"
+cd "$INSTALL_DIR"
+
+curl -fsSL -o "Net-SSLeay-${VERSION}.tar.gz" "https://cpan.metacpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-${VERSION}.tar.gz"
+SHA256="ab213691685fb2a576c669cbc8d9266f8165a31563ad15b7c4030b94adfc0753"
+if ! printf '%s  %s\n' "$SHA256" "Net-SSLeay-${VERSION}.tar.gz" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: Net-SSLeay-${VERSION}.tar.gz" >&2
+    rm -f "Net-SSLeay-${VERSION}.tar.gz"
+    exit 1
+fi
+tar -xzf "Net-SSLeay-${VERSION}.tar.gz"
+rm -f "Net-SSLeay-${VERSION}.tar.gz"
+
+cd "Net-SSLeay-${VERSION}"
+perl Makefile.PL INC="-I$PREFIX/include/openssl-3" LIBS="$PREFIX/lib/libssl.so.3 $PREFIX/lib/libcrypto.so.3"
+make
+make install
+
+echo "Net::SSLeay ${VERSION} installed (OpenSSL 3)"
+exit 0

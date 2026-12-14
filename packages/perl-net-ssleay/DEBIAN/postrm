@@ -1,0 +1,8 @@
+#!/data/data/com.termux/files/usr/bin/bash
+
+find "$PREFIX/lib/perl5/site_perl" \( -path '*/Net/SSLeay.pm' -o -path '*/Net/SSLeay.pod' \) -delete 2>/dev/null
+find "$PREFIX/lib/perl5/site_perl" -type d \( -path '*/Net/SSLeay' -o -path '*/auto/Net/SSLeay' \) -exec rm -rf {} + 2>/dev/null
+rm -f "$PREFIX"/share/man/man3/Net::SSLeay.3 "$PREFIX"/share/man/man3/Net::SSLeay::Handle.3
+rm -rf "$PREFIX/share/perl-net-ssleay"
+echo "perl-net-ssleay removed."
+exit 0

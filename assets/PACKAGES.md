@@ -117,6 +117,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 
 | Tool | Description |
 |------|-------------|
+| [perl-net-ssleay](https://termuxvoid.github.io/tool.html?name=perl-net-ssleay) | Perl bindings for OpenSSL 3 (Net::SSLeay) |
 | [python-capstone](https://termuxvoid.github.io/tool.html?name=python-capstone) | Python bindings for the Capstone disassembly framework |
 | [ruby-curb](https://termuxvoid.github.io/tool.html?name=ruby-curb) | Curb provides Ruby bindings for the libcurl HTTP client library |
 | [ruby-ethon](https://termuxvoid.github.io/tool.html?name=ruby-ethon) | Ruby libcurl wrapper using FFI for HTTP client functionality |
@@ -411,7 +412,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [hunner-framework](https://termuxvoid.github.io/tool.html?name=hunner-framework) | Open Source Penetration Testing Framework |
 | [jsql](https://termuxvoid.github.io/tool.html?name=jsql) | Lightweight SQL injection detection and exploitation tool |
 | [jwt-hack](https://termuxvoid.github.io/tool.html?name=jwt-hack) | JWT security testing and exploitation tool – signing, forging, algorithm confusion, kid injection and more |
-| [nikto](https://termuxvoid.github.io/tool.html?name=nikto) | Web server scanner |
+| [nikto](https://termuxvoid.github.io/tool.html?name=nikto) | Comprehensive web server scanner |
 | [nosqli](https://termuxvoid.github.io/tool.html?name=nosqli) | Fast NoSQL injection scanner and injector – error‑based, boolean‑blind, and timing‑based detection |
 | [nuclei](https://termuxvoid.github.io/tool.html?name=nuclei) | Advanced template‑based vulnerability scanner |
 | [openbullet](https://termuxvoid.github.io/tool.html?name=openbullet) | Tool for running OpenBullet configurations |

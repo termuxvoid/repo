@@ -1,0 +1,12 @@
+Package: perl-net-ssleay
+Version: 1.96
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: perl, openssl3, clang, make, curl, tar, gzip
+Section: libs
+Priority: optional
+Homepage: https://metacpan.org/pod/Net::SSLeay
+Description: Perl bindings for OpenSSL 3 (Net::SSLeay)
+ Net::SSLeay provides Perl bindings for OpenSSL. This build links
+ against Termux's OpenSSL 3 libraries because OpenSSL 4 removed APIs
+ that Net::SSLeay 1.96 still uses.
