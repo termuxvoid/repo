@@ -1,8 +1,8 @@
 Package: nikto
-Version: 2.6.1
+Version: 2.6.1-1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: perl, git, openssl, openssl-tool, clang, make, cmake, curl, pkg-config
+Depends: perl, perl-net-ssleay, clang, make, curl, tar, gzip, openssl, openssl-tool
 Section: web
 Priority: optional
 Homepage: https://github.com/sullo/nikto

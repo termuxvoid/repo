@@ -1,19 +1,27 @@
 #!/data/data/com.termux/files/usr/bin/bash
+set -e
 
+VERSION="2.6.1"
 INSTALL_DIR="$PREFIX/share/nikto"
 LAUNCHER="$PREFIX/bin/nikto"
 
-# Clone Nikto
+rm -rf "$INSTALL_DIR"
+mkdir -p "$INSTALL_DIR"
 
-rm -rf "$INSTALL_DIR" 2>/dev/null || true
-echo "[*] Cloning Nikto..."
-git clone --depth 1 https://github.com/sullo/nikto.git "$INSTALL_DIR" || exit 1
+echo "[*] Downloading Nikto ${VERSION}..."
+curl -fsSL -o "$TMPDIR/nikto.tar.gz" "https://github.com/sullo/nikto/archive/refs/tags/${VERSION}.tar.gz"
+SHA256="d1ca1acb05d81a5a6f374c0afdd76b33afa0089278631a20673c0210a71d992f"
+if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/nikto.tar.gz" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: $TMPDIR/nikto.tar.gz" >&2
+    rm -f "$TMPDIR/nikto.tar.gz"
+    exit 1
+fi
+tar -xzf "$TMPDIR/nikto.tar.gz" -C "$INSTALL_DIR" --strip-components=1
+rm -f "$TMPDIR/nikto.tar.gz"
 
-# Force-install Net::SSLeay via CPAN
-echo "[*] Installing JSON, XML::Writer, Net::SSLeay (tihis may take 2-5 minutes)..."
-cpan -fi JSON XML::Writer Net::SSLeay
+echo "[*] Installing JSON and XML::Writer..."
+cpan -fi JSON XML::Writer
 
-# Create launcher 
 echo "[*] Creating launcher..."
 cat > "$LAUNCHER" <<'EOF'
 #!/data/data/com.termux/files/usr/bin/bash
@@ -22,5 +30,5 @@ exec perl nikto.pl "$@"
 EOF
 
 chmod +x "$LAUNCHER"
-echo "[+] Nikto Installed"
+echo "[+] Nikto ${VERSION} installed"
 echo "[+] Usage: nikto -h https://example.com"
