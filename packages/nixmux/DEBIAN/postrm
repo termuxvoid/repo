@@ -1,0 +1,9 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+rm -f "$PREFIX/bin/nixmux"
+if [ -d "$PREFIX/var/lib/nixmux/rootfs" ]; then
+    echo "nixmux rootfs left at $PREFIX/var/lib/nixmux; delete it manually if no longer needed."
+fi
+
+exit 0

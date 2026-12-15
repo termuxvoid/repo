@@ -1,0 +1,10 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+case "$(uname -m)" in
+    aarch64|arm64|x86_64|amd64) ;;
+    *)
+        echo "nixmux: unsupported architecture $(uname -m); supported: aarch64, x86_64" >&2
+        exit 1
+        ;;
+esac

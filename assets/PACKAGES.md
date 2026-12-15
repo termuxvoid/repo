@@ -92,6 +92,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 |------|-------------|
 | [flutter](https://termuxvoid.github.io/tool.html?name=flutter) | Google's UI toolkit for building native apps |
 | [glibc-nodejs](https://termuxvoid.github.io/tool.html?name=glibc-nodejs) | Node.js 26.12.1 runtime with glibc for Termux |
+| [nixmux](https://termuxvoid.github.io/tool.html?name=nixmux) | Nix-on-Droid-style Nix environment for Termux |
 | [pip-basic-depends](https://termuxvoid.github.io/tool.html?name=pip-basic-depends) | Essential build dependencies for Python packages |
 | [vedic](https://termuxvoid.github.io/tool.html?name=vedic) | Sanskrit programming language |
 | [zen-c](https://termuxvoid.github.io/tool.html?name=zen-c) | High‑level systems programming language compiling to C |

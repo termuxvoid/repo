@@ -1,0 +1,12 @@
+Package: nixmux
+Version: 0.1.1
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: bash, coreutils, curl, tar, xz-utils, proot, gawk
+Section: devel
+Priority: optional
+Homepage: https://github.com/Anon4You/nixmux
+Description: Nix-on-Droid-style Nix environment for Termux
+ nixmux brings a Nix-on-Droid-style Nix userland to Termux. It runs a
+ prebuilt rootfs under proot with declarative configuration, generations
+ and rollback. Run 'nixmux install' to download the bootstrap.
