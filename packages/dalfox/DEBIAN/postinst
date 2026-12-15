@@ -2,28 +2,42 @@
 set -e
 
 VERSION="3.3.0"
-BUILD_DIR="$TMPDIR/dalfox-build"
+# Do not bump this version without testing the upstream musl assets.
+# Source builds are not viable: rustc's LTO link aborts from OOM on 8 GB
+# Termux devices (tested with 3.3.0).
+case "$(uname -m)" in
+    aarch64)
+        ARCH="aarch64"
+        SHA256="f63b98296b56f0575df5a4539ce1806f07218100d18d87d8db512648b6c5c6cb"
+        ;;
+    x86_64)
+        ARCH="x86_64"
+        SHA256="26e979d0f681d280fcf5121b7e59396c5c495c161ffddf411e4baec9fae8bcb4"
+        ;;
+    *)
+        echo "dalfox: unsupported architecture $(uname -m)" >&2
+        exit 1
+        ;;
+esac
 
-mkdir -p "$BUILD_DIR"
-cd "$BUILD_DIR"
+ASSET="dalfox-v${VERSION}-linux-${ARCH}-musl.tar.gz"
+URL="https://github.com/hahwul/dalfox/releases/download/v${VERSION}/${ASSET}"
+TMP="$TMPDIR/dalfox-install"
 
-SHA256="9613d8266b7fa7348829590caed0af567ba7cd0137075add913d8037066dd9dd"
-curl -L -o "dalfox-${VERSION}.tar.gz" \
-  "https://github.com/hahwul/dalfox/archive/refs/tags/v${VERSION}.tar.gz"
-if ! printf '%s  %s\n' "$SHA256" "dalfox-${VERSION}.tar.gz" | sha256sum -c - >/dev/null; then
-    echo "checksum mismatch: dalfox-${VERSION}.tar.gz" >&2
-    rm -f "dalfox-${VERSION}.tar.gz"
+rm -rf "$TMP"
+mkdir -p "$TMP"
+cd "$TMP"
+
+curl -fsSL -o "$ASSET" "$URL"
+if ! printf '%s  %s\n' "$SHA256" "$ASSET" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: $ASSET" >&2
+    rm -rf "$TMP"
     exit 1
 fi
 
-tar -xzf "dalfox-${VERSION}.tar.gz"
-cd "dalfox-${VERSION}"
-
-cargo build --release --locked
-
-install -Dm755 target/release/dalfox "$PREFIX/bin/dalfox"
+tar -xzf "$ASSET"
+install -Dm755 "dalfox-v${VERSION}-linux-${ARCH}-musl/dalfox" "$PREFIX/bin/dalfox"
 
 cd /
-rm -rf "$BUILD_DIR"
-
-exit 0
+rm -rf "$TMP"
+echo "[+] Dalfox ${VERSION} installed (${ARCH})"

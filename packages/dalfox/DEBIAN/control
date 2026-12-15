@@ -1,11 +1,12 @@
 Package: dalfox
-Version: 3.3.0
+Version: 3.3.0-1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: rust, clang, pkg-config, openssl, openssl-tool
+Depends: curl, tar, gzip
 Section: web
 Priority: optional
 Homepage: https://github.com/hahwul/dalfox
 Description: Fast parameter analysis and XSS scanning tool (v3 in Rust)
- Dalfox v3 is a complete rewrite in Rust. This package builds the exact
- version from official source code during installation.
+ Dalfox v3 is a complete rewrite in Rust. This package installs the
+ official static musl binary for aarch64 or x86_64 from the upstream
+ GitHub release.
