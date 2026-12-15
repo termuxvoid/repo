@@ -217,6 +217,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [holehe](https://termuxvoid.github.io/tool.html?name=holehe) | Email OSINT tool – check accounts on 120+ platforms |
 | [hound](https://termuxvoid.github.io/tool.html?name=hound) | Lightweight info gathering and GPS coordinate capture |
 | [httpx](https://termuxvoid.github.io/tool.html?name=httpx) | Fast and multi‑purpose HTTP toolkit |
+| [interactsh](https://termuxvoid.github.io/tool.html?name=interactsh) | Open-source OOB interaction gathering server and client |
 | [ipinfo](https://termuxvoid.github.io/tool.html?name=ipinfo) | IP address information gathering tool |
 | [iplookup](https://termuxvoid.github.io/tool.html?name=iplookup) | IP geolocation lookup script |
 | [katana](https://termuxvoid.github.io/tool.html?name=katana) | Web crawling and spidering framework |

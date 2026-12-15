@@ -1,0 +1,12 @@
+Package: interactsh
+Version: 1.4.1
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: curl, golang, tar, gzip
+Section: recon
+Priority: optional
+Homepage: https://github.com/projectdiscovery/interactsh
+Description: Open-source OOB interaction gathering server and client
+ Interactsh is an open-source tool for detecting out-of-band interactions.
+ It includes a client for generating payloads and collecting interactions,
+ and a server for hosting your own interaction domain.
