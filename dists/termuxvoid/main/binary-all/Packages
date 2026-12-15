@@ -2880,7 +2880,7 @@ SHA256: 2c7a2bb9d5b4cf4566c81078e6fd44d84df41349dbfd37e15e69e1a41bec3a87
 SHA512: 087913d9d28ecd581ed0c332abcd120f062afc826947e1e30c28dd22743fdd083336a4215223c03f1724d41092906094eeb36fca6da4e19274951592ff0cdd62
 
 Package: mitmproxy
-Version: 12.3.1
+Version: 12.3.1-1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: python, python-pip, python-cryptography, python-brotli, python-bcrypt, build-essential, libffi
@@ -2892,12 +2892,12 @@ Description: Interactive TLS-capable intercepting HTTP proxy
  intercepting proxy for HTTP/1, HTTP/2, and WebSockets. It ships a console
  interface (mitmproxy), a command-line tool (mitmdump) and a web UI (mitmweb).
  Works without root in explicit proxy mode on Termux.
-Filename: dists/termuxvoid/main/binary-all/mitmproxy_12.3.1_all.deb
-Size: 1180
-MD5Sum: ddacac45a7543459d78dfbedd537ab40
-SHA1: 0ff576520c8c10fc65d40f840710faf4c15591b8
-SHA256: 7f82c11a9eec2ae38435ed48ec81c0fccd35dc9d0f9ee30522640d24e7cbf366
-SHA512: 8b065c48adce60ee4ae8a12bf30ed18a20d339033a2cd3cd3b3a8dc893d7ee9b98c149eb8bef71cba2bda51b092b8e264013fdc99e364a35851ec960ae7da5d0
+Filename: dists/termuxvoid/main/binary-all/mitmproxy_12.3.1-1_all.deb
+Size: 1808
+MD5Sum: 93752359b5347914b7edbde362b9c77b
+SHA1: 1df2c020b4f65dd74518831c97f3b4f5b0ef9691
+SHA256: c122a663cd5a6459340b6000cd40f7d75d6271ffd3ab7daca9bf091a9388c7a1
+SHA512: 8e1d061e62466bad9c037073a5054e2cd17813ec95d2d4ee6fff11e47f210987d2ee6e5a419aa3e6e16d57ac35b8490db98eeac722f75cf9d75fd7425ecdcde8
 
 Package: mkwebapp
 Version: 1.0.0
