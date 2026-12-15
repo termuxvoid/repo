@@ -1,0 +1,7 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+rm -f "$PREFIX/bin/tlsx"
+rm -rf "$TMPDIR/tlsx-build" 2>/dev/null || true
+
+exit 0

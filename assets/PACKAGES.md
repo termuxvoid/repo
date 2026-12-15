@@ -241,6 +241,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [subcat](https://termuxvoid.github.io/tool.html?name=subcat) | Lightning‑fast passive subdomain discovery tool |
 | [subfinder](https://termuxvoid.github.io/tool.html?name=subfinder) | Advanced subdomain discovery tool |
 | [theharvester](https://termuxvoid.github.io/tool.html?name=theharvester) | Email, subdomain, and name harvester |
+| [tlsx](https://termuxvoid.github.io/tool.html?name=tlsx) | Fast and configurable TLS grabber by ProjectDiscovery |
 | [tookie-osint](https://termuxvoid.github.io/tool.html?name=tookie-osint) | OSINT username search tool – scan 400+ social platforms |
 | [user-scanner](https://termuxvoid.github.io/tool.html?name=user-scanner) | 2‑in‑1 Email & Username OSINT suite – 100+ email, 105+ username vectors |
 | [vulnx](https://termuxvoid.github.io/tool.html?name=vulnx) | Intelligent vulnerability scanner for CMS |

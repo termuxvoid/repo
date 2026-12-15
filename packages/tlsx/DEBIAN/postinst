@@ -1,0 +1,28 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+VERSION="1.5.0"
+BUILD_DIR="$TMPDIR/tlsx-build"
+
+# Build from source: the upstream linux_arm64 release binary aborts with
+# SIGSYS on Android because Go 1.27's faccessat2 is blocked by seccomp.
+rm -rf "$BUILD_DIR"
+mkdir -p "$BUILD_DIR"
+cd "$BUILD_DIR"
+
+curl -fsSL -o src.tar.gz "https://github.com/projectdiscovery/tlsx/archive/refs/tags/v${VERSION}.tar.gz"
+SHA256="09d4a82829fe4de008d7fe66fdc48ec9a1e1f9650e360c51c0579198e091c252"
+if ! printf '%s  %s\n' "$SHA256" "src.tar.gz" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: src.tar.gz" >&2
+    rm -f "src.tar.gz"
+    exit 1
+fi
+tar -xzf src.tar.gz --strip-components=1
+
+go build -trimpath -ldflags "-w -s" -o tlsx ./cmd/tlsx
+install -Dm755 tlsx "$PREFIX/bin/tlsx"
+
+cd / && rm -rf "$BUILD_DIR"
+
+echo "tlsx installed. Run 'tlsx -h'"
+exit 0

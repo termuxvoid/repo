@@ -1,0 +1,12 @@
+Package: tlsx
+Version: 1.5.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: curl, golang, tar, gzip
+Section: recon
+Priority: optional
+Homepage: https://github.com/projectdiscovery/tlsx
+Description: Fast and configurable TLS grabber by ProjectDiscovery
+ tlsx is a fast and configurable TLS grabber focused on TLS based data
+ collection and analysis. It extracts certificate details, TLS versions,
+ cipher suites and supports scanning hosts, CIDRs and URLs.
