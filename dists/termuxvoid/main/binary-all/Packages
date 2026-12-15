@@ -4871,6 +4871,25 @@ SHA1: d46221a53dde3456f65ad1446e11eaee227dc24b
 SHA256: eba4520af0b3182b0de37e23d43051c0297593d6589ee540863c3e85fab5f926
 SHA512: c4ea74b1d97f1d51f2e91daa9836a12f311a5abca5c99aaaf9167c00cf686e2de191cfa680a7ff300c7fe389a487d26c3ff8db69d160374987ef25e0b2230a09
 
+Package: tlsx
+Version: 1.5.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: curl, golang, tar, gzip
+Section: recon
+Priority: optional
+Homepage: https://github.com/projectdiscovery/tlsx
+Description: Fast and configurable TLS grabber by ProjectDiscovery
+ tlsx is a fast and configurable TLS grabber focused on TLS based data
+ collection and analysis. It extracts certificate details, TLS versions,
+ cipher suites and supports scanning hosts, CIDRs and URLs.
+Filename: dists/termuxvoid/main/binary-all/tlsx_1.5.0_all.deb
+Size: 1476
+MD5Sum: 4c5915eebd3ec8a47cc03169e5e0cdad
+SHA1: 20bfacd4db656ddb42cc9e7208d2746cf5c64399
+SHA256: db94c7c37b93851366eedbaf46fc166ef9532b9df1563415d213a0db288ac494
+SHA512: c70714178895ff57ae88ab0881a6ec8c334cce3ca657878da4f97fdf29f0a08990d835f3a0eb7ae846e43c737e7eaea21baf6cbc1aabf02fee9f7d371dcb3b13
+
 Package: tookie-osint
 Version: 4.2.2.3
 Architecture: all
