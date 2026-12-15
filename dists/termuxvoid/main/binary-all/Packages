@@ -2268,6 +2268,25 @@ SHA1: 91bdf7d530ba46e4b6267374c83986dee824a368
 SHA256: 1a5c891630e21e7c4d513e15794cfa50936706edc89e3c1ac7844a2462424416
 SHA512: e43d4c3571681eb1c6f22c23f37109635424fb1cd52f672e5233a03fb14fde0c725e3ec85eaa384ceb852e17f624f10b5e5a18c7be9bd66f856fb15ef44d839f
 
+Package: interactsh
+Version: 1.4.1
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: curl, golang, tar, gzip
+Section: recon
+Priority: optional
+Homepage: https://github.com/projectdiscovery/interactsh
+Description: Open-source OOB interaction gathering server and client
+ Interactsh is an open-source tool for detecting out-of-band interactions.
+ It includes a client for generating payloads and collecting interactions,
+ and a server for hosting your own interaction domain.
+Filename: dists/termuxvoid/main/binary-all/interactsh_1.4.1_all.deb
+Size: 1396
+MD5Sum: fe4dc687f6aab76c1876b1784b514541
+SHA1: 89895c7102b987a4331c9164e5a94ed220e44bf7
+SHA256: 3c3c1e187c0298fdd00a6e58348a39cd3b750cc0f7adc697a63ebf26c5a2b5e8
+SHA512: 07c5d99609eb7355aeedaa609b698902cdbcc10d8faba47248f7b1db911d31465ffb9c7460181e6fd7eddb496394b4da06f523a9adde390bcff7cd55cb55f94e
+
 Package: interlace
 Version: 1.9.8
 Architecture: all
