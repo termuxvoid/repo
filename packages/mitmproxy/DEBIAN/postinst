@@ -1,7 +1,58 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-pip install --extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary mitmproxy==12.3.1
+# Never run "pip install --upgrade pip" here: Termux's pip is patched for
+# Android platform tags, and replacing it breaks package installs.
+PIP_OPTS=(
+    --no-input
+    --disable-pip-version-check
+    --no-deps
+    --prefer-binary
+    --extra-index-url https://termux-user-repository.github.io/pypi/
+)
+
+pip install "${PIP_OPTS[@]}" mitmproxy==12.3.1
+
+# Termux ships cryptography 51 and bcrypt 5.1, newer than mitmproxy's upper
+# bounds. --no-deps keeps pip from building those Rust wheels; the installed
+# system versions are tested and work. Keep these pins in sync with mitmproxy.
+pip install "${PIP_OPTS[@]}" \
+    "mitmproxy-rs==0.12.16" \
+    "aioquic==1.2.0" \
+    "pylsqpack==0.3.24" \
+    "argon2-cffi==25.1.0" \
+    "argon2-cffi-bindings==26.2.0" \
+    "cffi==2.1.1" \
+    "pycparser" \
+    "asgiref==3.12.1" \
+    "flask==3.1.3" \
+    "werkzeug==3.1.9" \
+    "jinja2==3.1.6" \
+    "itsdangerous==2.2.0" \
+    "click==8.5.1" \
+    "blinker==1.9.0" \
+    "markupsafe==3.0.4" \
+    "h2==4.4.1" \
+    "hpack==4.2.0" \
+    "hyperframe==6.1.0" \
+    "kaitaistruct==0.11" \
+    "ldap3==2.9.1" \
+    "pyOpenSSL==26.5.1" \
+    "pyparsing==3.3.3" \
+    "pyperclip==1.11.0" \
+    "sortedcontainers==2.4.0" \
+    "urwid==4.0.13" \
+    "wcwidth" \
+    "wsproto==1.3.2" \
+    "publicsuffix2==2.20191221" \
+    "service-identity==26.1.0" \
+    "attrs==26.1.0" \
+    "pyasn1==0.6.5" \
+    "pyasn1-modules==0.4.2"
+
+for bin in mitmproxy mitmdump mitmweb; do
+    "$PREFIX/bin/$bin" --version >/dev/null
+done
 
 echo "mitmproxy installed. Run 'mitmproxy -p 8080' (explicit proxy, no root)."
 exit 0
