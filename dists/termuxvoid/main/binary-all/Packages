@@ -1077,22 +1077,23 @@ SHA256: 524ac20a5c65baacc98ff893b59684886b15912b253d259a50a824271084095e
 SHA512: 46390ce9adb4dc07a6266a3b9c59c4e0cc49d5b674d888096e59e7a5ef0c707955b4e90dbc7b356c277892dbbc8cfd11dee37dacb9affd509a9157e1e9897ea6
 
 Package: dalfox
-Version: 3.3.0
+Version: 3.3.0-1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: rust, clang, pkg-config, openssl, openssl-tool
+Depends: curl, tar, gzip
 Section: web
 Priority: optional
 Homepage: https://github.com/hahwul/dalfox
 Description: Fast parameter analysis and XSS scanning tool (v3 in Rust)
- Dalfox v3 is a complete rewrite in Rust. This package builds the exact
- version from official source code during installation.
-Filename: dists/termuxvoid/main/binary-all/dalfox_3.3.0_all.deb
-Size: 1352
-MD5Sum: cf38d874ba2da1f9991d2903208ecc78
-SHA1: 36dd2fd74d9f62f914121874122ad6cefac16cd3
-SHA256: b2c2400b254bced3ac03f451dd51a512d267f29989a5dc30d1aeac0fc12368c6
-SHA512: 8da3793fc810cee3587f9657b8bcd304d76ead286d5f834e05b89daebda2215d514d255bc26c667db1c9f3377f030853a28ac69cd3ff20575ce11aa051e22120
+ Dalfox v3 is a complete rewrite in Rust. This package installs the
+ official static musl binary for aarch64 or x86_64 from the upstream
+ GitHub release.
+Filename: dists/termuxvoid/main/binary-all/dalfox_3.3.0-1_all.deb
+Size: 1632
+MD5Sum: 546669fd99d85ea665a5a1ccd2f7921e
+SHA1: 37e46c1f6fb1727ce7b521bd75e3118b954e3e7f
+SHA256: 842f8bade6ca98da3fefe91cfbeaf2c94f38342f933286a987b78fb3b136df85
+SHA512: 951ab25aed59219e37636dc80922458ac6193dea45dc9b259a33cd6e9625df07fac4c5d3f327f8582830101ea1f65169eefc2a1f81f3930b52c9f7476eaea9ee
 
 Package: dark-phish
 Version: 2.3.0
