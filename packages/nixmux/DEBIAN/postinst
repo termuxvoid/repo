@@ -1,12 +1,12 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="0.1.1"
-URL="https://raw.githubusercontent.com/Anon4You/nixmux/v${VERSION}/bin/nixmux"
-SHA256="dce43c2229daa301ae3719b4303b15483bb2e29679705c357356645efe34ad71"
+VERSION="0.1.2"
+URL="https://github.com/Anon4You/nixmux/releases/download/v${VERSION}/nixmux"
+SHA256="5e218e2819d6fbba0d7789a7ed8c78ddc26272bba6973c5d680da8fc34842aa3"
 TMP="$TMPDIR/nixmux-cli"
 
-curl -fsSL -o "$TMP" "$URL"
+wget -q -O "$TMP" "$URL"
 if ! printf '%s  %s\n' "$SHA256" "$TMP" | sha256sum -c - >/dev/null; then
     echo "checksum mismatch: nixmux" >&2
     rm -f "$TMP"

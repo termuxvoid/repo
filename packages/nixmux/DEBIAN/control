@@ -1,8 +1,8 @@
 Package: nixmux
-Version: 0.1.1
+Version: 0.1.2
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: bash, coreutils, curl, tar, xz-utils, proot, gawk
+Depends: bash, coreutils, wget, tar, xz-utils, proot, gawk
 Section: devel
 Priority: optional
 Homepage: https://github.com/Anon4You/nixmux
