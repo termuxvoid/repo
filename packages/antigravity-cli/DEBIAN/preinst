@@ -2,11 +2,11 @@
 
 ARCH=$(uname -m)
 case "$ARCH" in
-    aarch64|x86_64)
+    aarch64)
         exit 0
         ;;
     *)
-        echo "Error: antigravity-cli supports only aarch64 and x86_64." >&2
+        echo "Error: antigravity-cli supports only aarch64 (ARM64)." >&2
         echo "Your architecture: $ARCH" >&2
         exit 1
         ;;

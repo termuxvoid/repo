@@ -1,7 +1,7 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="1.14.0"
+VERSION="2.0.0"
 BASE="https://github.com/termuxvoid/ttt-termux/releases/download/v${VERSION}"
 TMP_DIR="${TMPDIR:-$PREFIX/tmp}/ttt-build"
 ARCH=$(uname -m)
@@ -9,19 +9,19 @@ ARCH=$(uname -m)
 case "$ARCH" in
     aarch64)
         ASSET_ARCH="aarch64"
-        SHA256="f62bbb55444b3b0fb068c1e0b65b5adff2302e4ecd126b9713b6697efc644bc6"
+        SHA256="b3f7c1aa7b261f6d93c3917dba23eb9e038707e2e650d1e2e051e443f7a765c7"
         ;;
     armv7l|armv8l|arm)
         ASSET_ARCH="arm"
-        SHA256="a914dee4c59c67810da372d7611a463b694580362d9530c05a3128c80715b4b2"
+        SHA256="b65565790186e5d657307771a7b39ce29857fde0ffc2c6f50c99a70e161324a9"
         ;;
     x86_64)
         ASSET_ARCH="x86_64"
-        SHA256="769fb80dfb7c2b1ebcad49b4118af8c572d03178341bd52c17f4e261d4369387"
+        SHA256="e937b05021a7e45db9f0139db01bd70168df074ecaa46e499203db2b92231199"
         ;;
     i686|i386)
         ASSET_ARCH="i686"
-        SHA256="bec44b56db249f2dddcf33d2df7981de0c5061c6d419dd41593db8a2355a6e96"
+        SHA256="1dc5590339a33bcdf49fae674b0f2139d83b9d030255a870aee2ed3bc1a38672"
         ;;
     *)
         echo "Unsupported architecture: $ARCH" >&2

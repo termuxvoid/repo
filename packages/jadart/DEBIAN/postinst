@@ -1,8 +1,8 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="1.4.0"
-SHA256="26b7cb899e186da061da85b8e799c6c01ae09fa29725609ebe01026a5aa55c57"
+VERSION="1.5.0"
+SHA256="d853975b17d2a7838fd552d94229956daafbc80584e3548e80a88256237406a0"
 BUILD_DIR="$TMPDIR/jadart-build"
 
 rm -rf "$BUILD_DIR"

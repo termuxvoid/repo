@@ -2,16 +2,16 @@
 set -e
  
 PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
-VERSION="2.5.1"
+VERSION="2.6.0"
 ARCH=$(uname -m)
 case "$ARCH" in
     aarch64)
-        SHA256="6afc1b953127381518082622e338aec53d4f11f4840d99c3123e3b8845f23372"
+        SHA256="0a0429ab94b2a9ad398f1ebfbf55fc764a0d6ac885cb2ea113833cb823ed0b3d"
         TARFILE="opencode-linux-arm64.tar.gz"
         LD_SO="ld-linux-aarch64.so.1"
         ;;
     x86_64)
-        SHA256="44fb9fb3de611c98ea42a1f5b5fc016952044f69afafd392b86f867b64291def"
+        SHA256="140fc95561a32f527cd2508b5e4929df080c218d49865e8b87e11676e0d54541"
         TARFILE="opencode-linux-x64.tar.gz"
         LD_SO="ld-linux-x86-64.so.2"
         ;;

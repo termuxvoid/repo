@@ -1,5 +1,5 @@
 Package: ttt
-Version: 1.14.0
+Version: 2.0.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: git, ripgrep, curl, tar, gzip
