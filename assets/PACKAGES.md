@@ -197,6 +197,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [aliens-eye](https://termuxvoid.github.io/tool.html?name=aliens-eye) | AI-powered OSINT username scanner – 800+ social media and web platforms |
 | [amass](https://termuxvoid.github.io/tool.html?name=amass) | In‑depth Attack Surface Mapping and asset discovery |
 | [anubis](https://termuxvoid.github.io/tool.html?name=anubis) | Subdomain enumeration and information gathering tool |
+| [autorecon](https://termuxvoid.github.io/tool.html?name=autorecon) | Multi-threaded network reconnaissance with automated service enumeration |
 | [blackbird](https://termuxvoid.github.io/tool.html?name=blackbird) | OSINT tool for username and email searches across 600+ platforms |
 | [byakugan](https://termuxvoid.github.io/tool.html?name=byakugan) | Advanced footprinting tool for Termux |
 | [cctvip](https://termuxvoid.github.io/tool.html?name=cctvip) | Database of publicly exposed CCTV camera IPs (privacy-sensitive) |

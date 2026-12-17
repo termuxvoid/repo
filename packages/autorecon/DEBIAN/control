@@ -1,0 +1,12 @@
+Package: autorecon
+Version: 0.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: git, python, python-pip, python-psutil, nmap
+Section: recon
+Priority: optional
+Homepage: https://github.com/AutoRecon/AutoRecon
+Description: Multi-threaded network reconnaissance tool
+ AutoRecon performs automated enumeration of services. It runs
+ port scans and service scans, then executes follow-up commands
+ and reports for each discovered service.

@@ -1,0 +1,5 @@
+#!/data/data/com.termux/files/usr/bin/bash
+
+pip uninstall -y autorecon 2>/dev/null || true
+echo "autorecon removed."
+exit 0
