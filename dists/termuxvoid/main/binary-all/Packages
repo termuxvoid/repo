@@ -499,6 +499,25 @@ SHA1: 5b27b5ac4fd90319ef5b1db65790f2bf08893087
 SHA256: 794607f1d38205b6d206f7ed131064623471319db7b8c8e845370c1163eb0d85
 SHA512: a959a7ec43a672935e20286e79915a70c45719fb25c6b86d3278d8e1fbaa0dd132c458bc051e4e15c0f7619d8e31c83a9eaaee4ae3263b939094f15de98a240d
 
+Package: autorecon
+Version: 0.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: git, python, python-pip, python-psutil, nmap
+Section: recon
+Priority: optional
+Homepage: https://github.com/AutoRecon/AutoRecon
+Description: Multi-threaded network reconnaissance tool
+ AutoRecon performs automated enumeration of services. It runs
+ port scans and service scans, then executes follow-up commands
+ and reports for each discovered service.
+Filename: dists/termuxvoid/main/binary-all/autorecon_0.0_all.deb
+Size: 1220
+MD5Sum: 388f98cc9ce8c26813ad078146f3f5a2
+SHA1: 9960af000b5ce044eb7ca1f6ef4abcda9d336f4a
+SHA256: c3d9606350b818a650421cf4af2ccad71154e984d13b2341c8463ff094394af9
+SHA512: a2096f1a3ca80b57782a5c546292119e95725bcdccd5d53bd088351e90f5db96f8e73b7e0bf6659a01ebb87a3efc40c45dab862b38b2636cedfaea082dfa6378
+
 Package: bad-pdf
 Version: 1.1
 Architecture: all
