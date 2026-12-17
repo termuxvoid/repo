@@ -14,7 +14,7 @@ SHA256: 5e49fe43d693dc5fc4820bc256451167ae52a91a14f0d288f9b7a0d8d0a23d10
 SHA512: ad611d5387b5f28f56911ba4a9dedd67a3619a3a9b9c4b55ed6a01aa8deb6e2a0d0a7caed534a6fafe396345638f9c64c5485a020050c9e175fd599fbb9bdb9c
 
 Package: 9router
-Version: 0.5.123
+Version: 0.6.3
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: npm
@@ -26,12 +26,12 @@ Description: Smart gateway between your tools and 60+ AI providers
  AI subscriptions across providers (Cursor, Claude Code, Codex,
  Cline, Copilot…). Includes built‑in RTK and Caveman that save
  20–65% of tokens, keeping you coding even when limits are hit.
-Filename: dists/termuxvoid/main/binary-all/9router_0.5.123_all.deb
+Filename: dists/termuxvoid/main/binary-all/9router_0.6.3_all.deb
 Size: 1104
-MD5Sum: e0e42c8f0db2272f3e56955b021380fa
-SHA1: 7440e9665ff76840478361d45a25730acc631c17
-SHA256: a04737ed25c2ade2d920774c98bc984e670c878de93ca5de1faae32fec910bd8
-SHA512: 58825f49c421a5a0182c371597ea99774d0022cb67cf2ba8bb493476db4e8a76390424dd48e40ba893aeda30a99201b141087dfc0862924615c03b9262e67778
+MD5Sum: 6e1c1ff5adc671df62dfb336afa7826a
+SHA1: 9c6bcee765fa43ed5f86471feac2edec3fe64961
+SHA256: e55d83e07eeed1fbf4903ee34addc2edcfb46ad2f7afd98e2420820667d83648
+SHA512: bf6b0479769b60c478249db1bfdf34b20deecb4cf6476783b58bc7bf2c317ab6e6d41fddb68eaf53e694497cf4c3dcced4884b860ac613729d8bfca34a55839e
 
 Package: acccheck
 Version: 0.2.1
@@ -112,7 +112,7 @@ SHA256: 86a3af4235e77692abae6a94e23744208dc56193026c06ab7341f9aefb042fb6
 SHA512: a8b36875e85ce4ad3558cd9d4bda2a890464c603dfdd4d48fc07aac91c9a4ca4253f226c3e26e361716ea291a9cd19bd8d92276ea49b8a4a1c9350e3918932ba
 
 Package: aliens-eye
-Version: 2.12.0
+Version: 2.13.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Pre-Depends: x11-repo
@@ -124,12 +124,12 @@ Homepage: https://github.com/arxhr007/Aliens_eye
 Description: AI-powered OSINT username scanner
  Scans 800+ social media and web platforms for a username using
  AI-assisted correlation, with optional Playwright browser support.
-Filename: dists/termuxvoid/main/binary-all/aliens-eye_2.12.0_all.deb
-Size: 1084
-MD5Sum: 98848dc16f075f9fa9deea7b490e7ee9
-SHA1: 7a62585c01409be491cf23c3490e9ac78d9f3f25
-SHA256: 6046620f477d0c9136ff8e5592c69281b3fdafe323e0b759895e07fbec16efbc
-SHA512: 6d08c37312e4f9ee40dffd731eafcc793c9307605fe85e395309d41ec2251dab17e9eb2c4368809fb2366bb7bba4483ac1ba1ab8cbc692b79f7bb92cb238909e
+Filename: dists/termuxvoid/main/binary-all/aliens-eye_2.13.1_all.deb
+Size: 1092
+MD5Sum: 49f7e34c49b1190d5cc6bad5fbe5c420
+SHA1: 1db200826ffacfa0978043f30f70e274784210a2
+SHA256: 0ff749ae98d79ff5701ecc1163352b35c5590d656d98d913fefdd28cee701c82
+SHA512: 768694b90959894c86d01d72c483090bdf667abb7d24c6c0274fe0d0756bba41cfc707a508a8b59e4922b898a89678325ba38825900c8090e7eb148234690187
 
 Package: amass
 Version: 5.1.3
@@ -262,7 +262,7 @@ SHA256: 285b04c156c9415eebe21b4bfd05069a90ed6439808fe900a51f60aa5106400e
 SHA512: 8fec5a568620a712caa519f7aed8c863ecab130780f95bf1f087685d814bbd94a8c1b7182d4fd0d9f5f159165523455eb1288f05a8c44a50c496a0596c543219
 
 Package: antigravity-cli
-Version: 1.5.27-1
+Version: 1.5.32
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, clang, python, glibc
@@ -271,14 +271,14 @@ Priority: optional
 Homepage: https://antigravity.google/
 Description: AI‑powered coding assistant (glibc wrapper for Termux)
  Antigravity CLI provides real‑time code suggestions. This package
- downloads the official Linux ARM64 or x86_64 binary, applies memory
- patches on ARM64, and runs it inside the Termux glibc environment.
-Filename: dists/termuxvoid/main/binary-all/antigravity-cli_1.5.27-1_all.deb
-Size: 2852
-MD5Sum: c603f0d209f5101b151dd2db1ad37d76
-SHA1: 6be71e122f43c9b7f810af42d9f690eae709b346
-SHA256: 20b81fb0f0f49cf2abd733601d0798a29f01dc6f05d16e1ce80a41a0db2d8f13
-SHA512: 79ef7f4a04093268196e37b211d4ebdbc99cfc28c71384d9d04f3f913fbc98f0594d63421553a6310a5e4e1475b63069d1ca7a63c570edd260e70cc5d428f536
+ downloads the official Linux ARM64 binary, applies memory patches,
+ and runs it inside the Termux glibc environment.
+Filename: dists/termuxvoid/main/binary-all/antigravity-cli_1.5.32_all.deb
+Size: 2756
+MD5Sum: 622f6bea395300ce99d5932d92a0e7a1
+SHA1: de3d8c32cca193d4f922dfd50e20849ee94bc559
+SHA256: 5dae9e378c998ac69e3b3df312f93347da404053f6f4daa71c1fb5f0cb940efb
+SHA512: cc0a66fad1f260c0e90775c83a109ea4c4d6b0db6b5f9bb57f6a760ce28c6c1216be16590f3e0aa713a90ad132467bde08ce5e2931f702eaf8b6f0a3ee9ff9d2
 
 Package: antisplit
 Version: 1.2
@@ -903,7 +903,7 @@ SHA256: a2c6a90e169595b763a854cbc8bd8a9edcdece93718ac9a3e82aabd14787cd7a
 SHA512: 182982d3e4ccb136d298565bd1058686815500b75a7790128b598cc8e52837021be0cfd1721d6f48fcd334acc440a2390a8f39d6d7b7f624da4ef9174ac25e5b
 
 Package: claude-code
-Version: 2.1.340-1
+Version: 2.1.351
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: glibc, clang, curl, tar
@@ -914,12 +914,12 @@ Description: Claude Code - AI coding assistant by Anthropic
  Claude Code is an AI-powered coding assistant from Anthropic.
  This package downloads and installs the official binary release
  with a glibc wrapper for Termux compatibility.
-Filename: dists/termuxvoid/main/binary-all/claude-code_2.1.340-1_all.deb
+Filename: dists/termuxvoid/main/binary-all/claude-code_2.1.351_all.deb
 Size: 2320
-MD5Sum: f5186bc5209f706bba33ac38439c2216
-SHA1: d72110f408e3ea237a68ebae3131db620d121a21
-SHA256: 6b2ebec61b4297222d5047534d4ae519fc9888e460319db15d7730d01c2374d7
-SHA512: a10f41d2eabeb0f48c4a6ad196e82237e7271700993647c3981f91a5d7a2ea9441299bdd09efed4890d36e1a1e6b8376f4daf53adb0fe479fe38f4b6dbffe916
+MD5Sum: 77dc679f96e9afb902563c2e972de749
+SHA1: 0ecd40b6e51a6a0acf30d8c29b9a50e7e8e956cb
+SHA256: 16b5e1c69b12bb57bd41cfbd836ae8b6817d04853b33babc0c54850ee541c1cf
+SHA512: e8a45c68686e176df9a9da0483052ca2ed7053a1a9544ccb5c652b90b9f4260baa9cf0ed2f2727b588615ab0a04624017b8d08e6083ad04537a09923b7e277e5
 
 Package: cloudflare-gui
 Version: 1.0
@@ -965,7 +965,7 @@ SHA256: eda34d1f39d26e65398201cefb4cb7749b99cf7337520fe9a5ecfdf93b72099c
 SHA512: 6f85fefbf33be76aa95834f2654441d66b533b23cc046d77864e8c4015e34e1feb499e38d1f02d9bbeba99e6608a27777d45ddc525e00a23cb956d6762dee7b4
 
 Package: copilot-cli
-Version: 1.0.124-1
+Version: 1.0.128
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: git, gh, glibc, clang, python, curl, tar, patchelf
@@ -976,12 +976,12 @@ Description: GitHub Copilot CLI (glibc version)
  GitHub Copilot CLI brings AI-powered assistance to your terminal.
  This package uses the glibc build and includes a wrapper to run
  inside Termux's glibc environment.
-Filename: dists/termuxvoid/main/binary-all/copilot-cli_1.0.124-1_all.deb
+Filename: dists/termuxvoid/main/binary-all/copilot-cli_1.0.128_all.deb
 Size: 1988
-MD5Sum: a50dcb63d8734f049e92b3f957d67aa0
-SHA1: f417de8f86760ae6980f6c3fea18cfb638d4d45b
-SHA256: 8006a5d09055f3f959382f55ec49cb1d43bcabb9f707ca53a7f783a678f6fa77
-SHA512: 77d34f99313c4fd2087e6dceaa5a14ef65c1171d8a3e451f8ea5652dfa03fea20c3c8888bb92992bfec74997acc4e904d9b7808b876d4ffbe8c51f2c10482274
+MD5Sum: 086669008ad91d3ba5a20611cf48513d
+SHA1: d0d42647c69da06570ebe980f92bde1c73f95bdd
+SHA256: d3dca2bcb424b0e086f96d4e562fedd025fc3376f79487965c38c6d39cc1d5e4
+SHA512: 4a9532256d5d06cc1f1852746939794ccc19afeed42bcf3a7b4735657f107fdb04e79dd8b53cefcc04c070803fa9e8a60faeebe2e5b942a5e4af6508c0d7ba67
 
 Package: craft-anything
 Version: 0.7.0
@@ -1005,7 +1005,7 @@ SHA256: fc1ff6156b967cdcf7190e1321a194e9ab1d7de281153f1ee214214b6170f3b1
 SHA512: 104ee8dfc286fc8aa4f6bf476323cf490d301c1126f9f747da5c4af98e99db29e9118bb03ce6c834631df1135b663c52a0010d6e17dc969d0ddc06fc3a1de992
 
 Package: cronitor-cli
-Version: 33.17
+Version: 34.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, tar
@@ -1015,12 +1015,12 @@ Homepage: https://github.com/cronitorio/cronitor-cli
 Description: Command Line Interface for Cronitor Monitoring
  CronitorCLI provides command-line tools for managing and monitoring
  cron jobs, scheduled tasks, and background processes.
-Filename: dists/termuxvoid/main/binary-all/cronitor-cli_33.17_all.deb
-Size: 1712
-MD5Sum: 44270ddb079fa4a8dfbc1041c255c5dc
-SHA1: fda3a4075cc5ccbccff7cde709101b4bfb480a62
-SHA256: dae3e372fabd07e3eed870bb9a513447a21c7d03c5b0edb704851d738ce07b93
-SHA512: e613b8ae5903e66d5b26933c6ca0d51806e8bab4b0f98138978b2bd1078e522fa29a0d2a35439b49e967d67b1a9d3bfa74693131dba8d28b194083e355f03068
+Filename: dists/termuxvoid/main/binary-all/cronitor-cli_34.0_all.deb
+Size: 1720
+MD5Sum: 36e4eb99e68f02d804d9d807355e2c34
+SHA1: dea9f1f5f94c3f76278227d3b9a6d0e4ef135cff
+SHA256: 215baa7211c281928eec716ccba041134711b5e32499d0c3f76c50f6fd740e8f
+SHA512: 246e82053b5b93db3fe29a11c06ca2c77e415b9b21643aee16de3667419efcb2a4e70819faa1cdbdb198dd35689521b5ab3eb1e85c78dc63a282d7e6f78353a2
 
 Package: cupp
 Version: 3.3.0
@@ -1377,7 +1377,7 @@ SHA256: 9a77d5208d8720a5651129b934774bf6af9d151697c17207bdfa87847ef899d8
 SHA512: 977acf91b5007f335c77e31fa2f4d607819902b73bbfdbcd610ac288bfc29a83dd37c5bcc7ca19292dc644e24bae00f5d9c132d0ae12e1e5f9ef452a8006b109
 
 Package: duplicut
-Version: 2.4
+Version: 2.5
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, tar, gzip, make, clang, binutils
@@ -1388,12 +1388,12 @@ Description: Fast duplicate line remover for wordlists
  duplicut removes duplicate lines from massive wordlists in O(1)
  without sorting, using a hash map built on legacy brute-force
  memory. Ideal for cleaning huge password dictionaries.
-Filename: dists/termuxvoid/main/binary-all/duplicut_2.4_all.deb
-Size: 1376
-MD5Sum: b256a4dba38a389d63f69427904a017f
-SHA1: 233ef05d4bc51267f2f3322bbfe046da9d345b5b
-SHA256: d2f7d92e282e0a4076fc90ec9893018b7343859944e496ea708ca3e9af0b0a63
-SHA512: 693928aa713f5252698acc350aec5fc175eff8fc26a292ab5aa48b9b473264200b5dc05c431200bd164368e22ad4960de6e67242741eb2f1abb1adad5621a133
+Filename: dists/termuxvoid/main/binary-all/duplicut_2.5_all.deb
+Size: 1380
+MD5Sum: 81579119114e64dad2cb26a1add38940
+SHA1: 1b73f6d43f3c48c21f8844f5bba2f2ad4f8453b1
+SHA256: 9b82d5856586ebe8ee4d39f32879500f13443858fd658f495cd84c6769d21acb
+SHA512: 2860c0902574e3004b308035124ccf2957014ddfaa54c5589bdaa0b0fc233e14f675c64c81b1af6e85c79abfa4142b2fe775a731b7d03872670388b8ffbeaa39
 
 Package: elpscrk
 Version: 2.0
@@ -1586,7 +1586,7 @@ SHA256: a533e14a8d033987973f1542e0244cbd693f0054b4228c69e5caf13de29ad745
 SHA512: 4c9f6e1483e4ed67ad8737fa00e3fde0056cb325e24b7b608934501d9737712cfb98fa51cdc2bc2ad5e8c8500dfd62861ad4445e54ec4d895db48c4dcd17019b
 
 Package: freebuff
-Version: 0.2.38
+Version: 0.2.39
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: glibc, clang, curl, tar
@@ -1599,12 +1599,12 @@ Description: Free, subscription-less AI coding agent for the terminal
  required. Built on the Codebuff platform and adapted for Termux/Android.
  This package uses the glibc build and includes a wrapper to run
  inside Termux's glibc environment.
-Filename: dists/termuxvoid/main/binary-all/freebuff_0.2.38_all.deb
-Size: 2232
-MD5Sum: 0a8b62511202eb3cc853a0fa84ae7335
-SHA1: c1eddb72b6169c665928406c959b2f6d8fcb6151
-SHA256: a1b1c8701420c7f52181e2244a618b3761ced2b12cf94b82e04d16814fac465d
-SHA512: db3cd2560ab9ff7818508062bcb002a0caca45887edab2e903ffd1ecee5a440dc1854903410530c3c01b277e8d82d56a8ca58a7357503bd983dd4d5eb1575ad6
+Filename: dists/termuxvoid/main/binary-all/freebuff_0.2.39_all.deb
+Size: 2228
+MD5Sum: 17245687048f53a4a8414d796d981179
+SHA1: 5eb4bd5eb5f4d8a25d11b0e737dd4b538b01bf8d
+SHA256: cdbe07009d8e3969249f473d69844fa0c73190227042f8ffdb96dc523205fdd7
+SHA512: c522a1b17031436bb25069336708f2a730358f8287d5c96fb4af32484e5f9bb94dcb92f22f22a964adeffece7712410e1c3bb5d13522f48bca69d469e0073bd6
 
 Package: fscan
 Version: 2.2.3
@@ -2353,7 +2353,7 @@ SHA256: 6f47f9957c73f54335182b9a6c000efd5ddd75b3071ba44a916d20ddf3193856
 SHA512: 27d2b5f54f9fab593bb01e0a92d68724d6fc47366c6b5b6feaf2265ff3fe98a7926e05884264db509830f9856c7e22c94de9f49520821967e937391aa13bd8e3
 
 Package: jadart
-Version: 1.4.0
+Version: 1.5.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: python, python-pip, python-capstone, curl, tar
@@ -2364,15 +2364,15 @@ Description: Flutter APK decompiler for Termux
  Jadart parses Flutter/Dart AOT snapshots and recovers the class tree,
  pseudo-Dart method bodies, string pool, and virtual-call names from a
  stripped libapp.so.
-Filename: dists/termuxvoid/main/binary-all/jadart_1.4.0_all.deb
-Size: 1396
-MD5Sum: b133aaa939a697018e572b4d88c969e6
-SHA1: 85374c657b15dee48d8b533f1b5ac60a31a8a949
-SHA256: 08fec84dfbdf26c36d7bbea8c750383e6e017ece2873437e6dbad73693acc675
-SHA512: 137554c5cfe5baca0c7a7151ac95d1b92066f362a701270907f523895b847ffd8c7104c4bd416f6b6e17dc39ef4661ad1d40df2e64d5f35c0ca8e016b69e49b3
+Filename: dists/termuxvoid/main/binary-all/jadart_1.5.0_all.deb
+Size: 1392
+MD5Sum: e4dc6d75745f50d0a6b21d87312686d0
+SHA1: d5d13bc93a8cd70ceefcaace9f7fc4a88fd5bf2c
+SHA256: 71f677a7abdaa69ba65c45b12b8ce72021d61d4e557419444f2d006ac4311c1d
+SHA512: 8db1928eb3cabcb32ea9e929ab1ec6d7beea64b5131ef799d287f4afab878ca5833102db2db67e342f0bd6d16025ad376c98c6ca330344e32569f5bba6bf359e
 
 Package: jcode
-Version: 1.5.0-1
+Version: 1.9.0
 Architecture: all
 Pre-Depends: glibc-repo
 Maintainer: Alienkrishn [Anon4You]
@@ -2385,12 +2385,12 @@ Description: Terminal coding agent harness
  persistent memory, and MCP support. This package downloads the
  official Linux binary and patches it to run inside Termux's glibc
  environment.
-Filename: dists/termuxvoid/main/binary-all/jcode_1.5.0-1_all.deb
+Filename: dists/termuxvoid/main/binary-all/jcode_1.9.0_all.deb
 Size: 1840
-MD5Sum: 80c99d52b6ac1062d176690f7336e02e
-SHA1: 56858adb2f69f29dad49cda82ebdc91c4696d439
-SHA256: ea902f5a3d59f506efa297d26d0ec11312ffe8a120075bbe0b44fdb1fae8eb43
-SHA512: c1557769af6a06d79ba1de27f2f7c07d5360e892474a5322692c95672c1601573b8137657edf9c315611b75359f1a121b839a958b1c2dbc41ac1bebc814cf24c
+MD5Sum: de4b9c294fcbbb5bdf8e8aaa5964c3c6
+SHA1: 3c334d8d2e6c7bcb352961264b99798e266b246a
+SHA256: 85e68787ca25daa993e78d5adfdbe837b99aab2c0337cc450dbd3fdbe7b73aa1
+SHA512: 25776f2db6a478554c64e0460b34461037d10462e0eb5999dca891c5a7a9170b8594dae045681565f61dd385fec7dc8f4c90d22a7e75e24c8346da00e3c6b94a
 
 Package: john
 Version: 1.9.0
@@ -2503,7 +2503,7 @@ SHA256: 7076cb596e9e81417f40fc0628e8c4fa764d6fc025943c7e5716921aa8b528ab
 SHA512: 2b1a1b42f4387a2f555739679e37c80a7c73c0eeec38589e4f4fdc4505ae2070e732e9f1e88580a4e7c75236c3f88c9798b88c670109784fdefb1f81ca41e069
 
 Package: kimi-code
-Version: 2.8.0
+Version: 2.10.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: git, npm, ripgrep
@@ -2513,12 +2513,12 @@ Homepage: https://github.com/MoonshotAI/kimi-code
 Description: AI-powered coding assistant for the terminal
  Kimi Code provides intelligent code completions and AI assistance
  directly in your terminal, leveraging Moonshot AI's language models.
-Filename: dists/termuxvoid/main/binary-all/kimi-code_2.8.0_all.deb
+Filename: dists/termuxvoid/main/binary-all/kimi-code_2.10.1_all.deb
 Size: 1040
-MD5Sum: 6a35300c7ad0a0bc605c2c08ee7dcda7
-SHA1: 9b56e0b09785cddf2228db9d1ce8dc3b4425f6d0
-SHA256: 7d89bb1fbb80acfd79bd25bd0d919f40c1b0d175451845ecb05ffdfcc58be121
-SHA512: e3354a2be27c07d6b9858adb4dc65c7f158c2100a8c5376d2fe29cc22baeddd970eea545ed1bb78199385530e7bcf03f9e2d36d63de301853870b7cf18aea0a3
+MD5Sum: a20e560e1233165ac261858a4a0d6b8a
+SHA1: e78c35dff6f51cb5c7a778f04b913456e3ebc868
+SHA256: b4b157c297e72d4684c8c1c23883bbfbef6b4dc7fdfb7a678e7464c4e037c110
+SHA512: b40fb04058e207b03705d44863f14b26cde4e4e88a1647d317db9440021cf7c9f54a8536934d7174dbd41d6bb5e242e78b843166ee29d6233a2ecdab0b5ec92d
 
 Package: knockpy
 Version: 9.0.0
@@ -2899,7 +2899,7 @@ SHA256: 2c7a2bb9d5b4cf4566c81078e6fd44d84df41349dbfd37e15e69e1a41bec3a87
 SHA512: 087913d9d28ecd581ed0c332abcd120f062afc826947e1e30c28dd22743fdd083336a4215223c03f1724d41092906094eeb36fca6da4e19274951592ff0cdd62
 
 Package: mitmproxy
-Version: 12.3.1-1
+Version: 12.3.2
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: python, python-pip, python-cryptography, python-brotli, python-bcrypt, build-essential, libffi
@@ -2911,12 +2911,12 @@ Description: Interactive TLS-capable intercepting HTTP proxy
  intercepting proxy for HTTP/1, HTTP/2, and WebSockets. It ships a console
  interface (mitmproxy), a command-line tool (mitmdump) and a web UI (mitmweb).
  Works without root in explicit proxy mode on Termux.
-Filename: dists/termuxvoid/main/binary-all/mitmproxy_12.3.1-1_all.deb
-Size: 1808
-MD5Sum: 93752359b5347914b7edbde362b9c77b
-SHA1: 1df2c020b4f65dd74518831c97f3b4f5b0ef9691
-SHA256: c122a663cd5a6459340b6000cd40f7d75d6271ffd3ab7daca9bf091a9388c7a1
-SHA512: 8e1d061e62466bad9c037073a5054e2cd17813ec95d2d4ee6fff11e47f210987d2ee6e5a419aa3e6e16d57ac35b8490db98eeac722f75cf9d75fd7425ecdcde8
+Filename: dists/termuxvoid/main/binary-all/mitmproxy_12.3.2_all.deb
+Size: 1860
+MD5Sum: ec944c8cbedd032c66e4d06a7a96c7e5
+SHA1: 0193e73fd82e927ff014aff1571713b1394b397b
+SHA256: ec28429088f717a4ed687019afe3d794a49b81550f5e820f2944e3db88ea9e73
+SHA512: 57c8b9a2dd88f28112fcaa011900eae0fd30d6d024cd417e3b9dcb730a1fc6d41d3d59355eb06a4e1826eab145bc946ed081bd4d0fd8e574971495ebeab0720c
 
 Package: mkwebapp
 Version: 1.0.0
@@ -2939,7 +2939,7 @@ SHA256: aaecbe5610374afbaf9fbe4f3491d0bc151f9b36066c176ec7394b4914ebf123
 SHA512: 9a50ec88f28e9ca86bb4095f524dad41e5d237a52865ff73b6657129f342eae62ba5c1a95ac0ad2ed421f0fef32e80702f6b7592d2734a1e59b52826bb412950
 
 Package: mmx-cli
-Version: 1.0.29
+Version: 1.0.31
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: npm
@@ -2949,12 +2949,12 @@ Homepage: https://github.com/MiniMax-AI/cli
 Description: CLI tool for MiniMax AI
  Command-line interface for interacting with MiniMax AI models,
  including chat, completion, and image generation features.
-Filename: dists/termuxvoid/main/binary-all/mmx-cli_1.0.29_all.deb
-Size: 972
-MD5Sum: 2cc073cd5eb61d34e4cf24c5e0d9e7eb
-SHA1: cf775827d1155a70428508e355d70c2e45aacaa9
-SHA256: 23def485bd2dc737642938911c402963d7f5c266c73bb41d835f688f17e7c6aa
-SHA512: 6f0e9c35babeaa2ecad9a95c3fcbf3aa54da954492ef6cc473a3170d0a5e1b6b9ad83099d8dae826cfe1eea799a9033677afa2ccc9d3914a41df14543decb0c2
+Filename: dists/termuxvoid/main/binary-all/mmx-cli_1.0.31_all.deb
+Size: 976
+MD5Sum: 0b5e8c2dc59fcd997caef6032bdd7be9
+SHA1: dc1353433edabb5cb5758ffc6f3abe5812f0a87d
+SHA256: a4da15cdc5d088d55df90889cdfaec7e817a960fee34e5c3add7d92dfd48dfb8
+SHA512: 72a2cc219996023f5996b47aa24c5bece7d6aa766c43bec07111b71865bd8710d868859bf67532c22845459975d536bad7e570250964ad1458c6a48f7cc57157
 
 Package: morphshell
 Version: 2.0.1
@@ -2977,7 +2977,7 @@ SHA256: f8463b6a0d59d1f44b00a65af29087aae1c6a15e9d687c674df1c8b2f949a896
 SHA512: b94e1ed1b48918299fd7136cb630a8fbb1fb4e0d98026f6e88da1ce6462df42be4d02aa610971e9924d228d9698d8fc351e11c40f55b7a0820bac7de87bfb09d
 
 Package: moviebox-tui
-Version: 0.1.30
+Version: 0.1.31
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: rust, termux-tools, termux-api, curl, tar
@@ -2987,12 +2987,12 @@ Homepage: https://github.com/mesamirh/MovieBox-Tui
 Description: Terminal UI for MovieBox
  MovieBox-Tui is a terminal user interface for browsing and
  streaming movies from MovieBox.
-Filename: dists/termuxvoid/main/binary-all/moviebox-tui_0.1.30_all.deb
+Filename: dists/termuxvoid/main/binary-all/moviebox-tui_0.1.31_all.deb
 Size: 1348
-MD5Sum: b5fbee4156fef3eafe59f53c0f9f59a9
-SHA1: 700eb379d556b6796865b8456607e33bf6945bb5
-SHA256: f301c0944e289599e8de496f5c378ced1cbd844a3796436a47389ea1654ef9f2
-SHA512: 9feb3f9fd37936a4a873bb058422afb1210e1e33cc977cfb63467c94df31f40fa29332fbce34f0e08ce1413693a67dd8a6fcff407d2aa6847803b8fa33359100
+MD5Sum: 9fe1f2acd42c96a66c8d9c2c26eb2944
+SHA1: fe1dc66460dfee26ae1bd360df82390142e49fed
+SHA256: c7273d49a679a5f277e87c7146774159539fcba26a4a2accf8d6a7a66e30b306
+SHA512: ccf1aad8defb3c8fc87c308b798fb6afb4a7607e1a5c4ae372b498756f3fb1807e21fe4c9f167d5f624b7f64ffe9bfeb17a345dbf41433129add6064f2c3e6e1
 
 Package: mtcr-apply
 Version: 1.1.0
@@ -3112,7 +3112,7 @@ SHA256: b46e541eb2dffb418eff6124753901fa57880ba8dff02d25ef347471d5fc9300
 SHA512: 71878a2cfa3800868d80ae5d4d32ce8a6d41dacd4ff6c8c6d5ea103732932cd806bb1bb1fe068f5908b1c1433f010a1271bc21cc44ef6d299d9c6cbafe82d173
 
 Package: nixmux
-Version: 0.1.3
+Version: 0.1.4
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: bash, coreutils, wget, tar, xz-utils, proot, gawk
@@ -3123,12 +3123,12 @@ Description: Nix-on-Droid-style Nix environment for Termux
  nixmux brings a Nix-on-Droid-style Nix userland to Termux. It runs a
  prebuilt rootfs under proot with declarative configuration, generations
  and rollback. Run 'nixmux install' to download the bootstrap.
-Filename: dists/termuxvoid/main/binary-all/nixmux_0.1.3_all.deb
+Filename: dists/termuxvoid/main/binary-all/nixmux_0.1.4_all.deb
 Size: 1424
-MD5Sum: 21a7da1c69e20739a5bbdfa2ec4ab1a0
-SHA1: 7ccafaa5f28cb9937f287effac73f90db488c6a9
-SHA256: cebb5985685f6ef08d56f7693fbc5159424e6f2001662f2f08f7c73d475d8c8d
-SHA512: d6a0753439033d873908950fcf374a8ce78e1d4238b67809d157fae50e936f642de2be983eff0eb13718ea3da65e39031dc1c3e4930ce2c758a3515fec58e50f
+MD5Sum: 18c67fac07c526e42fcbe00d5c297136
+SHA1: 6bc63d3a70fd9e4dc0b9cd44df9ad2470335db3c
+SHA256: 1a1245e8ca9569dae0a5c45319465a582294a569eff1b979a36ab1102ac85aa2
+SHA512: 49a732209eb2dcd1e07e54c4f2a86d9f2530c1e3c46ed035b1f9d8475880dea7f1801a6bea069d00274f8b861cf1ff90cb7f48e431121f25b634d317bcbee8f1
 
 Package: nosqli
 Version: 0.5.4
@@ -3228,7 +3228,7 @@ SHA256: babeb1a3ce575a9afac3509c1a198eee050c342138941ad48a25b5b2f4634bcd
 SHA512: 17f9d3a80a0908e281c575b53fa17faf76dccfc91a7a2f22f36105c07d7fe26a147722c11b69b50d7f9b409b90cbfb64766a0a8e45f1f58c84f6211b069eea3c
 
 Package: omniroute
-Version: 3.8.54
+Version: 3.8.55
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: npm, python, build-essential, git, ca-certificates
@@ -3240,12 +3240,12 @@ Description: AI gateway with one OpenAI-compatible endpoint for many providers
  providers through a single OpenAI-compatible endpoint, with automatic
  fallback and a web dashboard. This package installs the npm release for
  normal Termux Node.js and provides the omniroute command.
-Filename: dists/termuxvoid/main/binary-all/omniroute_3.8.54_all.deb
+Filename: dists/termuxvoid/main/binary-all/omniroute_3.8.55_all.deb
 Size: 2184
-MD5Sum: e14c846d54ee67b4bed454b2316cf256
-SHA1: 85ac820ad78e6bc0f990a2f05d1d7e456fc7d8a0
-SHA256: 670049b1f6546b82a2d2e2ac8ec2439f59de17aea0fee554867e8495a7423ede
-SHA512: d33d8192f226a1784827e58c2f7bd9c59523d596ea71a3bbb21b9cf62c013e1fd0d387236a8b361870fb535d8416c3a57ac9d1a3d49e64ef633bfe35f3789f2d
+MD5Sum: d838c22dffc1ca8102ab774d90cf8cbc
+SHA1: 4cbec05dbfc14913fa09fe9a637b2291e7e965d2
+SHA256: 0e7a2905ad9d141f74eb560e3707014a7a2cf819c886118884fd1059ae9bef62
+SHA512: be947340975881802d7905093c862160566e04c9e70c83f43c2dc13efbdb57850a06f72d1784954750cf81e89c62f87ead88e728c56519976346434ecdb5f3c4
 
 Package: onionsearch
 Version: 1.3
@@ -3306,7 +3306,7 @@ SHA256: 88634036f3c8b3a33e5ea1416db7b4209a145076a5946ec739e7817b69e70f31
 SHA512: 6b703df19194b8d1f77aab3b50f66e44a2e3a2add557b482e59a7110465a783c4fbfc23858c7c44c4624d6063efc9e1661f3de0c136a4c584bc39066f4af8f65
 
 Package: openclaude
-Version: 0.38.0
+Version: 0.39.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: npm, ripgrep, proot
@@ -3317,15 +3317,15 @@ Description: Open‑source coding‑agent CLI for cloud and local LLMs
  OpenClaude provides a command‑line interface for interacting with
  large language models from multiple providers (cloud or local),
  with features tailored for coding assistance and automation.
-Filename: dists/termuxvoid/main/binary-all/openclaude_0.38.0_all.deb
-Size: 1076
-MD5Sum: 1e426e38af8e599f0882801c45c8ec21
-SHA1: ddcdf1d40398d60e074382350f9ec89558a6808d
-SHA256: 9069378d70fb7fc11b1c4fbcdeeb2e5f4cbbe808ba3c9fd41324d13314fb79db
-SHA512: cc488ce190fc9c67830f5780bd3390827dd63a62f258a951942dc2e71e3bb6802c34b9774e8abd1b40c0fa9f0890a7025a3c6a64bb22948473dffa97413d7fac
+Filename: dists/termuxvoid/main/binary-all/openclaude_0.39.0_all.deb
+Size: 1080
+MD5Sum: 75e4e74a27b1d1022722b2c10da50766
+SHA1: 7b087c0aa1030872fb6475116ddece9b22318628
+SHA256: afa9321a5485ceac21af1c82f02ad800099aa15e00d82c8be716190a64076a9f
+SHA512: 1738b72b940ab3e9c85277df883e3b0841b2c12bba16853a3c6c431939964c1f8fdffdf4916bfa42a34e555987cf2a660adfb2f97b5d2b91695dffc3aa619cb6
 
 Package: opencode
-Version: 2.5.1-2
+Version: 2.6.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: glibc, clang, gcc-glibc, python, curl, tar
@@ -3336,12 +3336,12 @@ Description: AI‑powered coding assistant (glibc version)
  OpenCode provides real‑time code completions and AI assistance.
  This package uses the glibc build and includes a wrapper to run
  inside Termux’s glibc environment.
-Filename: dists/termuxvoid/main/binary-all/opencode_2.5.1-2_all.deb
-Size: 3116
-MD5Sum: 0cf6179722e39b5411e73c7f53c76317
-SHA1: 4a36de2554b80ae017e0877979cadeeea5128486
-SHA256: 047724f2d33eff4acd6c45ecdde6066c5fedf080b2f246dd848b6077b72b9e05
-SHA512: 3c29dc91951b442db86f1d529323d07c27f79746a4cc8465dfd4d9c669bdd98594f087e19454a4fa47a20daf5a57d88cae7c0fb5a8f7f54387ad572b2fe7113a
+Filename: dists/termuxvoid/main/binary-all/opencode_2.6.0_all.deb
+Size: 3124
+MD5Sum: 0bbd0a9adfaaae43212510980c7b7a7d
+SHA1: 25aa8e6ab77996f1fd211d036f2faa737d3183f9
+SHA256: 76bf4a39a0e46c2f6b9db13c6c763d4d0d0c3c22bb1f85832791235641b1ceb7
+SHA512: 24f05b12569848a1bf90f6d15d117141f327a85983e500fd1c8ddb4974d3589a1266dc3795e99d969273f2de24fdd180bdd68f0a5b9dd14a8e5bdce2012aad1d
 
 Package: ophcrack
 Version: 3.8.0
@@ -3493,7 +3493,7 @@ SHA256: 96e0ca1b4291a29d01fc5dd0c1a3c00e5676c2d6a762e554e3d5bffb5c5a5f4c
 SHA512: 417737d4cbf01ff669bce8cdcbad84ebda255055d7408b5ba8f7a6436f24d93c2fb6f51447b47b5981e8045bf986e2e54bccd9b35fea08ed2f1519e059c26f85
 
 Package: peass
-Version: 20261207.948540be
+Version: 20261216.710a5638
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl
@@ -3505,12 +3505,12 @@ Description: Privilege Escalation Awesome Scripts SUITE (with colors)
  scripts for Linux (linpeas) and Windows (winPEAS). linpeas.sh scans
  the target for vulnerable services, misconfigurations, credentials and
  more; winPEAS.bat does the same for Windows hosts.
-Filename: dists/termuxvoid/main/binary-all/peass_20261207.948540be_all.deb
-Size: 1632
-MD5Sum: abf6b1e1c9e8f9e6ef2d02c43436a094
-SHA1: d25318590795d27cb7e1e72cadeefc3f0e069cf4
-SHA256: f5eb849318d43132dce9faf69b6f7f30e3754366d76c7ecdcf7926cd5557c60b
-SHA512: c5a772d061b9f0a85bb12b02b9e88ec1a4ec9ffc7b53f04e52fd38bd64ad5df1fe93bf8f95f56e65cb81f84387eed6dcbcfd959d696ccf12baa23177af3d75d3
+Filename: dists/termuxvoid/main/binary-all/peass_20261216.710a5638_all.deb
+Size: 1636
+MD5Sum: 154da1f466e36157231df8f72d02a11c
+SHA1: e7499779b820d085231f26b7d06a5caccb30dcdc
+SHA256: 68dae0cd1ee7a08dcaabbeaaf17b60fc9c13f1ef1d9f9614594b9ab6185d0c69
+SHA512: 95d126b8b4b425c9d2ac50a2203ff547a23b1bca13f4a898b52b293a0128a6d3b5960fb7c54b61bce96cb5492aadd63ceef704049964f9fbec52f9fa06d0617a
 
 Package: perl-net-ssleay
 Version: 1.96
@@ -3727,7 +3727,7 @@ SHA256: 16fb4688c4ef4d063666d476f33e68c195c3b9d24d65ec9db0bd7d2fe3e59141
 SHA512: 36abbd2354dac1434659664f17f2694c20a078541d240b2146a1997498a00701684a87d977feb48dbec26ebf3cccb1dd872c5ddb62ccc71b804abe87d2190dae
 
 Package: playit
-Version: 2.1.0
+Version: 2.1.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: git, rust, build-essential, pkg-config
@@ -3739,12 +3739,12 @@ Description: Global Proxy for Server Hosting Without Port Forwarding
  without port forwarding. Creates secure tunnels to expose local
  services to the internet with automatic SSL and global accessibility.
  Supports TCP, UDP, and HTTP traffic.
-Filename: dists/termuxvoid/main/binary-all/playit_2.1.0_all.deb
-Size: 1492
-MD5Sum: dc5761b8e43e6247987eeb6f39552081
-SHA1: 3ba92bdd8539dfe447ade3160f4f9f5ed8fc8be0
-SHA256: a88cbb4130d5e58f82019214e730559d58b18562ffc9113068fbed2e04285244
-SHA512: 93a4713bf4abb8733dcb168824c355f5067d0bb73d3a73faa76cd7f0f1010a685d90d5c11eb82ed59f4e019f00c8cdcbd43f3e23c36297a39283a476fd4002b4
+Filename: dists/termuxvoid/main/binary-all/playit_2.1.1_all.deb
+Size: 1496
+MD5Sum: cd991c4faebcab0c4a007b6d381418ec
+SHA1: bdd809791f75ceebb9b8c10693aa3a3579085587
+SHA256: ab2e7df7a88a5b7c3e4f5af03f916be270f90d09fcdfe40c8db22d53bca4dd9f
+SHA512: 3ab7d40987a7b3cbee7af83e268cb6423e69853639e4b43d5fbbda70b4e858d25606c79b1fe1958b4520237e3e3256c0902b0f022612e0d4c571e8dc677d92f8
 
 Package: powerdos
 Version: 1.0.1
@@ -4442,7 +4442,7 @@ SHA256: c1f2260c1305f60b2ab3d6e3d46049014a7177fa1e3ecf13ef36f675e12cf772
 SHA512: 7ce5878255f2a34e025ec1f70050636baa8f96136864b8f44e019fa791afc20ab0392727e44a6b9e769db788183399e73125d5c745aa8153291972c4b2a87aee
 
 Package: sqlmap
-Version: 1.10.11
+Version: 1.10.12
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: python, python-pip
@@ -4462,12 +4462,12 @@ Description: Automatic SQL Injection and Database Takeover Tool
  - Database and OS fingerprinting
  - Data extraction and file system access
  - Command execution and out-of-band connections
-Filename: dists/termuxvoid/main/binary-all/sqlmap_1.10.11_all.deb
-Size: 1636
-MD5Sum: 3646a3158bd8cdb9e2ae761fd0346f3f
-SHA1: 9a82987366f64270a4d9c0c214394df6e5eb087c
-SHA256: 2f824d627c7f58022abd4cff2cd7fc77b18949d4998506b78e02a0682267c716
-SHA512: 1ba879eabc62455b3115c3fae337cd948710abe5b39e911c5f3a1ffaebd1dcb28e767376599df00c810f47a62c791584fbeb6816410729762840fc1282bce064
+Filename: dists/termuxvoid/main/binary-all/sqlmap_1.10.12_all.deb
+Size: 1632
+MD5Sum: f2313b10f52108b82c47ea086b5cf1ab
+SHA1: 9da3c9d4f47bfc67e22590186c9b00b5fdd7aded
+SHA256: f4ba109ef175eba657aa38cbf276bdc29975a992aae551929befbb06705cfd3c
+SHA512: 25de538e96cf4d058a733a5064f7f2a3f0dde7ac2a5107c4992260b42a26167e1f05f677e8135ad3174161251601e8e8b6ee061e7310712b3adab4328e28eefd
 
 Package: sqlscan
 Version: 1
@@ -4986,7 +4986,7 @@ SHA256: 92c312ad4d7f87aacaaf5bd1d58a75a76399f825cfa914fc3177a6f3c1b62d62
 SHA512: 39170ec8ea5dce5429f469ef1ddb7f3d8fe967bccb4a7fc57fa28e649d2ef89fd737c3d2493ba56254cf0f1ff6da96c5157202758f02302a655cdabfc8147d4f
 
 Package: ttt
-Version: 1.14.0
+Version: 2.0.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: git, ripgrep, curl, tar, gzip
@@ -4998,12 +4998,12 @@ Description: Terminal-based code editor with syntax highlighting
  multi-cursor editing, file explorer, workspace search, Git integration,
  LSP support, themes, and Lua plugins. TermuxVoid builds it for every
  Termux architecture.
-Filename: dists/termuxvoid/main/binary-all/ttt_1.14.0_all.deb
+Filename: dists/termuxvoid/main/binary-all/ttt_2.0.0_all.deb
 Size: 1784
-MD5Sum: e0b891e687c55d40c7f615dedfa2709f
-SHA1: dab7550581afc7d14bd670e7c8d955fea71f138c
-SHA256: 4937cf647637f7bea637a229d7362570e9c5d97a62ed760bb47d7a088febc7d6
-SHA512: 31c3a2a8afa2345b93ec1ec816e67e8778a60d845fc2e9c1a3a61c26a19bb2ea1b6e6a760c58bbb83d9f1b7d8c6f0c56d8b828e0354dac01a2e39b384a8a46b2
+MD5Sum: 5c1e9d82f16470e71d86655c5b0f6253
+SHA1: 83f3d91bdd0c5bfd478f07039dadc597ad42a86a
+SHA256: ba815e5e145d13b782cd475c2c4d0eb90eff07156131fd72d83fa522b33429ed
+SHA512: 13e01c771026d7f2c63b9ab326362ba0a21b05c30b69f52054c5c4b9709094ff7e6b2f387f30b0fe6e63d14f353c2287e6df1f334f81738928934b14c798b112
 
 Package: tvpkg
 Version: 0.2.0
@@ -5047,7 +5047,7 @@ SHA256: 11ba8efc67d3ca0a65be7a8018c17f22a52d83505bd41ab615830cd981b818a1
 SHA512: c0caacdb08662cb4b60775e5d12058c3c07ca0a08b57fa6ecb17b94ceed9a0a7635bfd3e7d968accdaba3afab84c841409bea88c6bae347d7fb4b45ad0f75d98
 
 Package: user-scanner
-Version: 1.5.2.6
+Version: 1.5.2.7
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: python, python-pip
@@ -5057,15 +5057,15 @@ Homepage: https://github.com/kaifcodec/user-scanner
 Description: 2-in-1 Email & Username OSINT suite
  Analyzes 205+ scan vectors (100+ email / 105+ username) for
  security research, investigations, and digital footprinting.
-Filename: dists/termuxvoid/main/binary-all/user-scanner_1.5.2.6_all.deb
-Size: 1072
-MD5Sum: c0dbee2cd787066089ef1f85decff6eb
-SHA1: 40f517c50f4803fac7529a56dfdd63cf1c77d03c
-SHA256: 5a7e652dbed8787f8ebe509bb96799c52932156f26a14fd389bd2716d127a3f8
-SHA512: 766de6b3e1ac7ab9dbd6e9760df416b34faea66120f98c5597e03fd83d723eb0f400496bf0315efbdce86dcab24fa3038354e23ca2686602a993e4bf0f6e539b
+Filename: dists/termuxvoid/main/binary-all/user-scanner_1.5.2.7_all.deb
+Size: 1076
+MD5Sum: 42d35793709f46cb95ab324c7b7e1e2a
+SHA1: b3b3b205440bc52b973a137246eb2913723ecaf9
+SHA256: 0cf1035f3b1c30f4a2bbe863fbe8200ba1a71be15b67ab4fbd6892ee5e378c69
+SHA512: d5e4e125a10fca89abee0fb94c1e2966a548512bdb41b56e7ed11cbd599fcc506c66e8d58f827c87dc46cbed77de601db04d5da606b752e0cfd5c486ce9095a1
 
 Package: utim-cli
-Version: 2.6.7
+Version: 2.6.9
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: python, npm
@@ -5075,12 +5075,12 @@ Homepage: https://github.com/emend-ai/utim
 Description: UTIM CLI — AI-powered unified terminal intelligence manager
  UTIM is a CLI tool that provides AI-assisted terminal workflows.
  This package installs the npm version via @emend-ai/utim.
-Filename: dists/termuxvoid/main/binary-all/utim-cli_2.6.7_all.deb
-Size: 1000
-MD5Sum: 4e470883b9c4cf95cb2ace746fe09117
-SHA1: 9a2f83090aedbe81c01048b6b3e1e54b9156a125
-SHA256: 660d1049ea02c6766bea950e96ffa6bfdd1a61106276155834ebe2126ff024b0
-SHA512: f0a3f022d3cd2f58a1b904c2cdf06a21dede862c029e40dd487e9b61cb2b800e671b9127198505be56e6ebcd9c93c5b221414d693a04790065fdaddb78671737
+Filename: dists/termuxvoid/main/binary-all/utim-cli_2.6.9_all.deb
+Size: 1004
+MD5Sum: 6c0b934c5ee8d06a57a1435cdcac2ba5
+SHA1: f04fa9cc05483b1700acf461dd48574cdc905bf1
+SHA256: 453d1bc64cd8ffc61a676b8a8b06507167f5da15648c36a08be3028c88164599
+SHA512: e3569ece4bcf79509da67c9b048cf6d6ef03a29d752e5b28eebf096f9590c0742509ea61e8c917e455edb65b2933d35ff4ceb8ed68d6f6483ff39d384854bcd4
 
 Package: vedic
 Version: 3.1.1
@@ -5132,7 +5132,7 @@ SHA256: dd45c3d496e35570c4ce1bb774cbd492abdef0d7fc623c0b77daea909b716839
 SHA512: bd297473c031e110b6df9fdac54bc4eb289e5e49fef7568a0fa1c8de0127d68d78cd0d1909604d1f460cf693dce7475cad1797a8286587885cdbe053158954f4
 
 Package: vulnx
-Version: 2.1.0
+Version: 2.1.2
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip
@@ -5143,12 +5143,12 @@ Description: Modern CLI for exploring vulnerability data with powerful search, f
  vulnx is a command-line tool for searching and analyzing vulnerability data
  (CVEs) using advanced filters like severity, vendor, product, CVSS score,
  KEV status, and PoC availability.
-Filename: dists/termuxvoid/main/binary-all/vulnx_2.1.0_all.deb
-Size: 1380
-MD5Sum: 04fb8df6ef4c9eb5ad57e0a1e13f5970
-SHA1: 92319293b7ae9d7c0a6bb39a74706611fa2a3907
-SHA256: 841b222f145ae33ddc06369abe3ce2f5d2bc5e66ae8e826d266e709b7331580b
-SHA512: 258682d43d8ab5a8f1250606cc6fead4e331d1cd948a262fce5d203a03143e190b82ff7f377f53ae38878e750523ac41a4a36c2dc6d86bf1866f4f4463bd37dd
+Filename: dists/termuxvoid/main/binary-all/vulnx_2.1.2_all.deb
+Size: 1388
+MD5Sum: 1cf24b755ddd237417d75c484954cfd1
+SHA1: 4d58589f284b884308c963ba7c50427d54cfe9f3
+SHA256: 9a059e648daa989a7f5a9ac056116c3408b6931b2e65da081581ed97d19265fa
+SHA512: 3c207a989b1dfb68c2c66e0ec987bd554b9ca2e87798c1b73a24799ea45fc54096a4fc460155713806a882f3b75a62144832cb90f0e0436e18b705d2465fc1de
 
 Package: wacli
 Version: 0.28.0
@@ -5428,7 +5428,7 @@ SHA256: 1ed807842b32084fc271c608a89e18574a44983ac7bdddbeae1cf7a721da22dc
 SHA512: a6c35c43e0665f9a8869bab3f48ccc718192e3a511ccb916985e37e36f52d6914b52f3b5be77bd2d5c69abf4d26a77d545e365e1bc154dc265381a363d8ae87d
 
 Package: wpprobe
-Version: 0.12.13
+Version: 0.13.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip
@@ -5439,12 +5439,12 @@ Description: Fast tool to fingerprint and enumerate WordPress plugins and themes
  wpprobe downloads a WordPress page and fingerprints installed plugins
  and themes, then brute-forces them against the official WordPress
  plugin and theme repositories to detect active components.
-Filename: dists/termuxvoid/main/binary-all/wpprobe_0.12.13_all.deb
+Filename: dists/termuxvoid/main/binary-all/wpprobe_0.13.0_all.deb
 Size: 1328
-MD5Sum: 433a9ebc4774bf8a8fe721d1f3b4b16c
-SHA1: 3627296b47bfee4b5d563849611f536174f5af11
-SHA256: 116aa3bab0c90bbf373cf9c9e5829de7d1936f407160da12169b726a2d537616
-SHA512: f7854909aa993cac059abe99424235da94db8e4998ebaf965f2cdf94ee0a670af207d74d1110b1befdf44c9016825dd17083cb6245f0b017a2cb8a49c3e4aea9
+MD5Sum: dcf4d138d817771d36ef85ee549c8e92
+SHA1: ea24d4593554fac1d429d77475045ef784297e3d
+SHA256: eb0772f66c78f5788fe41dd03bdb6c04d3d69e70db3bea8baab833e92b085bd3
+SHA512: 4742aa31c18e69bf2ec307051668d652b72c43cdc4a03a64f9edd9ee4d57faa4c3af79905be22d69a6903660eaace420296d3e505cdd23e5fef6b39207d729e2
 
 Package: wpscan
 Version: 4.2.0
