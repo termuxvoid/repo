@@ -1,0 +1,22 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
+VERSION="3.0"
+SHA256="bd3e6b2b2abbba5c087140ec4398e0b2e0021b38b9376ad2868111a14c6989ed"
+URL="https://github.com/Anon4You/Blackhat/releases/download/v${VERSION}/blackhat"
+TMP="${TMPDIR:-$PREFIX/tmp}/blackhat"
+
+echo "Downloading blackhat ${VERSION}..."
+curl -fL --progress-bar --show-error -o "$TMP" "$URL"
+if ! printf '%s  %s\n' "$SHA256" "$TMP" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: $TMP" >&2
+    rm -f "$TMP"
+    exit 1
+fi
+sed -i "1s|^#!/usr/bin/env bash$|#!$PREFIX/bin/bash|" "$TMP"
+install -m 755 "$TMP" "$PREFIX/bin/blackhat"
+rm -f "$TMP"
+
+echo "blackhat installed. Run 'blackhat'"
+exit 0

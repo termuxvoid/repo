@@ -130,7 +130,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 
 | Tool | Description |
 |------|-------------|
-| [blackhat](https://termuxvoid.github.io/tool.html?name=blackhat) | Collection of hacking tutorials and resources |
+| [blackhat](https://termuxvoid.github.io/tool.html?name=blackhat) | BlackHat hacking course index with verified links and mirrors |
 | [random-banner](https://termuxvoid.github.io/tool.html?name=random-banner) | Random banner and quote generator |
 | [termux-desktop](https://termuxvoid.github.io/tool.html?name=termux-desktop) | Termux XFCE4 desktop GUI with hacker themes |
 | [termux-desktop-wallpapers](https://termuxvoid.github.io/tool.html?name=termux-desktop-wallpapers) | Wallpapers for termux-desktop |

@@ -1,7 +1,11 @@
 Package: blackhat
-Version: 1.0
+Version: 3.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Installed-Size: 56
+Depends: bash, curl, gawk, grep
 Section: misc
-Description: blackhat hacking sources
+Priority: optional
+Homepage: https://github.com/Anon4You/Blackhat
+Description: BlackHat hacking course index
+ A single-file bash course index for Termux and Linux with verified
+ Mega links, mirrors, search and a link health checker.
