@@ -1,9 +1,12 @@
 Package: apkpatcher
-Version: 1.0
+Version: 2.1.0
 Architecture: all
-Maintainer: Alienkrishn [Anon4You] 
-Depends: git, libxml2, openjdk-17, apkeditor, apksigner 
+Maintainer: Alienkrishn [Anon4You]
+Depends: python, python-pip, openjdk-21, apkeditor, apksigner, qrylz, hbctool
 Section: android
 Priority: optional
 Homepage: https://github.com/Anon4You/APKpatcher
-Description: Advanced APK Modification Tool 
+Description: Sign, merge, patch and re-brand Android APKs
+ APKpatcher signs, merges, patches and re-brands Android APKs from
+ Termux, with signature bypass, toast/dialog injection, smali patch
+ presets, resource protection and Hermes bytecode support.

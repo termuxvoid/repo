@@ -50,7 +50,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [apkeditor](https://termuxvoid.github.io/tool.html?name=apkeditor) | Lightweight APK modification tool |
 | [apkgen-cli](https://termuxvoid.github.io/tool.html?name=apkgen-cli) | CLI tool to quickly generate Android APKs from a template |
 | [apkleaks](https://termuxvoid.github.io/tool.html?name=apkleaks) | Scanning APK file for URIs, endpoints & secrets |
-| [apkpatcher](https://termuxvoid.github.io/tool.html?name=apkpatcher) | Advanced APK Modification Tool |
+| [apkpatcher](https://termuxvoid.github.io/tool.html?name=apkpatcher) | Sign, merge, patch and re-brand Android APKs |
 | [apksearch](https://termuxvoid.github.io/tool.html?name=apksearch) | APK Search Tool for Multiple APK Websites |
 | [apkstat](https://termuxvoid.github.io/tool.html?name=apkstat) | APK file statistics and analysis tool |
 | [blutter](https://termuxvoid.github.io/tool.html?name=blutter) | Flutter/Dart Binary Analysis and Reverse Engineering |

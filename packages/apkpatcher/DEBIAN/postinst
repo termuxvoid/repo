@@ -1,18 +1,15 @@
 #!/data/data/com.termux/files/usr/bin/bash
+set -e
 
-INSTALL_DIR="$PREFIX/share/apkpatcher"
-LAUNCHER="$PREFIX/bin/apkpatcher"
+PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
+VERSION="2.1.0"
+URL="https://github.com/Anon4You/APKpatcher/archive/refs/tags/v${VERSION}.tar.gz"
 
-# Check if INSTALL_DIR exists and remove it
-if [ -d "$INSTALL_DIR" ]; then
-    echo "[*] Removing existing directory $INSTALL_DIR..."
-    rm -rf "$INSTALL_DIR" || exit 1
-fi
+# Remove the old git-clone install
+rm -rf "$PREFIX/share/apkpatcher"
+rm -f "$PREFIX/bin/apkpatcher"
 
-# Clone apkpatcher
-echo "[*] Cloning apkpatcher..."
-git clone --quiet https://github.com/Anon4You/APKpatcher.git "$INSTALL_DIR" || exit 1
+pip install --progress-bar off --no-deps --force-reinstall "$URL"
 
-# Create symlink and set permissions
-ln -sf "$INSTALL_DIR/APKpatcher.sh" "$LAUNCHER"
-chmod +x "$LAUNCHER"
+echo "apkpatcher installed. Run 'apkpatcher --help'"
+exit 0
