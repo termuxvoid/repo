@@ -375,20 +375,23 @@ SHA256: ef845e5e3518ea984f672de925664aaf8a75c98745c4ab3e8a3104b1e01468dd
 SHA512: 10da95b92fd7dd4df60e16f6f597601e2b0733fd710e900292d9df1b98480a07cd61fdf67afa210f7e9ea77c68502df6754943394d35e8005099b82e30ec5116
 
 Package: apkpatcher
-Version: 1.0
+Version: 2.1.0
 Architecture: all
-Maintainer: Alienkrishn [Anon4You] 
-Depends: git, libxml2, openjdk-17, apkeditor, apksigner 
+Maintainer: Alienkrishn [Anon4You]
+Depends: python, python-pip, openjdk-21, apkeditor, apksigner, qrylz, hbctool
 Section: android
 Priority: optional
 Homepage: https://github.com/Anon4You/APKpatcher
-Description: Advanced APK Modification Tool
-Filename: dists/termuxvoid/main/binary-all/apkpatcher_1.0_all.deb
-Size: 1196
-MD5Sum: 5870623a451e885e036f488a7b6f2a3c
-SHA1: 3ad86bd3aa6eacfecae9944f8ad7b683b47af57b
-SHA256: 1984086993597e39da3028c69c3be25fa14d81b312b5b1ef0b344344237c56e9
-SHA512: 49227d80327b0481f410baf608f84760a344db8ab08d1bb42d8b2eeea33adb24d73f0654ce9d4c8b13a76a5a8f978cb435d6849342ca0662a0124ae9f5d30013
+Description: Sign, merge, patch and re-brand Android APKs
+ APKpatcher signs, merges, patches and re-brands Android APKs from
+ Termux, with signature bypass, toast/dialog injection, smali patch
+ presets, resource protection and Hermes bytecode support.
+Filename: dists/termuxvoid/main/binary-all/apkpatcher_2.1.0_all.deb
+Size: 1204
+MD5Sum: 3e97cb0c6ea547b29bc04fa7c958a489
+SHA1: fd4282edef50c3c137e5195eb61512012e472704
+SHA256: c0302b3c759acab3e4f64011f55a66ee4c3ce46391c84c9f2208db74779f9ba8
+SHA512: bf8c15d2d23931846d0e56aa00f85a04c3ebd0de9d5d8759718ffa9bca8c1a17dc85f0b6ca2fed8f501ee711a98429bf898c1564b3f6c2e9ea6250ce68a1350d
 
 Package: apksearch
 Version: 1.4.0
