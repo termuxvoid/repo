@@ -444,8 +444,6 @@ data/data/com.termux/files/usr/share/doc/LICENSE                                
 data/data/com.termux/files/usr/bin/bitb                                          bitb-framework
 data/data/com.termux/files/usr/bin/bitb-installer                                bitb-framework
 data/data/com.termux/files/usr/bin/blackboxpy                                    blackbox-framework
-data/data/com.termux/files/usr/bin/blackhat                                      blackhat
-data/data/com.termux/files/usr/lib/bh.jpeg                                       blackhat
 data/data/com.termux/files/usr/share/applications/burpsuite-pro.desktop          burpsuite-pro
 data/data/com.termux/files/usr/share/pixmaps/burpsuite-pro.png                   burpsuite-pro
 data/data/com.termux/files/usr/share/applications/burpsuite.desktop              burpsuite

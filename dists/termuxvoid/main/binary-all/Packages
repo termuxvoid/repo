@@ -633,18 +633,22 @@ SHA256: aacc50c45ef3de9760d65de45a1938f07b830ab582194003c21a8d9ba28714fc
 SHA512: 8f35e4e2a557fbbf9fb4ce5cb2e090ce06d88131ec67156957bc085173675bff64f369819549857b889bfc9895e4402aa71c1268a0bf1db614543197e978e262
 
 Package: blackhat
-Version: 1.0
+Version: 3.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Installed-Size: 56
+Depends: bash, curl, gawk, grep
 Section: misc
-Description: blackhat hacking sources
-Filename: dists/termuxvoid/main/binary-all/blackhat_1.0_all.deb
-Size: 15464
-MD5Sum: 4b71e3116f46ef05e93d349faa1afc75
-SHA1: 4824033e0c2d63a45904d17c3cf315ac0bf4f333
-SHA256: cf5fdb3bbe9d9f59d6508b769f48c4187dc177578b607832029e3f94e8cf70ca
-SHA512: 5a2161322e0c5b9a9a530bd4ca343417d996f406bab79677377d2271da2a7e4425d2696c493934b87fddd56004b8f69d0280de9b1410fff48b199c09f71f515c
+Priority: optional
+Homepage: https://github.com/Anon4You/Blackhat
+Description: BlackHat hacking course index
+ A single-file bash course index for Termux and Linux with verified
+ Mega links, mirrors, search and a link health checker.
+Filename: dists/termuxvoid/main/binary-all/blackhat_3.0_all.deb
+Size: 1296
+MD5Sum: 643a94f9c8f45d0756c3333308e8195d
+SHA1: 0daf3c5d926537ea5628aabb716b21f422fa713f
+SHA256: b75b7e5235075fde8f499fd877346af98d7bd13776ab101928a81bfa08679f88
+SHA512: 5e89cc578cf419d31bb7af3b766e833ad58648bb4c57e9073297430984f85d6a0cf819610be40c386546d8007e37fe9b61efb6fc4a4150a3591fa852987a7dd8
 
 Package: blesh
 Version: 0.4.0-devel4
