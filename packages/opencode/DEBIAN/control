@@ -1,5 +1,5 @@
 Package: opencode
-Version: 2.6.0
+Version: 2.6.4
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: glibc, clang, gcc-glibc, python, curl, tar
