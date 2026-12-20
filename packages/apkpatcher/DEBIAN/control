@@ -1,8 +1,8 @@
 Package: apkpatcher
-Version: 2.1.0-1
+Version: 2.1.0-2
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: python, python-pip, openjdk-21, apkeditor, apksigner, qrylz, hbctool
+Depends: python, python-pip, openjdk-21, apkeditor, apksigner, qrylz, hbctool, dex2c
 Section: android
 Priority: optional
 Homepage: https://github.com/Anon4You/APKpatcher
