@@ -3351,7 +3351,7 @@ SHA256: afa9321a5485ceac21af1c82f02ad800099aa15e00d82c8be716190a64076a9f
 SHA512: 1738b72b940ab3e9c85277df883e3b0841b2c12bba16853a3c6c431939964c1f8fdffdf4916bfa42a34e555987cf2a660adfb2f97b5d2b91695dffc3aa619cb6
 
 Package: opencode
-Version: 2.6.5
+Version: 2.6.6
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: glibc, clang, gcc-glibc, python, curl, tar
@@ -3362,12 +3362,12 @@ Description: AI‑powered coding assistant (glibc version)
  OpenCode provides real‑time code completions and AI assistance.
  This package uses the glibc build and includes a wrapper to run
  inside Termux’s glibc environment.
-Filename: dists/termuxvoid/main/binary-all/opencode_2.6.5_all.deb
-Size: 3120
-MD5Sum: 51aee77f746854509af324525fadcaa0
-SHA1: e32d88855372f9e0dc2d6573173eba307714715f
-SHA256: 0a872d394521aa4c8e16fad2df42433ec7546f4e33df077ef9a7de01a5646ac4
-SHA512: 398acd0f4f88ee143a51527a73d965fed28115e4572c287c5f3645135ed30bfa7bec5c45dd9ede2ce5ef7dfd4615b1f17d271ea61837eed57e148229c84ccd93
+Filename: dists/termuxvoid/main/binary-all/opencode_2.6.6_all.deb
+Size: 3116
+MD5Sum: 98f9246a5b5ebe72941026f3b4b03a96
+SHA1: 2e8f17379370a57d7bff9e8bc43cf916d2b0be0b
+SHA256: 8aca338227280f77414912cd64f03a31443f16c2ce8035d80cdb4a55eb8ed0e4
+SHA512: 42bad6cf7068bc2c807a6de2d583154f8ab5803a557610e800a8fe8b1124108f731e034ea14cda6f4970814930780ac1cff0b0324e76885b85cc52967ca0d27b
 
 Package: ophcrack
 Version: 3.8.0
