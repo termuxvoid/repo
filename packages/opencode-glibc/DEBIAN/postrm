@@ -2,7 +2,7 @@
 
 PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
 
-rm -f "$PREFIX/bin/opencode"
-rm -rf "$PREFIX/share/opencode"
+rm -f "$PREFIX/bin/opencode-glibc"
+rm -rf "$PREFIX/share/opencode-glibc"
 
 exit 0

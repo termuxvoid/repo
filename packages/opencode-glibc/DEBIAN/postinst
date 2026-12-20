@@ -22,10 +22,10 @@ case "$ARCH" in
 esac
 DOWNLOAD_URL="https://github.com/anomalyco/opencode/releases/download/v${VERSION}/${TARFILE}"
 
-SHARE_DIR="$PREFIX/share/opencode"
+SHARE_DIR="$PREFIX/share/opencode-glibc"
 BIN_DIR="$PREFIX/bin"
 LOADER="$PREFIX/glibc/lib/$LD_SO"
-REAL_BIN="$SHARE_DIR/opencode.real"
+REAL_BIN="$SHARE_DIR/opencode-glibc.real"
 LIB_PATH="$PREFIX/glibc/lib"
 
 # Create directories
@@ -33,14 +33,14 @@ mkdir -p "$SHARE_DIR" "$BIN_DIR"
 
 # Download and extract
 echo "Downloading opencode ${VERSION}..."
-curl -fL --progress-bar --show-error -o "$TMPDIR/opencode.tar.gz" "$DOWNLOAD_URL"
-if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/opencode.tar.gz" | sha256sum -c - >/dev/null; then
-    echo "checksum mismatch: $TMPDIR/opencode.tar.gz" >&2
-    rm -f "$TMPDIR/opencode.tar.gz"
+curl -fL --progress-bar --show-error -o "$TMPDIR/opencode-glibc.tar.gz" "$DOWNLOAD_URL"
+if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/opencode-glibc.tar.gz" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: $TMPDIR/opencode-glibc.tar.gz" >&2
+    rm -f "$TMPDIR/opencode-glibc.tar.gz"
     exit 1
 fi
-tar -xzf "$TMPDIR/opencode.tar.gz" -C "$SHARE_DIR"
-rm -f "$TMPDIR/opencode.tar.gz"
+tar -xzf "$TMPDIR/opencode-glibc.tar.gz" -C "$SHARE_DIR"
+rm -f "$TMPDIR/opencode-glibc.tar.gz"
 if [ ! -f "$SHARE_DIR/opencode" ]; then
     echo "Error: opencode binary not found after extraction." >&2
     exit 1
@@ -49,7 +49,7 @@ mv "$SHARE_DIR/opencode" "$REAL_BIN"
 chmod +x "$REAL_BIN"
 
 # Build the glibc preload shim used to fix Bun's managed-server re-exec.
-cat > "$TMPDIR/opencode_execshim.c" <<'OPENCODE_SHIM_EOF'
+cat > "$TMPDIR/opencode-glibc_execshim.c" <<'OPENCODE_SHIM_EOF'
 #define _GNU_SOURCE
 #include <dlfcn.h>
 #include <spawn.h>
@@ -122,11 +122,11 @@ if [ -z "$GLIBC_CC" ]; then
     exit 1
 fi
 unset LD_PRELOAD LD_LIBRARY_PATH
-PATH="$PREFIX/glibc/bin:$PATH" "$LOADER" --library-path "$LIB_PATH" "$GLIBC_CC" -shared -fPIC -O2 -o "$SHARE_DIR/libopencode-execshim.so" "$TMPDIR/opencode_execshim.c" -ldl
-rm -f "$TMPDIR/opencode_execshim.c"
+PATH="$PREFIX/glibc/bin:$PATH" "$LOADER" --library-path "$LIB_PATH" "$GLIBC_CC" -shared -fPIC -O2 -o "$SHARE_DIR/libopencode-glibc-execshim.so" "$TMPDIR/opencode-glibc_execshim.c" -ldl
+rm -f "$TMPDIR/opencode-glibc_execshim.c"
 
 # Write wrapper source
-cat > "$TMPDIR/opencode_helper.c" << EOF
+cat > "$TMPDIR/opencode-glibc_helper.c" << EOF
 #include <stdlib.h>
 #include <unistd.h>
 #include <string.h>
@@ -139,14 +139,14 @@ int main(int argc, char** argv) {
     unsetenv("LD_LIBRARY_PATH");
     setenv("OPENCODE_GLIBC_LOADER", "$LOADER", 1);
     setenv("OPENCODE_REAL_BIN", "$REAL_BIN", 1);
-    setenv("LD_PRELOAD", "$SHARE_DIR/libopencode-execshim.so", 1);
+    setenv("LD_PRELOAD", "$SHARE_DIR/libopencode-glibc-execshim.so", 1);
 
     setenv("GODEBUG", "netdns=cgo", 1);
     setenv("SSL_CERT_FILE", "/data/data/com.termux/files/usr/etc/tls/cert.pem", 1);
     setenv("OPENCODE_DISABLE_AUTOUPDATE", "1", 1);
 
     char* loader = "$LOADER";
-    char real_bin[] = "/data/data/com.termux/files/usr/share/opencode/opencode.real";
+    char real_bin[] = "$REAL_BIN";
     char lib_path[] = "$LIB_PATH";
 
     char** new_argv = malloc((argc + 4) * sizeof(char*));
@@ -172,12 +172,12 @@ int main(int argc, char** argv) {
 EOF
 
 # Compile wrapper
-clang -O2 -o "$BIN_DIR/opencode" "$TMPDIR/opencode_helper.c"
-chmod +x "$BIN_DIR/opencode"
+clang -O2 -o "$BIN_DIR/opencode-glibc" "$TMPDIR/opencode-glibc_helper.c"
+chmod +x "$BIN_DIR/opencode-glibc"
 
 # Clean up temporary source
-rm -f "$TMPDIR/opencode_helper.c"
+rm -f "$TMPDIR/opencode-glibc_helper.c"
 
 echo "OpenCode $VERSION installed successfully."
-echo "Run 'opencode' to start."
+echo "Run 'opencode-glibc' to start."
 exit 0

@@ -33,7 +33,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [muse-cli](https://termuxvoid.github.io/tool.html?name=muse-cli) | Meta's terminal coding agent powered by Muse Spark |
 | [omniroute](https://termuxvoid.github.io/tool.html?name=omniroute) | AI gateway with one OpenAI-compatible endpoint for many providers |
 | [openclaude](https://termuxvoid.github.io/tool.html?name=openclaude) | Open‑source coding‑agent CLI for cloud and local LLMs |
-| [opencode](https://termuxvoid.github.io/tool.html?name=opencode) | AI‑powered coding assistant (glibc version) |
+| [opencode-glibc](https://termuxvoid.github.io/tool.html?name=opencode-glibc) | AI‑powered coding assistant (glibc version) |
 | [termux-ai](https://termuxvoid.github.io/tool.html?name=termux-ai) | Interactive AI assistant for Termux |
 | [utim-cli](https://termuxvoid.github.io/tool.html?name=utim-cli) | UTIM CLI – AI‑powered unified terminal intelligence manager |
 

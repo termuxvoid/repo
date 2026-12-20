@@ -154,7 +154,7 @@ AI tools may require accounts or API keys, may send data to third-party provider
 | **mimocode** | AI coding agent (glibc wrapper for Termux) |
 | **mmx-cli** | CLI for MiniMax AI |
 | **openclaude** | Open-source coding-agent CLI for cloud and local LLMs |
-| **opencode** | AI-powered coding assistant |
+| **opencode-glibc** | AI-powered coding assistant (glibc version) |
 | **termux-ai** | Interactive AI assistant for Termux |
 | **utim-cli** | AI-powered unified terminal intelligence manager |
 
