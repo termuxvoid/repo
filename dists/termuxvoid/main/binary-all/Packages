@@ -3138,7 +3138,7 @@ SHA256: b46e541eb2dffb418eff6124753901fa57880ba8dff02d25ef347471d5fc9300
 SHA512: 71878a2cfa3800868d80ae5d4d32ce8a6d41dacd4ff6c8c6d5ea103732932cd806bb1bb1fe068f5908b1c1433f010a1271bc21cc44ef6d299d9c6cbafe82d173
 
 Package: nixmux
-Version: 0.1.4
+Version: 0.1.5
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: bash, coreutils, wget, tar, xz-utils, proot, gawk
@@ -3149,12 +3149,12 @@ Description: Nix-on-Droid-style Nix environment for Termux
  nixmux brings a Nix-on-Droid-style Nix userland to Termux. It runs a
  prebuilt rootfs under proot with declarative configuration, generations
  and rollback. Run 'nixmux install' to download the bootstrap.
-Filename: dists/termuxvoid/main/binary-all/nixmux_0.1.4_all.deb
+Filename: dists/termuxvoid/main/binary-all/nixmux_0.1.5_all.deb
 Size: 1424
-MD5Sum: 18c67fac07c526e42fcbe00d5c297136
-SHA1: 6bc63d3a70fd9e4dc0b9cd44df9ad2470335db3c
-SHA256: 1a1245e8ca9569dae0a5c45319465a582294a569eff1b979a36ab1102ac85aa2
-SHA512: 49a732209eb2dcd1e07e54c4f2a86d9f2530c1e3c46ed035b1f9d8475880dea7f1801a6bea069d00274f8b861cf1ff90cb7f48e431121f25b634d317bcbee8f1
+MD5Sum: 0d710a3d162a3cc8c7d3e9abff72c10d
+SHA1: 2bb348755ac99fbcdf4bc98e8e7db3c14b73da54
+SHA256: c079c7b77a5438d023f6c92c3bd260727140ae42fc688ff646659bb0e35b804e
+SHA512: ca5dabc2c5252405a21bdc204f05e07b1027e30348bdbae3f68436875a64a82057bbed26158eae4f96c5d5111f64e9f35e3a86e568ee0a9c7a564dc253260a82
 
 Package: nosqli
 Version: 0.5.4
