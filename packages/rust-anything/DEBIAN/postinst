@@ -1,0 +1,19 @@
+#!/data/data/com.termux/files/usr/bin/bash
+
+set -e
+
+VERSION="6.3.0"
+
+echo "Building rust-anything ${VERSION}..."
+
+git clone --depth 1 --branch "v${VERSION}" https://github.com/erkamyaman/rust-anything.git "$TMPDIR/rust-anything" || exit 1
+cd "$TMPDIR/rust-anything"
+
+RUSTFLAGS="-C opt-level=z" cargo build --release || exit 1
+
+install -Dm755 target/release/rust-anything "$PREFIX/bin/rust-anything" || exit 1
+
+rm -rf "$TMPDIR/rust-anything"
+
+echo "rust-anything installed successfully."
+exit 0

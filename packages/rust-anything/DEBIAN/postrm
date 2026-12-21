@@ -1,0 +1,8 @@
+#!/data/data/com.termux/files/usr/bin/bash
+
+if [ -f "$PREFIX/bin/rust-anything" ]; then
+    rm -f "$PREFIX/bin/rust-anything"
+fi
+
+echo "rust-anything completely removed."
+exit 0

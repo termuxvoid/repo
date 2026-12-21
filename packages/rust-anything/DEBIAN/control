@@ -1,0 +1,12 @@
+Package: rust-anything
+Version: 6.3.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: git, rust, make, clang
+Section: devel
+Priority: optional
+Homepage: https://github.com/erkamyaman/rust-anything
+Description: Verify Rust ports against the original program's behavior
+ Rust Anything records what a program does, replays the same inputs
+ against a Rust port, and shows where the two differ. It helps migrate
+ code to Rust piece by piece with behavior checked at every step.

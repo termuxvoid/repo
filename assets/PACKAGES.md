@@ -94,6 +94,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [glibc-nodejs](https://termuxvoid.github.io/tool.html?name=glibc-nodejs) | Node.js 26.12.1 runtime with glibc for Termux |
 | [nixmux](https://termuxvoid.github.io/tool.html?name=nixmux) | Nix-on-Droid-style Nix environment for Termux |
 | [pip-basic-depends](https://termuxvoid.github.io/tool.html?name=pip-basic-depends) | Essential build dependencies for Python packages |
+| [rust-anything](https://termuxvoid.github.io/tool.html?name=rust-anything) | Verify Rust ports against the original program's behavior |
 | [vedic](https://termuxvoid.github.io/tool.html?name=vedic) | Sanskrit programming language |
 | [zen-c](https://termuxvoid.github.io/tool.html?name=zen-c) | High‑level systems programming language compiling to C |
 
