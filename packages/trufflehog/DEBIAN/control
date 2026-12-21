@@ -1,5 +1,5 @@
 Package: trufflehog
-Version: 3.100.1
+Version: 3.100.2
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip

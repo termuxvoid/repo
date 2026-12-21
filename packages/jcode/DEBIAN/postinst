@@ -1,7 +1,7 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="1.9.0"
+VERSION="1.11.7"
 ARCH=$(uname -m)
 
 case "$ARCH" in

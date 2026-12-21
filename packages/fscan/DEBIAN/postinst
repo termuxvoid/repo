@@ -1,7 +1,7 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="v2.2.3"
+VERSION="v2.2.4"
 BUILD_DIR="$TMPDIR/fscan-build"
 
 rm -rf "$BUILD_DIR"
