@@ -909,7 +909,7 @@ SHA256: 9d47d6783679e2f907347a8be75a88a2de8828ca451150f83b73ea167d98a2af
 SHA512: 1b1f0da7f968bc35fb364e7a84dde08b1d3dd9b3536e9e56fef36d590ea5baf3da7ae7d9ec372910bd16e165c245ccfecf5ba53590c0be0752fbb12d4c7fb552
 
 Package: chisel
-Version: 1.13.0
+Version: 1.13.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip
@@ -921,15 +921,15 @@ Description: Fast TCP/UDP tunnel transported over HTTP, secured via SSH
  and secured via an SSH-like encryption layer. A single executable
  acts as both client and server, supporting port forwarding, reverse
  tunnels and outbound authenticated connections.
-Filename: dists/termuxvoid/main/binary-all/chisel_1.13.0_all.deb
-Size: 1396
-MD5Sum: e71920d80698df60671f620c5a94b41f
-SHA1: 7420650bcd58259d0a76001d7c05c914a61f9c2d
-SHA256: a2c6a90e169595b763a854cbc8bd8a9edcdece93718ac9a3e82aabd14787cd7a
-SHA512: 182982d3e4ccb136d298565bd1058686815500b75a7790128b598cc8e52837021be0cfd1721d6f48fcd334acc440a2390a8f39d6d7b7f624da4ef9174ac25e5b
+Filename: dists/termuxvoid/main/binary-all/chisel_1.13.1_all.deb
+Size: 1404
+MD5Sum: b6651cddcd4256fb305363678fce2e8b
+SHA1: 408bd41e154893d3e09c875998f9b52c3a9f90ba
+SHA256: e94779fa855a32995e42cb7dffe4566846a9ad54dcb10331d728dadbcee29f64
+SHA512: 0bab21ef9f52602ce21eadf5e1b9148f301caba07e3cf56e14a14c96f897a89298882b32687cfea2349af38aa70d204b17b48473c6b85f2d92c8a88602c939ce
 
 Package: claude-code
-Version: 2.1.351
+Version: 2.1.353
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: glibc, clang, curl, tar
@@ -940,12 +940,12 @@ Description: Claude Code - AI coding assistant by Anthropic
  Claude Code is an AI-powered coding assistant from Anthropic.
  This package downloads and installs the official binary release
  with a glibc wrapper for Termux compatibility.
-Filename: dists/termuxvoid/main/binary-all/claude-code_2.1.351_all.deb
+Filename: dists/termuxvoid/main/binary-all/claude-code_2.1.353_all.deb
 Size: 2320
-MD5Sum: 77dc679f96e9afb902563c2e972de749
-SHA1: 0ecd40b6e51a6a0acf30d8c29b9a50e7e8e956cb
-SHA256: 16b5e1c69b12bb57bd41cfbd836ae8b6817d04853b33babc0c54850ee541c1cf
-SHA512: e8a45c68686e176df9a9da0483052ca2ed7053a1a9544ccb5c652b90b9f4260baa9cf0ed2f2727b588615ab0a04624017b8d08e6083ad04537a09923b7e277e5
+MD5Sum: 21fb007afe60a3856c24c066b056c059
+SHA1: 77fe3e507c17b8a67cc908b078ef27659ab93cba
+SHA256: ab29c59238d4332bb2a64052ad1af904afc0b5dff2ba78c4cd1afc2c0bc22250
+SHA512: 9ca516915195ec4c729a538687ab7b1998f20556df1e4dc702188cf86dd237fbc1c4478bf1676f0b167bce3ff55c13749ddbfc24315fa2f5a22a7079f4352e52
 
 Package: cloudflare-gui
 Version: 1.0
@@ -991,7 +991,7 @@ SHA256: eda34d1f39d26e65398201cefb4cb7749b99cf7337520fe9a5ecfdf93b72099c
 SHA512: 6f85fefbf33be76aa95834f2654441d66b533b23cc046d77864e8c4015e34e1feb499e38d1f02d9bbeba99e6608a27777d45ddc525e00a23cb956d6762dee7b4
 
 Package: copilot-cli
-Version: 1.0.128
+Version: 1.0.129
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: git, gh, glibc, clang, python, curl, tar, patchelf
@@ -1002,12 +1002,12 @@ Description: GitHub Copilot CLI (glibc version)
  GitHub Copilot CLI brings AI-powered assistance to your terminal.
  This package uses the glibc build and includes a wrapper to run
  inside Termux's glibc environment.
-Filename: dists/termuxvoid/main/binary-all/copilot-cli_1.0.128_all.deb
+Filename: dists/termuxvoid/main/binary-all/copilot-cli_1.0.129_all.deb
 Size: 1988
-MD5Sum: 086669008ad91d3ba5a20611cf48513d
-SHA1: d0d42647c69da06570ebe980f92bde1c73f95bdd
-SHA256: d3dca2bcb424b0e086f96d4e562fedd025fc3376f79487965c38c6d39cc1d5e4
-SHA512: 4a9532256d5d06cc1f1852746939794ccc19afeed42bcf3a7b4735657f107fdb04e79dd8b53cefcc04c070803fa9e8a60faeebe2e5b942a5e4af6508c0d7ba67
+MD5Sum: 162107391d00625dd4af7a04f19c9ccc
+SHA1: cf72359f0afadc4523d50bf0505b5e1b247c60ff
+SHA256: d2a1bad10c75bb3bf26e2fa674c451ed31529d5804792c7d381a54e593c020f1
+SHA512: bcfebe5da5af21b11a41cc0f21e32450f27a791815c7506cc64ca7d180b5ff8b19e5ff50234e0bc2fab3f3d62176f2ba720365f89abc5ba674838822cf59bc18
 
 Package: craft-anything
 Version: 0.7.0
@@ -1350,7 +1350,7 @@ SHA256: 70c737d68ae3373837c4a33c6bc6b0e7c0ba2670e854d739841045576cc3b66e
 SHA512: 863942874dc33f8f3b44c80b1a6b49f4a320eacdc10d5e3fcf737f5570b0cf72358e8b5b677eedb177bc3adec700de4d3ade54407fc5c5284979d0b81d0e1e7b
 
 Package: dpt-shell
-Version: 2.22.1
+Version: 2.23.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, openjdk-21
@@ -1358,12 +1358,12 @@ Section: android
 Priority: optional
 Homepage: https://github.com/luoyesiqiu/dpt-shell
 Description: DPT Shell - Dex Protection Tool Shell dpt-shell is an Android Dex protection shell that hollows out Dex method implementations and reconstructs them at runtime.
-Filename: dists/termuxvoid/main/binary-all/dpt-shell_2.22.1_all.deb
-Size: 1552
-MD5Sum: 89137631c2f3af6a88e50b33c3ba63d6
-SHA1: c9b505df3ba817487d18a07a7815c1eba7aa6d7d
-SHA256: 1795ede42c314721fb7894821490f71c55d0ae0b113a5cd7a0fc210c9f8c449d
-SHA512: d5d45cad08a3add2bf609383ffbe6c20602a5ab2c70a9e887fce66c237e331b9a7032aec3e5efc6a2fcd9c9bc2f541607750d5b4c9b75dadef2fc04ca9063a6d
+Filename: dists/termuxvoid/main/binary-all/dpt-shell_2.23.1_all.deb
+Size: 1548
+MD5Sum: 64938c83c00fc361bae3ed93a00fecd5
+SHA1: a201da66339b8251da7d237f18149c3152a1ba43
+SHA256: 712db0b50775c92525559e3cc4a1460f6ca3510525eba3b5b66d902a97d21ff9
+SHA512: c944c0921a21f685bf49feedfaa28a3b78530f5f80758b45d3b4a2ece28bf66d0f30e53ad5eaec5648572be9ce1a5c70b5a5270faa87ddcaa47f88344949b14f
 
 Package: droopescan
 Version: 1.45.1
@@ -1633,7 +1633,7 @@ SHA256: cdbe07009d8e3969249f473d69844fa0c73190227042f8ffdb96dc523205fdd7
 SHA512: c522a1b17031436bb25069336708f2a730358f8287d5c96fb4af32484e5f9bb94dcb92f22f22a964adeffece7712410e1c3bb5d13522f48bca69d469e0073bd6
 
 Package: fscan
-Version: 2.2.3
+Version: 2.2.4
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip
@@ -1644,12 +1644,12 @@ Description: Intranet penetration test tool for scanning vulnerabilities
  fscan is a comprehensive intranet security scanning tool that
  performs port scanning, web fingerprinting, weak password detection,
  and vulnerability exploitation in internal network environments.
-Filename: dists/termuxvoid/main/binary-all/fscan_2.2.3_all.deb
-Size: 1336
-MD5Sum: bde262c268fefd3b5c3cbbbdf246121b
-SHA1: 6e4b21fd79ad9fde5cf312fe0e6ee6688d1a1e0d
-SHA256: 42088b3198a3e6bb8a87b5826be0a5d8cb7903a945e7e7f23f5411e85a721845
-SHA512: 05fc2289e8324b8006f8c9bd152f7d5bc8874c3c9b9b9a595c842b962dfd02a3faa3d0dc3a8fd8af5aeb4198a4aac8141aae80cd7bd209be6bf1f1ec580689cb
+Filename: dists/termuxvoid/main/binary-all/fscan_2.2.4_all.deb
+Size: 1340
+MD5Sum: fd057767357e45ec6033ec1ea0e10f0e
+SHA1: 4c59e4eab7272331397d1660fbb3b55a2f2e0589
+SHA256: ab8e88381d1e17c5eaf536b7e2de19fd9c5bfe836d338e97170af1ec826717ba
+SHA512: 594ae214f99d11bef52f17c57f6f1a1ed651aeb361813b530f13db94dac7a89a4fec6e5e1231a57065e8be5801d48aeb5cddb0a1c9ba05a487d011475cd2e6db
 
 Package: fuckyou
 Version: 1.0.1
@@ -2398,7 +2398,7 @@ SHA256: 71f677a7abdaa69ba65c45b12b8ce72021d61d4e557419444f2d006ac4311c1d
 SHA512: 8db1928eb3cabcb32ea9e929ab1ec6d7beea64b5131ef799d287f4afab878ca5833102db2db67e342f0bd6d16025ad376c98c6ca330344e32569f5bba6bf359e
 
 Package: jcode
-Version: 1.9.0
+Version: 1.11.7
 Architecture: all
 Pre-Depends: glibc-repo
 Maintainer: Alienkrishn [Anon4You]
@@ -2411,12 +2411,12 @@ Description: Terminal coding agent harness
  persistent memory, and MCP support. This package downloads the
  official Linux binary and patches it to run inside Termux's glibc
  environment.
-Filename: dists/termuxvoid/main/binary-all/jcode_1.9.0_all.deb
-Size: 1840
-MD5Sum: de4b9c294fcbbb5bdf8e8aaa5964c3c6
-SHA1: 3c334d8d2e6c7bcb352961264b99798e266b246a
-SHA256: 85e68787ca25daa993e78d5adfdbe837b99aab2c0337cc450dbd3fdbe7b73aa1
-SHA512: 25776f2db6a478554c64e0460b34461037d10462e0eb5999dca891c5a7a9170b8594dae045681565f61dd385fec7dc8f4c90d22a7e75e24c8346da00e3c6b94a
+Filename: dists/termuxvoid/main/binary-all/jcode_1.11.7_all.deb
+Size: 1836
+MD5Sum: e864e7a081ef766178002de17e1c87b6
+SHA1: 3110c5fca67707f2a23b1cad90690890ab5676af
+SHA256: 098d36d27f6ca17eafa84e9ca17fa9931160ea8694347fd9f1ea43ff76ba6e26
+SHA512: fe6508eca5f4d12ddf4bd181e6449d822684aeae5e5c8f035277cfbc61d2f01e9e44b09561de89e492c3e5a1e5a1d353d6b6679fe19e6085b0cbda7a2189e3a5
 
 Package: john
 Version: 1.9.0
@@ -3332,7 +3332,7 @@ SHA256: 88634036f3c8b3a33e5ea1416db7b4209a145076a5946ec739e7817b69e70f31
 SHA512: 6b703df19194b8d1f77aab3b50f66e44a2e3a2add557b482e59a7110465a783c4fbfc23858c7c44c4624d6063efc9e1661f3de0c136a4c584bc39066f4af8f65
 
 Package: openclaude
-Version: 0.39.0
+Version: 0.39.1
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: npm, ripgrep, proot
@@ -3343,12 +3343,12 @@ Description: Open‑source coding‑agent CLI for cloud and local LLMs
  OpenClaude provides a command‑line interface for interacting with
  large language models from multiple providers (cloud or local),
  with features tailored for coding assistance and automation.
-Filename: dists/termuxvoid/main/binary-all/openclaude_0.39.0_all.deb
+Filename: dists/termuxvoid/main/binary-all/openclaude_0.39.1_all.deb
 Size: 1080
-MD5Sum: 75e4e74a27b1d1022722b2c10da50766
-SHA1: 7b087c0aa1030872fb6475116ddece9b22318628
-SHA256: afa9321a5485ceac21af1c82f02ad800099aa15e00d82c8be716190a64076a9f
-SHA512: 1738b72b940ab3e9c85277df883e3b0841b2c12bba16853a3c6c431939964c1f8fdffdf4916bfa42a34e555987cf2a660adfb2f97b5d2b91695dffc3aa619cb6
+MD5Sum: 298dfc89433ce111e48acc7c58a76cc5
+SHA1: c91261e02a4fa290c1e303aed32dc75e0b786510
+SHA256: 77aa6ccb0a415a024598e5361e549ac0495fa0460b76765d2d4c30b959973383
+SHA512: 645120dcac086851b47161dbd62aa562954871e3739351a1d1f4448f2e6f80b480d8cfc9e279a5730bd43a72c5d91dd27848cca2d1daf40004321881a395c8fa
 
 Package: opencode-glibc
 Version: 2.6.6
@@ -4974,7 +4974,7 @@ SHA256: f57e7fccc4b1ee3fe5e7ba64b7be9d98d3031652522da72d03663a53eed04f78
 SHA512: 3ec86d98cbdd9a2ba31e699e8a8df3176f9164589346aca12376817bfbc03563b18365d320ba6e669348ad659e70a8f7957c68017daad780f34a4f86197ad1e9
 
 Package: trufflehog
-Version: 3.100.1
+Version: 3.100.2
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, golang, tar, gzip
@@ -4985,12 +4985,12 @@ Description: Find leaked credentials and secrets in code and data
  TruffleHog scans Git repositories, file systems, and other sources
  to detect accidentally exposed secrets, API keys, passwords, and
  other sensitive data using entropy analysis and regex patterns.
-Filename: dists/termuxvoid/main/binary-all/trufflehog_3.100.1_all.deb
-Size: 1348
-MD5Sum: 1291293ddad829898a8ac1d5ffb3699d
-SHA1: d0ea1cea7daa880f75de9b1e2089e87db49c3a56
-SHA256: ed5849d1a19c0522b299397c693d7e7756651f72387aa6e9be2ddd68164b1942
-SHA512: 6c38d7601be9c2134d169bca66c6905d32daa48159612289288314f1df966c87960daae6a02e4a57480c7d50e79c3fcd7bb6e829039d3c149eab07e8184d7e92
+Filename: dists/termuxvoid/main/binary-all/trufflehog_3.100.2_all.deb
+Size: 1352
+MD5Sum: 5860239e8bfee7e37cabbc0bd0574328
+SHA1: eeca1e51f87958b447690f43e24705e21c211000
+SHA256: e5a19dd47845140bce96e632f6c5b4e5a964ba016aabcbb071dc302970cea32e
+SHA512: 5e46a161d676b47564fd4cc1b90c13746d5bc458f480e990bec8faf30b20551894233a5a373968c312a8632b0d7a7aa29ad8c4ad4078aa2c689552f84080e25c
 
 Package: tte
 Version: 0.15.0
