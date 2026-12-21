@@ -1,9 +1,9 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
-VERSION="0.1.4"
+VERSION="0.1.5"
 URL="https://github.com/Anon4You/nixmux/releases/download/v${VERSION}/nixmux"
-SHA256="64530f36f29f83dabf58a5ddfc924d2b2080bdf40c1705f5ebb6c6b9d86b0199"
+SHA256="d5c25bd82c3572bd07e38e4e5d4aee7060afa61b9493bd74f0ff315857211c72"
 TMP="$TMPDIR/nixmux-cli"
 
 wget -q -O "$TMP" "$URL"

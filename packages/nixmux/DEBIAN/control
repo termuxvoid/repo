@@ -1,5 +1,5 @@
 Package: nixmux
-Version: 0.1.4
+Version: 0.1.5
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: bash, coreutils, wget, tar, xz-utils, proot, gawk
