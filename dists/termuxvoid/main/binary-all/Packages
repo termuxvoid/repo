@@ -4157,6 +4157,25 @@ SHA1: 612388b9065b28ea30438727eb7cd17b7e5aa87c
 SHA256: 4f3b507ef5a38271bf2f26ffea601ba063f52383a11e73191a0b9eb591fe5007
 SHA512: 2cbb8bd65a82d3f9700dc074afb200bc78495970d70be69797a132f3c7afd223bc7059a7949b6a39532df1ed54d479a21d3b651f0eb44ba12063afbe5852a69b
 
+Package: rust-anything
+Version: 6.3.0
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: git, rust, make, clang
+Section: devel
+Priority: optional
+Homepage: https://github.com/erkamyaman/rust-anything
+Description: Verify Rust ports against the original program's behavior
+ Rust Anything records what a program does, replays the same inputs
+ against a Rust port, and shows where the two differ. It helps migrate
+ code to Rust piece by piece with behavior checked at every step.
+Filename: dists/termuxvoid/main/binary-all/rust-anything_6.3.0_all.deb
+Size: 1216
+MD5Sum: a73ae3c9dd23750f730ac9de0e23f4b2
+SHA1: 10185d0024f6327064b0c300503a9eed862876fb
+SHA256: dd02bcb44db42d44c54dd26fa7bd0fe5ea05af21959d1bf58456a471d6265558
+SHA512: 67e793414ab42ac1975b4c44d6607500267d8b35c7688608713d3d62c51d442a0e7c22e2767dcd59824c2663c730d7789d50bceceae30d78b644d02ed950059e
+
 Package: scanqli
 Version: 1.0
 Architecture: all
