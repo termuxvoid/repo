@@ -1,9 +1,12 @@
 Package: the-theif
-Version: 2.1
+Version: 2.2.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: apksigner,apkeditor,python
-Installed-Size: 4842
+Depends: apksigner,apkeditor,python,python-pip,curl
 Section: security
-Description: A tool that can hijack cookies and transmit them to Telegram using the API.
-
+Priority: optional
+Homepage: https://github.com/Anon4You/the-theif
+Description: Automated cookie-stealer WebView APK generator
+ Builds a WebView login app from pre-decompiled smali with your Telegram
+ bot credentials baked in; captured cookies are sent to your bot.
+ Authorized use only (devices and accounts you own or have permission to test).

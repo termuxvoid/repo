@@ -1,4 +1,21 @@
-#!/usr/bin/env bash
-pip install --extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary rich
-mkdir -p ~/the-theif
-printf "\n\nthe-theif is installed...\nReport issus at telegram.me/nullxvoid"
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+VERSION="2.2.0"
+WHEEL="the_theif-${VERSION}-py3-none-any.whl"
+URL="https://github.com/Anon4You/the-theif/releases/download/v${VERSION}/${WHEEL}"
+SHA256="d9e8a3f88fb07227861e8e4cbc94532527375a1ec5f4fd2e3e2565cec6a6d71d"
+
+curl -fsSL -o "$TMPDIR/$WHEEL" "$URL"
+if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/$WHEEL" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: $WHEEL" >&2
+    rm -f "$TMPDIR/$WHEEL"
+    exit 1
+fi
+
+pip install --extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary --force-reinstall "$TMPDIR/$WHEEL"
+rm -f "$TMPDIR/$WHEEL"
+
+mkdir -p "$HOME/the-theif"
+echo "the-theif ${VERSION} installed. Run 'the-theif --check' to verify."
+exit 0

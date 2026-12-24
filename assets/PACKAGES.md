@@ -313,7 +313,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [subzy](https://termuxvoid.github.io/tool.html?name=subzy) | Subdomain takeover vulnerability scanner |
 | [takeover](https://termuxvoid.github.io/tool.html?name=takeover) | Subdomain takeover detection tool for unclaimed services and cloud providers |
 | [termsploit](https://termuxvoid.github.io/tool.html?name=termsploit) | Pentesting framework for Termux |
-| [the-theif](https://termuxvoid.github.io/tool.html?name=the-theif) | Cookie hijacking and Telegram exfiltration (malware-like; owned devices only) |
+| [the-theif](https://termuxvoid.github.io/tool.html?name=the-theif) | Automated cookie-stealer WebView APK generator |
 | [thezoo](https://termuxvoid.github.io/tool.html?name=thezoo) | Repository of live malware samples (isolated analysis only) |
 | [trufflehog](https://termuxvoid.github.io/tool.html?name=trufflehog) | Find leaked credentials and secrets in code and data |
 | [venom](https://termuxvoid.github.io/tool.html?name=venom) | Automated phishing tool (authorized testing only) |

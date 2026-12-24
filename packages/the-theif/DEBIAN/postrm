@@ -1,4 +1,8 @@
-#!/usr/bin/env bash
-rm -rf ~/the-theif/
-rm -rf ~/.config/the-theif.conf
-echo "unistalled finish.."
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+pip uninstall -y the-theif 2>/dev/null || true
+rm -rf "$HOME/the-theif" "$HOME/.config/the-theif.conf"
+
+echo "the-theif completely removed."
+exit 0
