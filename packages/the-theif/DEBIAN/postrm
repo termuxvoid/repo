@@ -1,8 +1,12 @@
 #!/data/data/com.termux/files/usr/bin/bash
-set -e
 
-pip uninstall -y the-theif 2>/dev/null || true
-rm -rf "$HOME/the-theif" "$HOME/.config/the-theif.conf"
+GREEN='\033[0;32m'
+NC='\033[0m'
 
-echo "the-theif completely removed."
+echo -e "${GREEN}Removing the-theif...${NC}"
+
+python -m pip uninstall -y the-theif >/dev/null 2>&1 || true
+rm -f "$PREFIX/bin/the-theif"
+
+echo -e "${GREEN}the-theif removed. Saved config and output were kept.${NC}"
 exit 0

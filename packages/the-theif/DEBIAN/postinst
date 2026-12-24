@@ -1,21 +1,62 @@
 #!/data/data/com.termux/files/usr/bin/bash
-set -e
+
+RED='\033[0;31m'
+GREEN='\033[0;32m'
+YELLOW='\033[1;33m'
+NC='\033[0m'
 
 VERSION="2.2.0"
-WHEEL="the_theif-${VERSION}-py3-none-any.whl"
-URL="https://github.com/Anon4You/the-theif/releases/download/v${VERSION}/${WHEEL}"
-SHA256="d9e8a3f88fb07227861e8e4cbc94532527375a1ec5f4fd2e3e2565cec6a6d71d"
+SHA256="d54c9d98623a31c90547efb778ce06a60725bb94bff80b6baf0d4b0dceb6d333"
+URL="https://github.com/Anon4You/the-theif/archive/refs/tags/v${VERSION}.tar.gz"
+BUILD_DIR="${TMPDIR:-$PREFIX/tmp}/the-theif-build"
+TARBALL="$BUILD_DIR/the-theif.tar.gz"
 
-curl -fsSL -o "$TMPDIR/$WHEEL" "$URL"
-if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/$WHEEL" | sha256sum -c - >/dev/null; then
-    echo "checksum mismatch: $WHEEL" >&2
-    rm -f "$TMPDIR/$WHEEL"
+echo -e "${GREEN}Installing the-theif ${VERSION}...${NC}"
+
+rm -rf "$BUILD_DIR"
+mkdir -p "$BUILD_DIR"
+
+python -m pip install -U pip setuptools wheel || {
+    echo -e "${RED}Error: Failed to install Python packaging tools.${NC}"
+    rm -rf "$BUILD_DIR"
+    exit 1
+}
+
+python -m pip install --extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary rich || {
+    echo -e "${RED}Error: Failed to install rich.${NC}"
+    rm -rf "$BUILD_DIR"
+    exit 1
+}
+
+echo "Downloading the-theif ${VERSION}..."
+curl -fsSL -o "$TARBALL" "$URL" || {
+    echo -e "${RED}Error: Failed to download the-theif ${VERSION}.${NC}"
+    rm -rf "$BUILD_DIR"
+    exit 1
+}
+
+if ! printf '%s  %s\n' "$SHA256" "$TARBALL" | sha256sum -c - >/dev/null; then
+    echo -e "${RED}Error: Checksum mismatch for the-theif ${VERSION}.${NC}"
+    rm -rf "$BUILD_DIR"
     exit 1
 fi
 
-pip install --extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary --force-reinstall "$TMPDIR/$WHEEL"
-rm -f "$TMPDIR/$WHEEL"
+python -m pip install --upgrade --force-reinstall --no-deps --no-build-isolation "$TARBALL" || {
+    echo -e "${RED}Error: Failed to install the-theif.${NC}"
+    rm -rf "$BUILD_DIR"
+    exit 1
+}
 
-mkdir -p "$HOME/the-theif"
-echo "the-theif ${VERSION} installed. Run 'the-theif --check' to verify."
+rm -rf "$BUILD_DIR"
+
+if ! command -v the-theif >/dev/null 2>&1; then
+    echo -e "${RED}Error: the-theif was not installed.${NC}"
+    exit 1
+fi
+
+echo -e "${GREEN}the-theif ${VERSION} installed successfully!${NC}"
+echo -e "${YELLOW}Getting started:${NC}"
+echo "  the-theif --check      # Verify apkeditor, apksigner, keytool, config"
+echo "  the-theif --version    # Show version"
+echo "  the-theif              # Interactive menu"
 exit 0
