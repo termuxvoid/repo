@@ -4903,7 +4903,7 @@ Package: the-theif
 Version: 2.2.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: apksigner,apkeditor,python,python-pip,curl
+Depends: apksigner,apkeditor,openjdk-21,python,python-pip,curl
 Section: security
 Priority: optional
 Homepage: https://github.com/Anon4You/the-theif
@@ -4912,11 +4912,11 @@ Description: Automated cookie-stealer WebView APK generator
  bot credentials baked in; captured cookies are sent to your bot.
  Authorized use only (devices and accounts you own or have permission to test).
 Filename: dists/termuxvoid/main/binary-all/the-theif_2.2.0_all.deb
-Size: 1752
-MD5Sum: 42f477eee5a89055d8f99f776be05b98
-SHA1: eff0e390fe2236460098c16f47bd8986c2e1e285
-SHA256: 6f0a86520d06853a3079a6a9273f77610adc8a7e1998caa36c0f69243844a8e0
-SHA512: 660cba6d49469a6ad9a2164461d92c94387ea7477be197dcdf8ff6329888405803364e0d20c17cd4c43e60185ee6d293fab0b0fef91e7a2e01483bfb4bd7f258
+Size: 1764
+MD5Sum: bad0fc58e6471535420313a6e687914c
+SHA1: 933ab91b8e006229816b345442861c2779207349
+SHA256: 2ba19b001d0f421eab6b09cd0044180bcf0b324716c1d74a3bf3153e825f3884
+SHA512: 8d1397cf446accbb64de986da134d388107d6ad52f4b1448564a36ccc019c9e8462b3b3ed68a3655af1ad0c9a2a9709c440ef41dbd4b87216cd857262a23510a
 
 Package: theharvester
 Version: 4.11.1
