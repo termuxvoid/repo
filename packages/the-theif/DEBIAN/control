@@ -2,7 +2,7 @@ Package: the-theif
 Version: 2.2.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
-Depends: apksigner,apkeditor,python,python-pip,curl
+Depends: apksigner,apkeditor,openjdk-21,python,python-pip,curl
 Section: security
 Priority: optional
 Homepage: https://github.com/Anon4You/the-theif
