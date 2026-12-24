@@ -2528,6 +2528,25 @@ SHA1: eee49da8d7851edc401e48ac9c47246c9c9eb0d3
 SHA256: 7076cb596e9e81417f40fc0628e8c4fa764d6fc025943c7e5716921aa8b528ab
 SHA512: 2b1a1b42f4387a2f555739679e37c80a7c73c0eeec38589e4f4fdc4505ae2070e732e9f1e88580a4e7c75236c3f88c9798b88c670109784fdefb1f81ca41e069
 
+Package: kilocode
+Version: 7.11.3
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: glibc, clang, gcc-glibc, curl, tar, ca-certificates
+Section: ai
+Priority: optional
+Homepage: https://github.com/Kilo-Org/kilocode
+Description: Open source AI coding agent for the CLI (glibc version)
+ Kilo Code is an all-in-one agentic engineering platform with an AI
+ coding agent for the terminal. This package runs the official Linux
+ glibc build inside Termux's glibc environment.
+Filename: dists/termuxvoid/main/binary-all/kilocode_7.11.3_all.deb
+Size: 3200
+MD5Sum: fd2c77608373549cf240401a26460315
+SHA1: 6024bb3815a209bb2b30d3291bbbb270c3a8c7ad
+SHA256: 44cf0dc63db4f8d746c6340fc0aec284a49a11c99f475cf2b262770a80f993e8
+SHA512: 207eebeece8c189ae695e08282d11ad224b64f66deb432e67183fa2375d05dc15fa74aaaa1252559471bb4520fca83e178257d0f0cd377e3be042cddf094ac8c
+
 Package: kimi-code
 Version: 2.10.1
 Architecture: all
