@@ -1,0 +1,12 @@
+Package: kilocode
+Version: 7.11.3
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: glibc, clang, gcc-glibc, curl, tar, ca-certificates
+Section: ai
+Priority: optional
+Homepage: https://github.com/Kilo-Org/kilocode
+Description: Open source AI coding agent for the CLI (glibc version)
+ Kilo Code is an all-in-one agentic engineering platform with an AI
+ coding agent for the terminal. This package runs the official Linux
+ glibc build inside Termux's glibc environment.

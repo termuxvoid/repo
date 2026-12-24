@@ -26,6 +26,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [freebuff](https://termuxvoid.github.io/tool.html?name=freebuff) | AI coding agent for the terminal |
 | [hermes-agent](https://termuxvoid.github.io/tool.html?name=hermes-agent) | AI-powered coding assistant and workflow automation tool |
 | [jcode](https://termuxvoid.github.io/tool.html?name=jcode) | Terminal coding agent harness with a fast local TUI, persistent memory, and MCP support |
+| [kilocode](https://termuxvoid.github.io/tool.html?name=kilocode) | Open source AI coding agent for the CLI (glibc version) |
 | [kimi-code](https://termuxvoid.github.io/tool.html?name=kimi-code) | AI‑powered coding assistant for the terminal, powered by Moonshot AI |
 | [laudacode](https://termuxvoid.github.io/tool.html?name=laudacode) | Tiny, fast AI coding agent built for Termux on Android |
 | [mimocode](https://termuxvoid.github.io/tool.html?name=mimocode) | AI coding agent (glibc wrapper for Termux) |
