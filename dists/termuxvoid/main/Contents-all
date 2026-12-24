@@ -29543,11 +29543,6 @@ data/data/com.termux/files/usr/share/themes/Termux-Desktop-SweetDark/gtk-2.0/ass
 data/data/com.termux/files/usr/share/themes/Termux-Desktop-SweetDark/gtk-2.0/assets/radio-unchecked-insensitive.png termux-desktop
 data/data/com.termux/files/usr/share/themes/Termux-Desktop-SweetDark/gtk-2.0/assets/radio-unchecked.png termux-desktop
 data/data/com.termux/files/usr/bin/termuxfetch                                   termuxfetch
-data/data/com.termux/files/usr/bin/the-theif                                     the-theif
-data/data/com.termux/files/usr/share/the-theif/apks/fb.apk                       the-theif
-data/data/com.termux/files/usr/share/the-theif/apks/ig.apk                       the-theif
-data/data/com.termux/files/usr/share/the-theif/apks/tw.apk                       the-theif
-data/data/com.termux/files/usr/share/the-theif/key/the-theif.jks                 the-theif
 data/data/com.termux/files/usr/bin/venom                                         venom
 data/data/com.termux/files/usr/bin/webhost                                       webhost
 data/data/com.termux/files/usr/bin/webinfo                                       webinfo

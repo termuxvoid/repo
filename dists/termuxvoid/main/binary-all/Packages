@@ -4912,11 +4912,11 @@ Description: Automated cookie-stealer WebView APK generator
  bot credentials baked in; captured cookies are sent to your bot.
  Authorized use only (devices and accounts you own or have permission to test).
 Filename: dists/termuxvoid/main/binary-all/the-theif_2.2.0_all.deb
-Size: 2421596
-MD5Sum: 52f0c8c96e6a347499a9590f5f3c6784
-SHA1: caceefcae6e7cb263bfc840b64d081562f501d23
-SHA256: f6ac375f1fd03e9495ca995270ffdf26be483cc0acc01d161b3b4084d03d1cb4
-SHA512: 77e11e3fb0e01b023b6fa12316678305c2356fed503e791aca66f8e0bbf688009e8019a547a3ba73d0c7712554b789ffd32e14260dd5e3a9cf167221b12c0dce
+Size: 1752
+MD5Sum: 42f477eee5a89055d8f99f776be05b98
+SHA1: eff0e390fe2236460098c16f47bd8986c2e1e285
+SHA256: 6f0a86520d06853a3079a6a9273f77610adc8a7e1998caa36c0f69243844a8e0
+SHA512: 660cba6d49469a6ad9a2164461d92c94387ea7477be197dcdf8ff6329888405803364e0d20c17cd4c43e60185ee6d293fab0b0fef91e7a2e01483bfb4bd7f258
 
 Package: theharvester
 Version: 4.11.1
