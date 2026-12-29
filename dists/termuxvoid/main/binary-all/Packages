@@ -2587,7 +2587,7 @@ SHA256: 7d3184e998d653c25feea6ee4dbe06af8fa64964a00ebf920a8d7b5387472399
 SHA512: 1c2b1e96952d734c8d6122dd8ec0d4faf545eb06f05b7d7c06cbc2f4c9594b9c9295de2f4203424e748969fed5bec65e64551876516b55d0ddb6548606d18f02
 
 Package: laudacode
-Version: 0.13.6
+Version: 0.14.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, tar
@@ -2602,12 +2602,12 @@ Description: Tiny, fast AI coding agent built for Termux on Android
  and more). Supports approval modes, colored diffs, image input,
  streaming responses, 17 built-in themes, session persistence,
  checkpoints, branching, MCP tools, LSP diagnostics, and slash commands.
-Filename: dists/termuxvoid/main/binary-all/laudacode_0.13.6_all.deb
-Size: 1824
-MD5Sum: 555df6a7f9e0628273bef703347f37c5
-SHA1: 9363e06213ef6aa69c40fcd9891e1bd8e2d2faa5
-SHA256: 0261a453120622d3ebc28f62e16ba1842e519fdded8e1a558d8046d2d80788a8
-SHA512: d0e96f6a1d650cc9d0914fe7ffa5548546810309526204433e3a1aea8541681df55a886047d6ec60f4a61762d03b45b107f0d518677bdf8cb593714371887cd2
+Filename: dists/termuxvoid/main/binary-all/laudacode_0.14.0_all.deb
+Size: 1820
+MD5Sum: 9a6e7bf2e14ae21460c33d67b8d6976d
+SHA1: 7d7162b12a9e39bd012d1f72c542c48b5f5f530e
+SHA256: 3c45caa95c338643bad6fb5e2e6d8f018ad46f45e8450431018c68bce3505a5c
+SHA512: 003eb7997742c3d96931a3e46248fa487c6b02f43d16f8db19bac9a08cc69fcbdc7e2535fc89a7d67ca3fd02cebf13784f01210d238c82e0b242c5bcbeca1111
 
 Package: laudale
 Version: 1.0-1
