@@ -91,6 +91,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 
 | Tool | Description |
 |------|-------------|
+| [blood](https://termuxvoid.github.io/tool.html?name=blood) | A stupidly fast language for building anything on Termux |
 | [flutter](https://termuxvoid.github.io/tool.html?name=flutter) | Google's UI toolkit for building native apps |
 | [glibc-nodejs](https://termuxvoid.github.io/tool.html?name=glibc-nodejs) | Node.js 26.12.1 runtime with glibc for Termux |
 | [nixmux](https://termuxvoid.github.io/tool.html?name=nixmux) | Nix-on-Droid-style Nix environment for Termux |
