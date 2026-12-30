@@ -1234,27 +1234,6 @@ SHA1: b3de5d434c8b2067b159e9f2ac82fd3735074d91
 SHA256: 79e7890c8918b5ec8768e31244c631131193b7b0b143dff4b603f547a6b7f252
 SHA512: f3120ec716f33aeb916e8cdd6493c72ece2f770af4a3e358ce0b6fdb678a19cfba2f384a88a9a0a2f3d690e30ccd29fec7088beb283bd301e6555a4b58c8e050
 
-Package: decepticon
-Version: 2.2.2
-Architecture: all
-Maintainer: Alienkrishn [Anon4You]
-Depends: curl, python
-Section: ai
-Priority: optional
-Homepage: https://decepticon.red
-Description: Autonomous Hacking Agent for Red Team (CLI launcher)
- Decepticon is an autonomous red team agent. This package installs the
- standalone CLI launcher from BitterSecurity/Decepticon, patched to run on
- Termux/Android ARM64. The full agent stack requires Docker with Compose v2,
- which Termux cannot run; only local CLI commands (help, version, doctor,
- skill) work on-device.
-Filename: dists/termuxvoid/main/binary-all/decepticon_2.2.2_all.deb
-Size: 2012
-MD5Sum: ae653545d43f4d431749c2f94bf7cf45
-SHA1: a30eee6d7cc6a0431352d0e4872a887a2abe00a8
-SHA256: ac91adcfa8d55736be88954d77f44e9bdfa732931cd997d94bf17b26c38fb1db
-SHA512: 41772228ad43af5c9966306552642e3544760e409a60501ef2b19f5768b0d79b8d094fe09dde06b4c8e62bf0b7c88ac8d69f7193ccfcd3d7fee4c74491bbefed
-
 Package: deepseek-harness
 Version: 0.2.1-rc.4-1
 Architecture: all
