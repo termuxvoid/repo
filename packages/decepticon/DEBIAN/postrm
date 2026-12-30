@@ -1,0 +1,7 @@
+#!/data/data/com.termux/files/usr/bin/bash
+
+PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
+
+rm -f "$PREFIX/bin/decepticon"
+
+exit 0

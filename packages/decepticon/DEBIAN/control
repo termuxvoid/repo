@@ -1,0 +1,14 @@
+Package: decepticon
+Version: 2.2.2
+Architecture: all
+Maintainer: Alienkrishn [Anon4You]
+Depends: curl, python
+Section: ai
+Priority: optional
+Homepage: https://decepticon.red
+Description: Autonomous Hacking Agent for Red Team (CLI launcher)
+ Decepticon is an autonomous red team agent. This package installs the
+ standalone CLI launcher from BitterSecurity/Decepticon, patched to run on
+ Termux/Android ARM64. The full agent stack requires Docker with Compose v2,
+ which Termux cannot run; only local CLI commands (help, version, doctor,
+ skill) work on-device.

@@ -1,0 +1,59 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+
+PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
+VERSION="2.2.2"
+ASSET="decepticon-linux-arm64"
+SHA256="67bb96929ffd2268c8a797fc7508924412479cf199b4c9b910998ca8ae404b60"
+URL="https://github.com/BitterSecurity/Decepticon/releases/download/v${VERSION}/${ASSET}"
+DEST="$PREFIX/bin/decepticon"
+STAGE="${TMPDIR:-$PREFIX/tmp}/decepticon-build"
+
+ARCH=$(uname -m)
+case "$ARCH" in
+    aarch64) ;;
+    *)
+        echo "Unsupported architecture: $ARCH (decepticon supports only aarch64)" >&2
+        exit 1
+        ;;
+esac
+
+cleanup() { rm -rf "$STAGE"; }
+trap cleanup EXIT
+
+rm -rf "$STAGE" 2>/dev/null || true
+mkdir -p "$STAGE" "$PREFIX/bin"
+
+echo "Downloading Decepticon ${VERSION}..."
+curl -fL --progress-bar --show-error -o "$STAGE/decepticon" "$URL" || {
+    echo "Error: Failed to download decepticon." >&2
+    exit 1
+}
+if ! printf '%s  %s\n' "$SHA256" "$STAGE/decepticon" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: decepticon" >&2
+    exit 1
+fi
+
+# Android kernels < 5.8 kill Go 1.25's faccessat2 call with SIGSYS.
+# Rewrite movz x0, #439 (faccessat2) to movz x0, #48 (faccessat) at the syscall wrapper site.
+python - "$STAGE/decepticon" << 'PYEOF'
+import struct, sys, pathlib
+p = pathlib.Path(sys.argv[1])
+data = bytearray(p.read_bytes())
+hits = 0
+for off in range(0, len(data) - 8, 4):
+    w = struct.unpack_from('<I', data, off)[0]
+    nxt = struct.unpack_from('<I', data, off + 4)[0]
+    if w == 0xD28036E0 and (nxt & 0xFC000000) == 0x94000000:
+        struct.pack_into('<I', data, off, 0xD2800600)
+        hits += 1
+if hits != 1:
+    sys.exit(f"unexpected faccessat2 patch sites: {hits}")
+p.write_bytes(data)
+PYEOF
+
+install -Dm755 "$STAGE/decepticon" "$DEST"
+
+echo "Decepticon ${VERSION} CLI installed."
+echo "Run 'decepticon --help'. The full agent stack needs Docker Compose, which Termux cannot run."
+exit 0

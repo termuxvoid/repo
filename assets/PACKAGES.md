@@ -22,6 +22,7 @@ The complete catalog of packages in TermuxVoid, an independent third-party Termu
 | [antigravity-cli](https://termuxvoid.github.io/tool.html?name=antigravity-cli) | AI‑powered coding assistant (glibc wrapper for Termux) |
 | [claude-code](https://termuxvoid.github.io/tool.html?name=claude-code) | AI‑powered coding assistant by Anthropic for agentic coding tasks |
 | [copilot-cli](https://termuxvoid.github.io/tool.html?name=copilot-cli) | GitHub Copilot CLI – AI‑powered assistance in your terminal |
+| [decepticon](https://termuxvoid.github.io/tool.html?name=decepticon) | Autonomous Hacking Agent for Red Team (CLI launcher) |
 | [deepseek-harness](https://termuxvoid.github.io/tool.html?name=deepseek-harness) | DeepSeek Harness - AI coding agent with local web UI |
 | [freebuff](https://termuxvoid.github.io/tool.html?name=freebuff) | AI coding agent for the terminal |
 | [hermes-agent](https://termuxvoid.github.io/tool.html?name=hermes-agent) | AI-powered coding assistant and workflow automation tool |
