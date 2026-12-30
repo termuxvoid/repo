@@ -48,15 +48,6 @@ fi
 mv -f "$STAGING_DIR/claude" "$SHARE_DIR/claude.real"
 chmod +x "$SHARE_DIR/claude.real"
 
-# Write DNS preload script (fixes ETIMEOUT by setting DNS servers)
-DNS_JS="$SHARE_DIR/setdns.js"
-cat > "$DNS_JS" << 'EOF'
-try {
-  require("dns").setServers(["8.8.8.8", "8.8.4.4"]);
-} catch (e) {}
-EOF
-chmod 644 "$DNS_JS"
-
 cat > "$TMPDIR/claude_wrapper.c" << EOF
 #include <stdlib.h>
 #include <unistd.h>
@@ -73,7 +64,6 @@ int main(int argc, char** argv) {
     setenv("NODE_OPTIONS", "--dns-result-order=ipv4first", 1);
     setenv("BUN_GETADDRINFO", "1", 1);
     setenv("DISABLE_TELEMETRY", "1", 1);
-    setenv("BUN_OPTIONS", "--preload /data/data/com.termux/files/usr/share/claude-code/setdns.js", 1);
 
     char* loader = "$LOADER";
     char real_bin[] = "/data/data/com.termux/files/usr/share/claude-code/claude.real";
