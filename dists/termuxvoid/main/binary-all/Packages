@@ -960,11 +960,11 @@ Description: Claude Code - AI coding assistant by Anthropic
  This package downloads and installs the official binary release
  with a glibc wrapper for Termux compatibility.
 Filename: dists/termuxvoid/main/binary-all/claude-code_2.1.358_all.deb
-Size: 2316
-MD5Sum: 0d96412e8d324a1f458c44457c8208c9
-SHA1: 2ca986d1a0cd9b0faf40d5a549725778a425a1cb
-SHA256: 2d5b2f7a740fdcf731eed0b353f42b22ee325144c6c28079d9de254ec3233692
-SHA512: aeb5bcc064784b0f48eba20d22fa5678527347a212e313f67981691e0336d1e9fbfa77b9a5cf9df7d5cc3aab63455a0314f97fe0b383404186ba3ab3d33c75bb
+Size: 2176
+MD5Sum: 3685cdd2ff57265d0f4943a78d924fc6
+SHA1: 994c4160f9b7fb532509a9527faf755485d093aa
+SHA256: 65da85154a6f349db366ea1f1d348206a1b848c4712a386eade9caf8aec53490
+SHA512: a5f4be302822b7e317c1412317da04fa648de912c94ecb378d6b6b888557419bac9facc6efcb58eb1c07b627589ada438639761ad5f51ff201eb61d9d06e67c1
 
 Package: cloudflare-gui
 Version: 1.0
