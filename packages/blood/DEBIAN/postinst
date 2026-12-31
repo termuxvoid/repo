@@ -2,15 +2,10 @@
 set -e
 
 PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
-VERSION="0.0.27"
-TAG="v0.0.27"
-BASE_URL="https://github.com/patelakash007/Blood-Termux/releases/download/${TAG}"
-
-BIN_SHA256="985f79933e6fa734962ba8d06c224cdc1d47b4779a91d04261f7655cadd59c73"
-STD_SHA256="ff19cdb37f02fae3dc4ca56f778f06b170d1a773c2a7f2f5112e6e33be0dcac7"
-EXTRAS_SHA256="2058b288aa074d19463647ffcfefa38984f9414f9c484e95dc82ff3b958d296b"
-STD_TAR="blood-std-src-${TAG}.tar.gz"
-EXTRAS_TAR="blood-extras-${TAG}.tar.gz"
+TAG="v0.0.28"
+ARCHIVE="blood-${TAG}-android-arm64.tar.xz"
+URL="https://github.com/termuxvoid/blood-termux/releases/download/${TAG}/${ARCHIVE}"
+SHA256="d10a879f227758ffac97aa999e153411d1cde45d2720dbf5a618bc417a1f5095"
 
 ARCH=$(uname -m)
 case "$ARCH" in
@@ -21,93 +16,46 @@ case "$ARCH" in
         ;;
 esac
 
-SHARE_DIR="$PREFIX/share/blood"
-BIN_DIR="$PREFIX/bin"
-STAGE="${TMPDIR:-$PREFIX/tmp}/blood-build"
-
+STAGE="${TMPDIR:-$PREFIX/tmp}/blood-install"
 cleanup() { rm -rf "$STAGE"; }
 trap cleanup EXIT
 
-rm -rf "$STAGE" 2>/dev/null || true
-mkdir -p "$STAGE/std-src" "$STAGE/extras" "$BIN_DIR"
+rm -rf "$STAGE"
+mkdir -p "$STAGE" "$PREFIX/bin" "$PREFIX/opt"
 
-echo "Downloading Blood ${VERSION}..."
-curl -fL --progress-bar --show-error -o "$STAGE/blood-android-arm64" "$BASE_URL/blood-android-arm64" || {
-    echo "Error: Failed to download blood-android-arm64." >&2
+echo "Downloading Blood ${TAG}..."
+curl -fL --progress-bar --show-error -o "$STAGE/$ARCHIVE" "$URL" || {
+    echo "Error: Failed to download $ARCHIVE." >&2
     exit 1
 }
-if ! printf '%s  %s\n' "$BIN_SHA256" "$STAGE/blood-android-arm64" | sha256sum -c - >/dev/null; then
-    echo "checksum mismatch: blood-android-arm64" >&2
+if ! printf '%s  %s\n' "$SHA256" "$STAGE/$ARCHIVE" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: $ARCHIVE" >&2
     exit 1
 fi
-chmod 755 "$STAGE/blood-android-arm64"
-
-curl -fL --progress-bar --show-error -o "$STAGE/$STD_TAR" "$BASE_URL/$STD_TAR" || {
-    echo "Error: Failed to download $STD_TAR." >&2
-    exit 1
-}
-if ! printf '%s  %s\n' "$STD_SHA256" "$STAGE/$STD_TAR" | sha256sum -c - >/dev/null; then
-    echo "checksum mismatch: $STD_TAR" >&2
-    exit 1
-fi
-tar -xzf "$STAGE/$STD_TAR" -C "$STAGE/std-src"
-
-curl -fL --progress-bar --show-error -o "$STAGE/$EXTRAS_TAR" "$BASE_URL/$EXTRAS_TAR" || {
-    echo "Error: Failed to download $EXTRAS_TAR." >&2
-    exit 1
-}
-if ! printf '%s  %s\n' "$EXTRAS_SHA256" "$STAGE/$EXTRAS_TAR" | sha256sum -c - >/dev/null; then
-    echo "checksum mismatch: $EXTRAS_TAR" >&2
-    exit 1
-fi
-tar -xzf "$STAGE/$EXTRAS_TAR" -C "$STAGE/extras"
+tar -xJf "$STAGE/$ARCHIVE" -C "$STAGE"
 
 echo "Sealing std-store locally on this device (~1-2 min)..."
 (
-    cd "$STAGE/std-src"
-    BLOOD_JOBS="${BLOOD_JOBS:-4}" BLOOD_CC="$(command -v clang)" \
-        "$STAGE/blood-android-arm64" build --std-store "$STAGE/std-store"
+    cd "$STAGE/blood/share/std-src"
+    ../../bin/blood build --std-store ../../bin/std-store
 ) || {
     echo "Error: Failed to seal Blood std-store." >&2
     exit 1
 }
-
-if [ ! -d "$STAGE/std-store" ]; then
+if [ ! -f "$STAGE/blood/bin/std-store/sysroot.k2" ]; then
     echo "Error: std-store was not created." >&2
     exit 1
 fi
 
-rm -rf "$SHARE_DIR"
-mkdir -p "$SHARE_DIR/share"
-mv "$STAGE/blood-android-arm64" "$SHARE_DIR/blood-android-arm64"
-chmod 755 "$SHARE_DIR/blood-android-arm64"
-mv "$STAGE/std-store" "$SHARE_DIR/std-store"
+rm -rf "$PREFIX/opt/blood" "$PREFIX/share/blood"
+mv "$STAGE/blood" "$PREFIX/opt/blood"
+ln -sf "$PREFIX/opt/blood/bin/blood" "$PREFIX/bin/blood"
 
-if [ -d "$STAGE/extras/share" ]; then
-    cp -R "$STAGE/extras/share/." "$SHARE_DIR/share/"
-fi
-for f in LICENSE UNICODE-LICENSE.txt THIRD-PARTY-NOTICES.md; do
-    if [ -f "$STAGE/extras/$f" ]; then
-        cp "$STAGE/extras/$f" "$SHARE_DIR/share/$f"
-    fi
-done
+"$PREFIX/bin/blood" --version >/dev/null || {
+    echo "Error: blood did not run after installation." >&2
+    exit 1
+}
 
-cat > "$BIN_DIR/blood" <<EOF
-#!/data/data/com.termux/files/usr/bin/sh
-set -eu
-DEFAULT_BLOOD_HOME="$SHARE_DIR"
-BLOOD_HOME="\${BLOOD_HOME:-\$DEFAULT_BLOOD_HOME}"
-export BLOOD_STD_STORE="\${BLOOD_STD_STORE:-\$BLOOD_HOME/std-store}"
-if [ -z "\${BLOOD_CC:-}" ] && command -v clang >/dev/null 2>&1; then
-  export BLOOD_CC="\$(command -v clang)"
-fi
-if [ -z "\${BLOOD_WASM_LD:-}" ] && command -v wasm-ld >/dev/null 2>&1; then
-  export BLOOD_WASM_LD="\$(command -v wasm-ld)"
-fi
-exec "\$BLOOD_HOME/blood-android-arm64" "\$@"
-EOF
-chmod 755 "$BIN_DIR/blood"
-
-echo "Blood ${VERSION} installed successfully."
+echo "Blood ${TAG} installed successfully."
 echo "Run 'blood --version' or 'blood guide' to get started."
 exit 0

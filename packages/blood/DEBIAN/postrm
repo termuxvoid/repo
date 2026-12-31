@@ -3,6 +3,6 @@
 PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
 
 rm -f "$PREFIX/bin/blood"
-rm -rf "$PREFIX/share/blood"
+rm -rf "$PREFIX/opt/blood" "$PREFIX/share/blood"
 
 exit 0
