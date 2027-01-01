@@ -2607,7 +2607,7 @@ SHA256: 7d3184e998d653c25feea6ee4dbe06af8fa64964a00ebf920a8d7b5387472399
 SHA512: 1c2b1e96952d734c8d6122dd8ec0d4faf545eb06f05b7d7c06cbc2f4c9594b9c9295de2f4203424e748969fed5bec65e64551876516b55d0ddb6548606d18f02
 
 Package: laudacode
-Version: 0.14.2
+Version: 0.14.3
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: curl, tar
@@ -2622,12 +2622,12 @@ Description: Tiny, fast AI coding agent built for Termux on Android
  and more). Supports approval modes, colored diffs, image input,
  streaming responses, 17 built-in themes, session persistence,
  checkpoints, branching, MCP tools, LSP diagnostics, and slash commands.
-Filename: dists/termuxvoid/main/binary-all/laudacode_0.14.2_all.deb
+Filename: dists/termuxvoid/main/binary-all/laudacode_0.14.3_all.deb
 Size: 1820
-MD5Sum: 30edaa6aa3b35965c07dda7e8a59d7ab
-SHA1: 8f45d993f9c4f8d756ef915a94b4933233048f24
-SHA256: 8678d08b99933833e3f86d91c730bbc415855a9074cf8b6fdb3f9afb19d17fca
-SHA512: 50d4f2a723f3e8b92fc7d42a6c8a9cec2ff889d61cfa4fe9c564190a9f3057b9c31cbd9dfe98c262a69e90942a61e99e39aa92a097f84e320bd5cec2872eb5f8
+MD5Sum: 64d469251b290da331ff86643e77abae
+SHA1: 38efbead058e61c8be7d06bd4c9b17629d4e418e
+SHA256: def137fb2658dcd13199392b849def52e358a801765eba426e07805390d3887b
+SHA512: ed1812636c608c88bc839182604b06fe7dcc2d20302791191f02e934897cfe155fba293cb7ad3bdc52e66ef9d0cf9fb4801694d4a63e8fc6ffa4d4db0e29eb3b
 
 Package: laudale
 Version: 1.0-1
@@ -3390,7 +3390,7 @@ SHA256: 77aa6ccb0a415a024598e5361e549ac0495fa0460b76765d2d4c30b959973383
 SHA512: 645120dcac086851b47161dbd62aa562954871e3739351a1d1f4448f2e6f80b480d8cfc9e279a5730bd43a72c5d91dd27848cca2d1daf40004321881a395c8fa
 
 Package: opencode-glibc
-Version: 2.6.6
+Version: 2.7.0
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: glibc, clang, gcc-glibc, python, curl, tar
@@ -3401,12 +3401,12 @@ Description: AI‑powered coding assistant (glibc version)
  OpenCode provides real‑time code completions and AI assistance.
  This package uses the glibc build and includes a wrapper to run
  inside Termux’s glibc environment.
-Filename: dists/termuxvoid/main/binary-all/opencode-glibc_2.6.6_all.deb
-Size: 3116
-MD5Sum: ef6ae3b0ff68c9f24450a3faa830d06c
-SHA1: 3a35015e8970a1284f78b9258c9a9935cdeed593
-SHA256: 10e12cf6b55d246a86eefb7f37d0b169feb77edc2749ff3e51f2d5c8db350ceb
-SHA512: acf4eda5497e7e2f151764d74ada912ee61d6bc2878071b669823731ad45ac7df7a4ce80c6c1a1df5f20204d5c95b740ea6457f717e693840cacc115475e8e90
+Filename: dists/termuxvoid/main/binary-all/opencode-glibc_2.7.0_all.deb
+Size: 3124
+MD5Sum: 0303e868866529ab5568d8d4883ea29f
+SHA1: e05475a764d73eb939df64ae305a1758cd3fb03a
+SHA256: cf4e08c7354767e45e875d8c0622682c44a4b6450870d49cf914f274f775b46e
+SHA512: 476ae2c4af58d63e9b5bd758cd84e683cd1cdec0199dcdf3d4ae0c013afb340be545a2e8b2579392b692696f4570c7491cf8378118a09a6f14fa5aba94e58eea
 
 Package: ophcrack
 Version: 3.8.0
