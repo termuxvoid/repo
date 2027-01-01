@@ -673,7 +673,7 @@ SHA256: f8b5919cfbda44aa02c4c49de9204c56b4b0d6d4e047e596d70fefc2df28d19f
 SHA512: 9b2700429114345c130927450e554da868d0b4e4007f528548169825a7f5657a96d5a34e81a16a8e3a347c01a0983bbb8f518f8584a6c797d6d214103b726c37
 
 Package: blood
-Version: 0.0.28
+Version: 0.0.30
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: clang, curl, tar, coreutils, xz-utils
@@ -682,15 +682,15 @@ Priority: optional
 Homepage: https://github.com/termuxvoid/blood-termux
 Description: A stupidly fast language for building anything on Termux
  Native Android ARM64 (API 28+) Blood compiler built from upstream
- anomalyco/blood v0.0.28 with Termux source patches. Includes the
+ anomalyco/blood v0.0.30 with Termux source patches. Includes the
  compiler, standard-library source, and licenses; the std-store is
  sealed locally during install. Blood is pre-alpha software.
-Filename: dists/termuxvoid/main/binary-all/blood_0.0.28_all.deb
+Filename: dists/termuxvoid/main/binary-all/blood_0.0.30_all.deb
 Size: 1848
-MD5Sum: c9e30dd566e0ac963b58da5b0bb9c165
-SHA1: 10eb21b0f49379b4c485973c4c5b4a656168f045
-SHA256: 2d401547a754e5d735a6fd808c5a0427b98b5d0d03a5aced2516af364c0a837d
-SHA512: f0ac6a28601e94c263b6c310f078f0968d8e7a06d244bbab6976442778128736cbcb41962a7246fb9f5ceb9d6c1c6c26a5d48ef729e8313ab99a55e104eeb413
+MD5Sum: 6470d400d08193815f2ff00648311b77
+SHA1: 64a7d122409f445ad57f9c74b54c763be4f9ac02
+SHA256: 9a7dac47a86c44f265a0ca0156b73d7fd6880323f264fffefe76bfe32419bb97
+SHA512: 2637458ba346f95b15d0da9b4dd62de9dcbd8c13bd9ebd3bb6c7863610c762b7f7efb57d907e5714f261db6bb672acb70d47a12aa368125e154db806c54fa481
 
 Package: bloodyad
 Version: 2.5.7
