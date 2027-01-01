@@ -2,10 +2,10 @@
 set -e
 
 PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
-TAG="v0.0.28"
+TAG="v0.0.30"
 ARCHIVE="blood-${TAG}-android-arm64.tar.xz"
 URL="https://github.com/termuxvoid/blood-termux/releases/download/${TAG}/${ARCHIVE}"
-SHA256="d10a879f227758ffac97aa999e153411d1cde45d2720dbf5a618bc417a1f5095"
+SHA256="e1bb1375bcfba790d6f962719b7505a28e0e65abcc33d6189affb9169244d097"
 
 ARCH=$(uname -m)
 case "$ARCH" in

@@ -1,5 +1,5 @@
 Package: blood
-Version: 0.0.28
+Version: 0.0.30
 Architecture: all
 Maintainer: Alienkrishn [Anon4You]
 Depends: clang, curl, tar, coreutils, xz-utils
@@ -8,6 +8,6 @@ Priority: optional
 Homepage: https://github.com/termuxvoid/blood-termux
 Description: A stupidly fast language for building anything on Termux
  Native Android ARM64 (API 28+) Blood compiler built from upstream
- anomalyco/blood v0.0.28 with Termux source patches. Includes the
+ anomalyco/blood v0.0.30 with Termux source patches. Includes the
  compiler, standard-library source, and licenses; the std-store is
  sealed locally during install. Blood is pre-alpha software.
